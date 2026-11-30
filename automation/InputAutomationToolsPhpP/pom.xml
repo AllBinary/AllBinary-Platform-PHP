@@ -1,0 +1,61 @@
+<project xmlns="http://maven.apache.org/POM/4.0.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/maven-v4_0_0.xsd">
+    <modelVersion>4.0.0</modelVersion>
+    <groupId>org.allbinary</groupId>
+    <artifactId>InputAutomationToolsPhp</artifactId>
+    <packaging>pom</packaging>
+    <!-- AllBinary Platform Version Start -->
+    <version>1.0.0-SNAPSHOT</version>
+    <!-- AllBinary Platform Version End -->
+
+    <name>InputAutomationToolsPhp</name>
+    <url>http://www.allbinary.com/</url>
+    <distributionManagement>
+        <snapshotRepository>
+            <id>nexus-snapshots</id>
+            <name>AllBinary Snapshots Nexus</name>
+            <url>https://nexus-allbinary.rhcloud.com/nexus/content/repositories/snapshots/</url>
+        </snapshotRepository>
+        <repository>
+            <id>nexus-releases</id>
+            <name>AllBinary Releases Nexus</name>
+            <url>https://nexus-allbinary.rhcloud.com/nexus/content/repositories/releases/</url>
+        </repository>
+    </distributionManagement>
+    
+    <properties>
+        <buildLabel>${project.version}</buildLabel>
+        <assemblyPluginVersion>2.2-beta-1</assemblyPluginVersion>
+    </properties>
+
+    <modules>
+        <!--
+        <module>../AllBinaryCoreJavaLibraryPhpM</module>        
+        -->
+
+        <module>../../replace_these_stub_projects/osgi/YourOSGIComponentLibraryPhpM</module>
+        <module>../../allbinary_src/AllBinaryOSGIJavaLibraryPhpM</module>
+
+        <module>../../graphics/ColorJavaLibraryPhpM</module>
+        <module>../../graphics/ImageJavaLibraryPhpM</module>
+        <module>../../graphics/ImageComparisonJavaLibraryPhpM</module>
+        <module>../../graphics/AdvancedImageJ2SEJavaLibraryPhpM</module>
+        
+        <module>../InputAutomationModuleJavaLibraryPhpM</module>
+        
+        <module>../InputAutomationActionScriptJavaLibraryPhpM</module>
+        <module>../InputAutomationGenericModuleJavaLibraryPhpM</module>
+        <module>../InputAutomationGeneric2ModuleJavaLibraryPhpM</module>
+
+        <module>../../allbinary_src/HelpJavaLibraryPhpM</module>
+        <module>../InputAutomationJavaLibraryPhpM</module>
+
+        <module>../InputAutomationJavaApplicationPhpM</module>
+        
+        <module>../../game/InputAutomationGameModulesJavaLibraryPhpM</module>
+        
+        <module>../AllBinaryCoreJavaLibraryPhpM</module>
+    </modules>
+
+</project>
+

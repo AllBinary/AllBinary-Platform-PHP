@@ -1,0 +1,88 @@
+<project xmlns="http://maven.apache.org/POM/4.0.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/maven-v4_0_0.xsd">
+    <modelVersion>4.0.0</modelVersion>
+    <groupId>org.allbinary</groupId>
+    <artifactId>AllBinaryBaseLibraryPOMPhp</artifactId>
+    <packaging>pom</packaging>
+    <!-- AllBinary Platform Version Start -->
+    <version>1.0.0-SNAPSHOT</version>
+    <!-- AllBinary Platform Version End -->
+
+    <name>AllBinaryBaseLibraryPOMPhp</name>
+    <url>http://www.allbinary.com/</url>
+    <distributionManagement>
+        <snapshotRepository>
+            <id>nexus-snapshots</id>
+            <name>AllBinary Snapshots Nexus</name>
+            <url>https://nexus-allbinary.rhcloud.com/nexus/content/repositories/snapshots/</url>
+        </snapshotRepository>
+        <repository>
+            <id>nexus-releases</id>
+            <name>AllBinary Releases Nexus</name>
+            <url>https://nexus-allbinary.rhcloud.com/nexus/content/repositories/releases/</url>
+        </repository>
+    </distributionManagement>
+    
+    <properties>
+        <buildLabel>${project.version}</buildLabel>
+        <assemblyPluginVersion>2.2-beta-1</assemblyPluginVersion>
+    </properties>
+
+    <modules>
+        <module>../CommonJavaLibraryPhpM</module>
+        <module>../TempBaseJavaLibraryPhpM</module>
+        
+        <module>../../allbinary_src/LogPhpM</module>
+        <module>../../allbinary_src/allbinary_src_designpatterns_srcPhpM</module>
+        <module>../../allbinary_src/data/BaseDataJavaLibraryPhpM</module>
+        <module>../../allbinary_src/cache/BaseCacheJavaLibraryPhpM</module>
+        <module>../../allbinary_src/logic/BasePreloaderJavaLibraryPhpM</module>
+        <module>../../allbinary_src/logic/BasePreloaderJ2MEJavaLibraryPhpM</module>
+
+        <module>../ExceptionHTMLJavaLibraryPhpM</module>
+        <module>../J2MEExceptionLibraryPhpM</module>
+        <module>../../allbinary_src/J2SEExceptionLibraryPhpM</module>
+        <module>../J2MEUtilJavaLibraryPhpM</module>
+        <module>../J2MEColorJavaLibraryPhpM</module>
+        <module>../EventJ2MELibraryPhpM</module>
+
+        <module>../../allbinary_src/LogNoPlatformJavaLibraryPhpM</module>
+        <module>../../allbinary_src/LogJ2MEJavaLibraryPhpM</module>
+        <module>../../allbinary_src/LogJ2SEJavaLibraryPhpM</module>
+<!--        <module>../../allbinary_src/LogAndroidJavaLibraryPhpM</module>-->
+        <module>../logging/LoggingNonePhpM</module>
+        <module>../logging/LoggingJ2MEAllPhpM</module>
+        <module>../logging/LoggingJ2MEExceptionPhpM</module>
+        <!--<module>../logging/LoggingAndroidAllPhpM</module>-->
+        <!--
+        //While it is a possible dependency option it really does not fit here
+        //as such it is actually build in the final POM builds instead
+        <module>../logging/LoggingRemoteExceptionPhpM</module>  
+        -->
+        
+        <module>../J2MEWindowingJavaLibraryPhpM</module>
+        
+        <module>../lib/BaseMathLibraryPhpM</module>
+        <module>../lib/BasicMathLibraryPhpM</module>
+        
+        <module>../../allbinary_src/ThreadLibraryPhpM</module>
+        <!--<module>../../allbinary_src/ThreadHTMLLibraryPhpM</module>-->
+        <module>../../replace_these_stub_projects/allbinary_src/NoneOnlyJavaLibraryPhpM</module>
+        <module>../../allbinary_src/ThreadJ2MELibraryPhpM</module>
+        <module>../time/TimeJavaLibraryPhpM</module>
+
+        <module>../statistics/ApplicationStatisticsJ2SELibraryPhpM</module>
+        <module>../statistics/ApplicationStatisticsJ2MELibraryPhpM</module>
+        <module>../statistics/ApplicationStatisticsJavaLibraryPhpM</module>
+
+        <module>../../allbinary_src/logging/BasicLogConfigTypeJavaLibraryPhpM</module>
+        <module>../../allbinary_src/logging/LogConfigTypeGameClientJavaLibraryPhpM</module>
+
+        <module>../../allbinary_src/hardware/HardwareLibraryPOPhpM</module>
+
+        <module>../lib/TrigBaseLibraryPhpM</module>
+
+    </modules>
+
+</project>
+

@@ -1,0 +1,416 @@
+<project xmlns="http://maven.apache.org/POM/4.0.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+  xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/maven-v4_0_0.xsd">
+  <modelVersion>4.0.0</modelVersion>
+  <groupId>org.allbinary.animation</groupId>
+  <artifactId>AllBinaryHTML2ImageAnimationRotationJavaLibraryPhp</artifactId>
+  <packaging>jar</packaging>
+  <!-- AllBinary Platform Version Start -->
+  <version>1.0.0-SNAPSHOT</version>
+  <!-- AllBinary Platform Version End -->
+
+  <name>AllBinaryHTML2ImageAnimationRotationJavaLibraryPhp</name>
+  <url>http://www.allbinary.com/</url>
+    <distributionManagement>
+        <snapshotRepository>
+            <id>nexus-snapshots</id>
+            <name>AllBinary Snapshots Nexus</name>
+            <url>https://nexus-allbinary.rhcloud.com/nexus/content/repositories/snapshots/</url>
+        </snapshotRepository>
+        <repository>
+            <id>nexus-releases</id>
+            <name>AllBinary Releases Nexus</name>
+            <url>https://nexus-allbinary.rhcloud.com/nexus/content/repositories/releases/</url>
+        </repository>
+    </distributionManagement>
+
+
+
+    <properties>
+        <cygwin.home>G:/cygwin64</cygwin.home>
+        <!-- PHP 8 CLI (build-cygwin.sh runs it with -n, without a php.ini) -->
+        <php.executable>C:/php-8.5.12-1-Win32-vs17-x64/php.exe</php.executable>
+        <!-- Set to false to continue the Maven build when the generated Php does not pass jcheck.php -->
+        <php.fail.on.error>true</php.fail.on.error>
+        <php.dependency.directory>${project.build.directory}/php-dependencies/META-INF/php/lib</php.dependency.directory>
+        <!-- Hand written runtime for generated Php code such as java\util\Vector, with jcheck/jcheck.php -->
+        <php.runtime.directory>G:/mnt/bc/mydev/workphp/j2me/J2SEForPhpLibraryPhpM/src/main/java</php.runtime.directory>
+    </properties>
+
+    <dependencies>
+        <dependency>
+            <groupId>junit</groupId>
+            <artifactId>junit</artifactId>
+            <version>3.8.1</version>
+            <scope>test</scope>
+        </dependency>
+
+        <dependency>
+            <groupId>org.allbinary</groupId>
+            <artifactId>LoggingJ2MEAllPhp</artifactId>
+            <!-- AllBinary Platform Version Start -->
+            <version>1.0.0-SNAPSHOT</version>
+            <!-- AllBinary Platform Version End -->
+
+            <optional>true</optional>
+        </dependency>
+
+        <dependency>
+            <groupId>org.allbinary</groupId>
+            <artifactId>J2SEForJ2MEJavaLibraryPhp</artifactId>
+            <!-- AllBinary Platform Version Start -->
+            <version>1.0.0-SNAPSHOT</version>
+            <!-- AllBinary Platform Version End -->
+
+            <optional>true</optional>
+        </dependency>
+
+        <dependency>
+            <groupId>org.allbinary</groupId>
+            <artifactId>OpenGLNoneOtherJavaLibraryPhp</artifactId>
+            <!-- AllBinary Platform Version Start -->
+            <version>1.0.0-SNAPSHOT</version>
+            <!-- AllBinary Platform Version End -->
+
+            <optional>true</optional>
+        </dependency>
+
+        <dependency>
+            <groupId>org.allbinary</groupId>
+            <artifactId>ImageCacheJ2MEJavaLibraryPhp</artifactId>
+            <!-- AllBinary Platform Version Start -->
+            <version>1.0.0-SNAPSHOT</version>
+            <!-- AllBinary Platform Version End -->
+
+            <optional>true</optional>
+        </dependency>
+
+        <dependency>
+            <groupId>org.allbinary.media.image</groupId>
+            <artifactId>ImageHTMLJavaLibraryPhp</artifactId>
+            <version>2.0</version>
+
+            <optional>true</optional>
+        </dependency>
+
+        <dependency>
+            <groupId>org.allbinary</groupId>
+            <artifactId>RotationAnimationJavaLibraryPhp</artifactId>
+            <!-- AllBinary Platform Version Start -->
+            <version>1.0.0-SNAPSHOT</version>
+            <!-- AllBinary Platform Version End -->
+
+        </dependency>
+        
+        <dependency>
+            <groupId>org.allbinary.animation</groupId>
+            <artifactId>AllBinaryImageAnimationJavaLibraryPhp</artifactId>
+            <!-- AllBinary Platform Version Start -->
+            <version>1.0.0-SNAPSHOT</version>
+            <!-- AllBinary Platform Version End -->
+
+        </dependency>        
+    
+        <dependency>
+            <groupId>org.allbinary</groupId>
+            <artifactId>VectorJavaLibraryPhp</artifactId>
+            <!-- AllBinary Platform Version Start -->
+            <version>1.0.0-SNAPSHOT</version>
+            <!-- AllBinary Platform Version End -->
+
+        </dependency>
+    
+        <dependency>
+            <groupId>org.allbinary</groupId>
+            <artifactId>VectorAnimationJ2MEJavaLibraryPhp</artifactId>
+            <!-- AllBinary Platform Version Start -->
+            <version>1.0.0-SNAPSHOT</version>
+            <!-- AllBinary Platform Version End -->
+
+        </dependency>
+    
+        <dependency>
+            <groupId>org.allbinary.cache</groupId>
+            <artifactId>AllBinaryCacheLibraryPhp</artifactId>
+            <!-- AllBinary Platform Version Start -->
+            <version>1.0.0-SNAPSHOT</version>
+            <!-- AllBinary Platform Version End -->
+
+        </dependency>
+
+        <dependency>
+            <groupId>org.allbinary</groupId>
+            <artifactId>GameJ2MELibraryPhp</artifactId>
+            <!-- AllBinary Platform Version Start -->
+            <version>1.0.0-SNAPSHOT</version>
+            <!-- AllBinary Platform Version End -->
+
+        </dependency>
+        <dependency>
+            <groupId>org.allbinary.animation</groupId>
+            <artifactId>AllBinarySpriteAnimationJavaLibraryPhp</artifactId>
+            <!-- AllBinary Platform Version Start -->
+            <version>1.0.0-SNAPSHOT</version>
+            <!-- AllBinary Platform Version End -->
+        </dependency>
+
+        <dependency>
+            <groupId>io.playn</groupId>
+            <artifactId>playn-corePhp</artifactId>
+            <version>2.0.3</version>
+            <optional>true</optional>
+        </dependency>
+        <dependency>
+            <groupId>io.playn</groupId>
+            <artifactId>playn-htmlPhp</artifactId>
+            <version>2.0.3</version>
+            <optional>true</optional>
+        </dependency>
+
+        <dependency>
+            <groupId>org.microemu</groupId>
+            <artifactId>microemu-playnPhp</artifactId>
+            <!-- AllBinary Platform Version Start -->
+            <version>2.0</version>
+            <!-- AllBinary Platform Version End -->
+            <optional>true</optional>
+        </dependency>
+                        
+        <dependency>
+            <groupId>org.microemu</groupId>
+            <artifactId>microemu-midp-for-polyglotPhp</artifactId>
+            <version>2.0.4</version>
+            <optional>true</optional>
+        </dependency>
+    </dependencies>
+
+
+
+    <build>
+
+        <plugins>
+            <plugin>
+                <groupId>org.apache.maven.plugins</groupId>
+                <artifactId>maven-dependency-plugin</artifactId>
+                <version>3.8.1</version>
+                <executions>
+                    <execution>
+                        <id>unpack-php-dependencies</id>
+                        <phase>generate-resources</phase>
+                        <goals>
+                            <goal>unpack-dependencies</goal>
+                        </goals>
+                        <configuration>
+                            <includeScope>runtime</includeScope>
+                            <includeTypes>jar</includeTypes>
+                            <excludeClassifiers>sources</excludeClassifiers>
+                            <includes>META-INF/php/**</includes>
+                            <outputDirectory>${project.build.directory}/php-dependencies</outputDirectory>
+                            <overWriteSnapshots>true</overWriteSnapshots>
+                        </configuration>
+                    </execution>
+                </executions>
+            </plugin>
+
+            <plugin>
+                <groupId>org.codehaus.mojo</groupId>
+                <artifactId>exec-maven-plugin</artifactId>
+                <version>3.5.0</version>
+                <executions>
+                    <execution>
+                        <id>compile-php-sources</id>
+                        <phase>compile</phase>
+                        <goals>
+                            <goal>exec</goal>
+                        </goals>
+                        <configuration>
+                            <executable>${cygwin.home}/bin/bash.exe</executable>
+                            <arguments>
+                                <argument>${project.basedir}/build-cygwin.sh</argument>
+                                <argument>${project.basedir}/src/main/java</argument>
+                                <argument>${project.build.outputDirectory}/META-INF/php/lib</argument>
+                                <argument>${project.build.directory}/php-dependency-lib</argument>
+                                <argument>${php.executable}</argument>
+                                <argument>${php.fail.on.error}</argument>
+                                <!-- Sources of the dependency closure since Maven does not unpack the optional dependencies of dependencies. Written by PerlPomUpdater (copied by RakuPomsFromPerlCopier, then PhpPomsFromRakuCopier). -->
+                                <argument>G:/mnt/bc/mydev/workingphp/replace_these_stub_projects/communication/YourXmlRpcJavaLibraryPhpM/src/main/java</argument>
+                                <argument>G:/mnt/bc/mydev/workingphp/allbinary_src/security/SimpleCryptLibraryPhpM/src/main/java</argument>
+                                <argument>G:/mnt/bc/mydev/workingphp/allbinary_src/security/BasicSecurityJavaLibraryPhpM/src/main/java</argument>
+                                <argument>G:/mnt/bc/mydev/workingphp/allbinary_src/data/BaseDataJavaLibraryPhpM/src/main/java</argument>
+                                <argument>G:/mnt/bc/mydev/workingphp/allbinary_src/logic/BasePreloaderJavaLibraryPhpM/src/main/java</argument>
+                                <argument>G:/mnt/bc/mydev/workingphp/allbinary_src/licensing/FileLicenseInitInfoJavaLibraryPhpM/src/main/java</argument>
+                                <argument>G:/mnt/bc/mydev/AllBinary-Platform-Integrationphp/embedded/j2me/microemulator/3.0.0/TempMIDPJavaLibraryPhpM/src/main/java</argument>
+                                <argument>G:/mnt/bc/mydev/workingphp/allbinary_src/licensing/ClientInfoLicensingJavaLibraryPhpM/src/main/java</argument>
+                                <argument>G:/mnt/bc/mydev/AllBinary-Platform-Integrationphp/embedded/j2me/microemulator/3.0.0/microemulator/microemu-midpPhp/src/main/java</argument>
+                                <argument>G:/mnt/bc/mydev/workingphp/allbinary_src/logic/data/file/FileJ2SEJavaLibraryPhpM/src/main/java</argument>
+                                <argument>G:/mnt/bc/mydev/AllBinary-Platform-Integrationphp/graphics/opengl/min3d/Min3dBaseJavaLibraryPhpM/src/main/java</argument>
+                                <argument>G:/mnt/bc/mydev/workingphp/graphics/opengl/OpenGLJ2MENoneJavaLibraryPhpM/src/main/java</argument>
+                                <argument>G:/mnt/bc/mydev/AllBinary-Platform-Integrationphp/embedded/j2me/microemulator/3.0.0/microemulator/microemu-cldcPhp/src/main/java</argument>
+                                <argument>G:/mnt/bc/mydev/workingphp/j2me/input/TouchScreenJavaLibraryPhpM/src/main/java</argument>
+                                <argument>G:/mnt/bc/mydev/workingphp/store/ThirdPartyStoreJavaLibraryPhpM/src/main/java</argument>
+                                <argument>G:/mnt/bc/mydev/workingphp/j2me/media/graphics/FormJavaLibraryPhpM/src/main/java</argument>
+                                <argument>G:/mnt/bc/mydev/workingphp/j2me/media/graphics/FormValidationJavaLibraryPhpM/src/main/java</argument>
+                                <argument>G:/mnt/bc/mydev/workingphp/allbinary_src/hardware/BaseSystemJavaLibraryPhpM/src/main/java</argument>
+                                <argument>G:/mnt/bc/mydev/workingphp/allbinary_src/hardware/AndroidSystemJavaLibraryPhpM/src/main/java</argument>
+                                <argument>G:/mnt/bc/mydev/workingphp/j2me/android/VirtualKeyboardJavaLibraryPhpM/src/main/java</argument>
+                                <argument>G:/mnt/bc/mydev/workingphp/allbinary_src/logic/BasePreloaderFileJavaLibraryPhpM/src/main/java</argument>
+                                <argument>G:/mnt/bc/mydev/AllBinary-Platform-Integrationphp/embedded/j2me/microemulator/custom/MicroEmulatorCustomJavaLibraryPhpM/src/main/java</argument>
+                                <argument>G:/mnt/bc/mydev/workingphp/graphics/opengl/OpenGLESFileConfigurationJavaLibraryPhpM/src/main/java</argument>
+                                <argument>G:/mnt/bc/mydev/workingphp/graphics/opengl/Min3dForNullJavaLibraryPhpM/src/main/java</argument>
+                                <argument>G:/mnt/bc/mydev/workingphp/allbinary_src/TokenizerJavaLibraryPhpM/src/main/java</argument>
+                                <argument>G:/mnt/bc/mydev/workingphp/j2me/media/graphics/ImageCacheOpenGLESJavaLibraryPhpM/src/main/java</argument>
+                                <argument>G:/mnt/bc/mydev/AllBinary-Platform-Integrationphp/embedded/j2me/microemulator/3.0.0/microemulator/microemu-javase/microemu-javase-nullPhp/src/main/java</argument>
+                                <argument>G:/mnt/bc/mydev/workingphp/j2me/ExceptionHTMLJavaLibraryPhpM/src/main/java</argument>
+                                <argument>G:/mnt/bc/mydev/workingphp/j2me/media/graphics/geography/map/LayerPlacementLibraryPhpM/src/main/java</argument>
+                                <argument>G:/mnt/bc/mydev/workingphp/j2me/logging/LoggingJ2MEExceptionPhpM/src/main/java</argument>
+                                <argument>G:/mnt/bc/mydev/workingphp/j2me/lib/VectorThreeDimensionalLibraryPhpM/src/main/java</argument>
+                                <argument>G:/mnt/bc/mydev/workingphp/j2me/media/sound/NoPlayerJavaLibraryPhpM/src/main/java</argument>
+                                <argument>G:/mnt/bc/mydev/workingphp/graphics/opengl/SWTWithoutJOGLJavaLibraryPhpM/src/main/java</argument>
+                                <argument>G:/mnt/bc/mydev/workingphp/j2me/input/NoGyroSensorJavaLibraryPhpM/src/main/java</argument>
+                                <argument>G:/mnt/bc/mydev/workingphp/j2me/input/MotionGestureBaseJavaLibraryPhpM/src/main/java</argument>
+                                <argument>G:/mnt/bc/mydev/workingphp/j2me/input/TouchButtonJavaLibraryPhpM/src/main/java</argument>
+                                <argument>G:/mnt/bc/mydev/workingphp/j2me/input/platform/pc/GameInputPCBaseJavaLibraryPhpM/src/main/java</argument>
+                                <argument>G:/mnt/bc/mydev/workingphp/store/NoThirdPartyStoreJavaLibraryPhpM/src/main/java</argument>
+                                <argument>G:/mnt/bc/mydev/workingphp/replace_these_stub_projects/security/YourSecurityJavaLibraryPhpM/src/main/java</argument>
+                                <argument>G:/mnt/bc/mydev/workingphp/j2me/business/advertisement/AllBinaryAdvertisementClientJavaLibraryPhpM/src/main/java</argument>
+                                <argument>G:/mnt/bc/mydev/workingphp/j2me/media/graphics/FormBaseJavaLibraryPhpM/src/main/java</argument>
+                                <argument>G:/mnt/bc/mydev/workingphp/allbinary_src/logic/data/file/FileJavaLibraryPhpM/src/main/java</argument>
+                                <argument>G:/mnt/bc/mydev/workingphp/j2me/lib/BaseMathLibraryPhpM/src/main/java</argument>
+                                <argument>G:/mnt/bc/mydev/workingphp/allbinary_src/LogNoPlatformJavaLibraryPhpM/src/main/java</argument>
+                                <argument>G:/mnt/bc/mydev/workingphp/j2me/games/ScreenCaptureJavaLibraryPhpM/src/main/java</argument>
+                                <argument>G:/mnt/bc/mydev/workingphp/j2me/media/graphics/NullCustomUIPreJavaLibraryPhpM/src/main/java</argument>
+                                <argument>G:/mnt/bc/mydev/workingphp/replace_these_stub_projects/allbinary_src/J2MEJsInteropCompatibilityJavaLibraryPhpM/src/main/java</argument>
+                                <argument>G:/mnt/bc/mydev/workingphp/allbinary_src/hardware/BaseOperatingSystemJavaLibraryPhpM/src/main/java</argument>
+                                <argument>G:/mnt/bc/mydev/workingphp/allbinary_src/hardware/BaseHardwareJavaLibraryPhpM/src/main/java</argument>
+                                <argument>G:/mnt/bc/mydev/workingphp/allbinary_src/hardware/NoHardwareJavaLibraryPhpM/src/main/java</argument>
+                                <argument>G:/mnt/bc/mydev/working_thirdpartyphp/embedded/j2me/microemulator/2_0_4/microemu-cldcPhp/src/main/java</argument>
+                                <argument>G:/mnt/bc/mydev/workingphp/j2me/media/graphics/geography/map/GraphBaseJavaLibraryPhpM/src/main/java</argument>
+                                <argument>G:/mnt/bc/mydev/workingphp/j2me/lib/TrigBaseLibraryPhpM/src/main/java</argument>
+                                <argument>G:/mnt/bc/mydev/workingphp/allbinary_src/allbinary_src_designpatterns_srcPhpM/src/main/java</argument>
+                                <argument>G:/mnt/bc/mydev/workingphp/j2me/NullJ2MELibraryPhpM/src/main/java</argument>
+                                <argument>G:/mnt/bc/mydev/workingphp/j2me/input/platform/me/TouchJ2MENoneJavaLibraryPhpM/src/main/java</argument>
+                                <argument>G:/mnt/bc/mydev/workingphp/replace_these_stub_projects/allbinary_src/NoneOnlyJavaLibraryPhpM/src/main/java</argument>
+                                <argument>G:/mnt/bc/mydev/workingphp/allbinary_src/licensing/ClientInfoBaseJavaLibraryPhpM/src/main/java</argument>
+                                <argument>G:/mnt/bc/mydev/workingphp/allbinary_src/J2SEExceptionLibraryPhpM/src/main/java</argument>
+                                <argument>G:/mnt/bc/mydev/workingphp/j2me/CommonJavaLibraryPhpM/src/main/java</argument>
+                                <argument>G:/mnt/bc/mydev/workingphp/j2me/AndroidResourceLibraryPhpM/src/main/java</argument>
+                                <argument>G:/mnt/bc/mydev/workphp/j2me/android/AndroidToNullLibraryPhpM/src/main/java</argument>
+                                <argument>G:/mnt/bc/mydev/workingphp/graphics/opengl/OpenGLESJavaLibraryPhpM/src/main/java</argument>
+                                <argument>G:/mnt/bc/mydev/workingphp/allbinary_src/logic/BasePreloaderJ2MEJavaLibraryPhpM/src/main/java</argument>
+                                <argument>G:/mnt/bc/mydev/working_thirdpartyphp/embedded/j2me/microemulator/allbinary_custom_android_version/microemulator/microemu-cldcPhp/src/main/java</argument>
+                                <argument>G:/mnt/bc/mydev/workingphp/j2me/media/sound/BasicPlayerJavaLibraryPhpM/src/main/java</argument>
+                                <argument>G:/mnt/bc/mydev/workingphp/j2me/logging/LoggingHTMLAllPhpM/src/main/java</argument>
+                                <argument>G:/mnt/bc/mydev/workingphp/allbinary_src/LogPlayNJavaLibraryPhpM/src/main/java</argument>
+                                <argument>G:/mnt/bc/mydev/working_thirdpartyphp/embedded/j2me/microemulator/2_0_4/microemu-extensions/microemu-jsr-135Php/src/main/java</argument>
+                                <argument>G:/mnt/bc/mydev/workingphp/j2me/media/sound/SoundJ2MELibraryPhpM/src/main/java</argument>
+                                <argument>G:/mnt/bc/mydev/workingphp/graphics/opengl/OpenGLESNullImageJavaLibraryPhpM/src/main/java</argument>
+                                <argument>G:/mnt/bc/mydev/workingphp/j2me/media/MediaDataPhpM/src/main/java</argument>
+                                <argument>G:/mnt/bc/mydev/workingphp/j2me/media/graphics/animation/GameAnimationJavaLibraryPhpM/src/main/java</argument>
+                                <argument>G:/mnt/bc/mydev/workingphp/j2me/games/GameResourceJavaLibraryPhpM/src/main/java</argument>
+                                <argument>G:/mnt/bc/mydev/workingphp/j2me/media/graphics/animation/AnimationResourceJavaLibraryPhpM/src/main/java</argument>
+                                <argument>G:/mnt/bc/mydev/workingphp/j2me/games/GameSoundsJavaLibraryPhpM/src/main/java</argument>
+                                <argument>G:/mnt/bc/mydev/workingphp/j2me/games/GameConfigurationFormJavaLibraryPhpM/src/main/java</argument>
+                                <argument>G:/mnt/bc/mydev/workingphp/j2me/time/TimeJavaLibraryPhpM/src/main/java</argument>
+                                <argument>G:/mnt/bc/mydev/workingphp/j2me/input/AllBinarySensorJavaLibraryPhpM/src/main/java</argument>
+                                <argument>G:/mnt/bc/mydev/workingphp/j2me/GroupLibraryPhpM/src/main/java</argument>
+                                <argument>G:/mnt/bc/mydev/workingphp/j2me/games/GameIntermissionLibraryPhpM/src/main/java</argument>
+                                <argument>G:/mnt/bc/mydev/workingphp/j2me/games/GameInputLibraryPhpM/src/main/java</argument>
+                                <argument>G:/mnt/bc/mydev/workingphp/game/behavior/ArtificialIntelligenceLibraryPhpM/src/main/java</argument>
+                                <argument>G:/mnt/bc/mydev/workingphp/j2me/media/graphics/layer/AllBinaryLayerJavaLibraryPhpM/src/main/java</argument>
+                                <argument>G:/mnt/bc/mydev/workingphp/j2me/EventJ2MELibraryPhpM/src/main/java</argument>
+                                <argument>G:/mnt/bc/mydev/workingphp/j2me/lib/BasicMathLibraryPhpM/src/main/java</argument>
+                                <argument>G:/mnt/bc/mydev/workingphp/j2me/games/GameScoresBaseJavaLibraryPhpM/src/main/java</argument>
+                                <argument>G:/mnt/bc/mydev/workingphp/graphics/opengl/NoSWTJavaLibraryPhpM/src/main/java</argument>
+                                <argument>G:/mnt/bc/mydev/workingphp/j2me/input/AllBinaryGyroSensorJavaLibraryPhpM/src/main/java</argument>
+                                <argument>G:/mnt/bc/mydev/workingphp/j2me/games/GameInputPersistanceLibraryPhpM/src/main/java</argument>
+                                <argument>G:/mnt/bc/mydev/workingphp/j2me/media/sound/NotDeviceSpecificNoMediaMIDP1LibraryPhpM/src/main/java</argument>
+                                <argument>G:/mnt/bc/mydev/workingphp/j2me/input/NoTouchButtonJavaLibraryPhpM/src/main/java</argument>
+                                <argument>G:/mnt/bc/mydev/workingphp/j2me/input/TouchButtonBaseJavaLibraryPhpM/src/main/java</argument>
+                                <argument>G:/mnt/bc/mydev/workingphp/j2me/FullScreenNoneJavaLibraryPhpM/src/main/java</argument>
+                                <argument>G:/mnt/bc/mydev/workingphp/j2me/input/NoSensorJavaLibraryPhpM/src/main/java</argument>
+                                <argument>G:/mnt/bc/mydev/workingphp/j2me/input/platform/pc/GameInputPCMotionJavaLibraryPhpM/src/main/java</argument>
+                                <argument>G:/mnt/bc/mydev/workingphp/j2me/input/platform/pc/GameInputPCJavaLibraryPhpM/src/main/java</argument>
+                                <argument>G:/mnt/bc/mydev/workingphp/j2me/games/licensing/GameLicensingOnlyDemoJavaLibraryPhpM/src/main/java</argument>
+                                <argument>G:/mnt/bc/mydev/workingphp/j2me/games/GameNotificationJavaLibraryPhpM/src/main/java</argument>
+                                <argument>G:/mnt/bc/mydev/workingphp/j2me/games/GameConfigurationJ2MEJavaLibraryPhpM/src/main/java</argument>
+                                <argument>G:/mnt/bc/mydev/workingphp/j2me/games/GameScoresBaseJ2MELibraryPhpM/src/main/java</argument>
+                                <argument>G:/mnt/bc/mydev/workingphp/j2me/media/graphics/NullCustomUIJavaLibraryPhpM/src/main/java</argument>
+                                <argument>G:/mnt/bc/mydev/workingphp/j2me/ProgressJ2MEJavaLibraryPhpM/src/main/java</argument>
+                                <argument>G:/mnt/bc/mydev/workingphp/j2me/ScreenCaptureNoneJavaLibraryPhpM/src/main/java</argument>
+                                <argument>G:/mnt/bc/mydev/workingphp/j2me/business/advertisement/AdvertisementClientNoneJavaLibraryPhpM/src/main/java</argument>
+                                <argument>G:/mnt/bc/mydev/workingphp/j2me/media/graphics/FormJMEJavaLibraryPhpM/src/main/java</argument>
+                                <argument>G:/mnt/bc/mydev/workingphp/j2me/games/licensing/GameLicensingNullJavaLibraryPhpM/src/main/java</argument>
+                                <argument>G:/mnt/bc/mydev/workingphp/j2me/J2MEWindowingJavaLibraryPhpM/src/main/java</argument>
+                                <argument>G:/mnt/bc/mydev/workingphp/allbinary_src/cache/BaseCacheJavaLibraryPhpM/src/main/java</argument>
+                                <argument>G:/mnt/bc/mydev/workingphp/j2me/media/graphics/animation/vector/VectorAnimationBaseJavaLibraryPhpM/src/main/java</argument>
+                                <argument>G:/mnt/bc/mydev/workingphp/j2me/media/graphics/animation/image/ImageJ2MEJavaLibraryPhpM/src/main/java</argument>
+                                <argument>G:/mnt/bc/mydev/workingphp/j2me/games/GameConfigurationJavaLibraryPhpM/src/main/java</argument>
+                                <argument>G:/mnt/bc/mydev/workingphp/j2me/media/graphics/animation/AnimationLibraryPhpM/src/main/java</argument>
+                                <argument>G:/mnt/bc/mydev/workingphp/j2me/lib/TrigJ2MELibraryPhpM/src/main/java</argument>
+                                <argument>G:/mnt/bc/mydev/working_thirdpartyphp/embedded/j2me/microemulator/allbinary_custom_android_version/microemulator/microemu-extensions/microemu-jsr-135Php/src/main/java</argument>
+                                <argument>G:/mnt/bc/mydev/workingphp/j2me/PCResourceLibraryPhpM/src/main/java</argument>
+                                <argument>G:/mnt/bc/mydev/workingphp/j2me/statistics/ApplicationStatisticsJavaLibraryPhpM/src/main/java</argument>
+                                <argument>G:/mnt/bc/mydev/workingphp/j2me/media/graphics/ImageCacheBaseJ2MEJavaLibraryPhpM/src/main/java</argument>
+                                <argument>G:/mnt/bc/mydev/workingphp/j2me/J2MEUtilJavaLibraryPhpM/src/main/java</argument>
+                                <argument>G:/mnt/bc/mydev/workingphp/j2me/DebugJavaLibraryPhpM/src/main/java</argument>
+                                <argument>G:/mnt/bc/mydev/workingphp/j2me/media/graphics/GameResourceNoneJavaLibraryPhpM/src/main/java</argument>
+                                <argument>G:/mnt/bc/mydev/workingphp/replace_these_stub_projects/allbinary_src/J2MEOnlyJavaLibraryPhpM/src/main/java</argument>
+                                <argument>G:/mnt/bc/mydev/workingphp/j2me/J2MEForJ2MEJavaLibraryPhpM/src/main/java</argument>
+                                <argument>G:/mnt/bc/mydev/workingphp/j2me/games/PreGameJ2MEJavaLibraryPhpM/src/main/java</argument>
+                                <argument>G:/mnt/bc/mydev/workingphp/j2me/J2MEColorJavaLibraryPhpM/src/main/java</argument>
+                                <argument>G:/mnt/bc/mydev/workingphp/allbinary_src/hardware/NoSystemJavaLibraryPhpM/src/main/java</argument>
+                                <argument>G:/mnt/bc/mydev/workingphp/j2me/J2MEExceptionLibraryPhpM/src/main/java</argument>
+                                <argument>G:/mnt/bc/mydev/workingphp/graphics/opengl/OpenGLNoneJavaLibraryPhpM/src/main/java</argument>
+                                <argument>G:/mnt/bc/mydev/working_thirdpartyphp/embedded/j2me/microemulator/2_0_4/microemu-midpPhp/src/main/java</argument>
+                                <argument>G:/mnt/bc/mydev/workingphp/j2me/AllBinaryJ2MELibraryPhpM/src/main/java</argument>
+                                <argument>G:/mnt/bc/mydev/workingphp/j2me/statistics/ApplicationStatisticsJ2MELibraryPhpM/src/main/java</argument>
+                                <argument>G:/mnt/bc/mydev/workingphp/graphics/opengl/OpenGLESBaseJavaLibraryPhpM/src/main/java</argument>
+                                <argument>G:/mnt/bc/mydev/workingphp/allbinary_src/ThreadLibraryPhpM/src/main/java</argument>
+                                <argument>G:/mnt/bc/mydev/workingphp/allbinary_src/ThreadJ2MELibraryPhpM/src/main/java</argument>
+                                <argument>G:/mnt/bc/mydev/workingphp/j2me/TempJavaLibraryPhpM/src/main/java</argument>
+                                <argument>G:/mnt/bc/mydev/workingphp/allbinary_src/LogJ2SEJavaLibraryPhpM/src/main/java</argument>
+                                <argument>G:/mnt/bc/mydev/workingphp/allbinary_src/LogPhpM/src/main/java</argument>
+                                <argument>G:/mnt/bc/mydev/workingphp/allbinary_src/LogJ2MEJavaLibraryPhpM/src/main/java</argument>
+                                <argument>G:/mnt/bc/mydev/workingphp/j2me/TempBaseJavaLibraryPhpM/src/main/java</argument>
+                                <argument>G:/mnt/bc/mydev/working_thirdpartyphp/embedded/j2me/microemulator/allbinary_custom_android_version/microemulator/microemu-midpPhp/src/main/java</argument>
+                                <argument>G:/mnt/bc/mydev/working_thirdpartyphp/embedded/j2me/microemulator/microemu-playnPhp/src</argument>
+                                <argument>G:/mnt/bc/mydev/workingphp/j2me/media/graphics/animation/sprite/AllBinarySpriteAnimationJavaLibraryPhpM/src/main/java</argument>
+                                <argument>G:/mnt/bc/mydev/workingphp/j2me/games/GameJ2MELibraryPhpM/src/main/java</argument>
+                                <argument>G:/mnt/bc/mydev/workingphp/allbinary_src/cache/AllBinaryCacheLibraryPhpM/src/main/java</argument>
+                                <argument>G:/mnt/bc/mydev/workingphp/j2me/media/graphics/animation/vector/VectorAnimationJ2MEJavaLibraryPhpM/src/main/java</argument>
+                                <argument>G:/mnt/bc/mydev/workingphp/j2me/media/graphics/VectorJavaLibraryPhpM/src/main/java</argument>
+                                <argument>G:/mnt/bc/mydev/workingphp/j2me/media/graphics/animation/image/AllBinaryImageAnimationJavaLibraryPhpM/src/main/java</argument>
+                                <argument>G:/mnt/bc/mydev/workingphp/j2me/media/graphics/animation/RotationAnimationJavaLibraryPhpM/src/main/java</argument>
+                                <argument>G:/mnt/bc/mydev/workingphp/j2me/media/graphics/animation/image/ImageHTMLJavaLibraryM_1_1Php/src/main/java</argument>
+                                <argument>G:/mnt/bc/mydev/workingphp/j2me/media/graphics/ImageCacheJ2MEJavaLibraryPhpM/src/main/java</argument>
+                                <argument>G:/mnt/bc/mydev/workingphp/graphics/opengl/OpenGLNoneOtherJavaLibraryPhpM/src/main/java</argument>
+                                <argument>G:/mnt/bc/mydev/workingphp/j2me/J2SEForJ2MEJavaLibraryPhpM/src/main/java</argument>
+                                <argument>G:/mnt/bc/mydev/workingphp/j2me/logging/LoggingJ2MEAllPhpM/src/main/java</argument>
+                                <argument>${php.dependency.directory}</argument>
+                                <argument>${php.runtime.directory}</argument>
+                            </arguments>
+                        </configuration>
+                    </execution>
+                </executions>
+            </plugin>
+
+
+            <plugin>
+                <groupId>org.apache.maven.plugins</groupId>
+                <artifactId>maven-source-plugin</artifactId>
+                <version>3.3.1</version>
+                <executions>
+                    <execution>
+                        <id>attach-sources</id>
+                        <goals>
+                            <goal>jar</goal>
+                        </goals>
+                    </execution>
+                </executions>
+            </plugin>
+
+        </plugins>
+
+    </build>
+
+</project>
+

@@ -1,0 +1,61 @@
+<project xmlns="http://maven.apache.org/POM/4.0.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/maven-v4_0_0.xsd">
+    <modelVersion>4.0.0</modelVersion>
+    <groupId>org.allbinary</groupId>
+    <artifactId>AllBinaryAndroidLibraryPOMPhp</artifactId>
+    <packaging>pom</packaging>
+    <!-- AllBinary Platform Version Start -->
+    <version>1.0.0-SNAPSHOT</version>
+    <!-- AllBinary Platform Version End -->
+
+    <name>AllBinaryAndroidLibraryPOMPhp</name>
+    <url>http://www.allbinary.com/</url>
+    <distributionManagement>
+        <snapshotRepository>
+            <id>nexus-snapshots</id>
+            <name>AllBinary Snapshots Nexus</name>
+            <url>https://nexus-allbinary.rhcloud.com/nexus/content/repositories/snapshots/</url>
+        </snapshotRepository>
+        <repository>
+            <id>nexus-releases</id>
+            <name>AllBinary Releases Nexus</name>
+            <url>https://nexus-allbinary.rhcloud.com/nexus/content/repositories/releases/</url>
+        </repository>
+    </distributionManagement>
+
+
+
+    <modules>
+
+        <!--
+        <module>../../OpenGLAndroidJavaLibraryPhpM</module>
+        <module>../../android/AndroidThroughAPI2JavaLibraryPhpM</module>
+        -->
+        
+        <!--
+        <module>../../input/android/MotionInputAndroidResourcesJavaLibraryPhpM</module>
+        -->
+
+        <!--
+        <module>../../android/VirtualKeyboardDynamicJavaLibraryPhpM</module>
+        -->
+        
+        <!-- Several Move to PostPlatforms -->
+        
+        <!--<module>../../media/sound/MusicJ2MEJavaLibraryPhpM</module>-->
+        <!--<module>../../media/sound/NullMusicAndroidJavaLibraryPhpM</module>-->
+        <!--<module>../../media/sound/MusicAndroidJavaLibraryPhpM</module>-->
+
+        <!--
+        <module>../../media/graphics/ImageCacheAndroidJavaLibraryPhpM</module>
+        -->
+                
+        <!-- ../../../../working/allbinary_src/logic/data/file/FileAndroidJavaLibraryM -->
+        <!--<module>../../../allbinary_src/logic/data/file/FileAndroidJavaLibraryPhpM</module>-->
+        
+        <!--<module>../../input/platform/android/MotionInputAndroidResourcesJavaLibraryPhpM</module>-->
+                
+    </modules>
+
+</project>
+
