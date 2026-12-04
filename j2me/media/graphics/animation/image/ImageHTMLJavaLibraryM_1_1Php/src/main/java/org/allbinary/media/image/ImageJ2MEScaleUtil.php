@@ -44,7 +44,7 @@ class ImageJ2MEScaleUtil extends \java\lang\Object_ {
             $originalHTMLImage = $image;
             $originalPlayNImage = $originalHTMLImage->getImage_0();
         }
-        $scaledImage = \javax\microedition\lcdui\Image::createImage_2($width, $height);
+        $scaledImage = \javax\microedition\lcdui\Image::createImageWH_2($width, $height);
         $htmlImage = $scaledImage;
         $canvasImage = $htmlImage->getImage_0();
         $canvasSurface = $htmlImage->getCanvasSurface_1($canvasImage);

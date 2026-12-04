@@ -69,10 +69,20 @@ copy_sources "$dependency_lib_dir" "$check_dir/lib"
 copy_sources "$lib_dir" "$check_dir/lib"
 copy_sources "$lib_dir" "$check_dir/project"
 
-"$php" -n -d memory_limit=-1 -d error_reporting=-1 -d display_errors=stderr "$(cygpath -m "$jcheck")" "$(cygpath -m "$check_dir/lib")" "$(cygpath -m "$check_dir/project")" < /dev/null
+# Tier 3: jcheck runs every static initializer of the program (runtime, dependencies, project); one that leaves a Java
+# exception prints "PHP static initializer <class> left exception <type>" and is reset, a PHP error fails the check, and
+# the run ends with "PHP static initializers run: N (K left an exception)" (a run without that line fails the module).
+# memory_limit 3500M keeps php under 4 GB.
+check_output="$check_dir/jcheck.out"
+"$php" -n -d memory_limit=3500M -d error_reporting=-1 -d display_errors=stderr "$(cygpath -m "$jcheck")" "$(cygpath -m "$check_dir/lib")" "$(cygpath -m "$check_dir/project")" < /dev/null > "$check_output"
 status=$?
+cat "$check_output"
 
 echo "PHP files checked: $project_count"
+if ! grep -q '^PHP static initializers run: ' "$check_output"; then
+    echo "PHP build failures: jcheck printed no static initializer count line" >&2
+    status=1
+fi
 if [ "$status" -ne 0 ]; then
     echo "PHP build failures: jcheck exit $status" >&2
     if [ "$fail_on_error" = "true" ]; then

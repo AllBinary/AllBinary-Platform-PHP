@@ -89,7 +89,7 @@ class ImageModifierUtil extends \java\lang\Object_ {
     }
     public function copy_4($imageArray, $index, $image, $image3) {
         try {
-            $image2 = \javax\microedition\lcdui\Image::createImage_2($image3->width_0(), $image3->height_0());
+            $image2 = \javax\microedition\lcdui\Image::createImageWH_2($image3->width_0(), $image3->height_0());
             $graphics = $image2->getGraphics_0();
             $graphics->drawImage_4($image, 0, 0, \org\allbinary\graphics\Anchor::$TOP_LEFT);
             $imageArray[$index] = $image2;

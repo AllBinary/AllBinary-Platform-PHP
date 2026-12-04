@@ -101,7 +101,7 @@ class TrueTypeFontUtil extends \org\allbinary\emulator\device\TrueTypeFontUtilBa
         $cellsPerRow5 = \JR::arith('MULTIPLY', $this->CELLS_PER_ROW, 5);
         $cellsPerRow6 = \JR::arith('MULTIPLY', $this->CELLS_PER_ROW, 6);
         $cellsPerRow7 = \JR::arith('MULTIPLY', $this->CELLS_PER_ROW, 7);
-        $image = \javax\microedition\lcdui\Image::createImage_2($this->textureSize, $this->textureSize);
+        $image = \javax\microedition\lcdui\Image::createImageWH_2($this->textureSize, $this->textureSize);
         $graphics = $image->getGraphics_0();
         $graphics->setColor_1($basicColor->intValue_0());
         $biggestHeight = 0;

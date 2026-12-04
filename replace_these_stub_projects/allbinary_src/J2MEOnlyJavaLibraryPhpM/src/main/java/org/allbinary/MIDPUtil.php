@@ -27,19 +27,19 @@ class MIDPUtil extends \java\lang\Object_ {
         return self::$instance;
     }
     public function createImageWH_2($width, $height) {
-        return \javax\microedition\lcdui\Image::createImage_2($width, $height);
+        return \javax\microedition\lcdui\Image::createImageWH_2($width, $height);
     }
     public function createImageFromByteArray_3($imageData, $imageOffset, $imageLength) {
-        return \javax\microedition\lcdui\Image::createImage_3($imageData, $imageOffset, $imageLength);
+        return \javax\microedition\lcdui\Image::createImageFromByteArray_3($imageData, $imageOffset, $imageLength);
     }
     public function createImageFromInputStream_1($inputStream) {
-        return \javax\microedition\lcdui\Image::createImage_1($inputStream);
+        return \javax\microedition\lcdui\Image::createImageFromInputStream_1($inputStream);
     }
     public function createPlayerFromInputStream_2($inputStream, $type) {
-        return \javax\microedition\media\Manager::createPlayer_2($inputStream, $type);
+        return \javax\microedition\media\Manager::createPlayerFromInputStream_2($inputStream, $type);
     }
     public function appendItem_2($form, $item) {
-        return $form->append_1($item);
+        return $form->appendItem_1($item);
     }
 }
 
