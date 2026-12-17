@@ -107,6 +107,7 @@
 
 
 
+    <!-- Planned language build: PlannedLanguagePomBuildUpdater -->
     <build>
         <plugins>
             <plugin>
@@ -194,8 +195,6 @@
                                 <argument>G:/mnt/bc/mydev/workingphp/allbinary_src/hardware/NoHardwareJavaLibraryPhpM/src/main/java</argument>
                                 <argument>G:/mnt/bc/mydev/workingphp/allbinary_src/J2SEExceptionLibraryPhpM/src/main/java</argument>
                                 <argument>G:/mnt/bc/mydev/workingphp/j2me/logging/LoggingJ2MEExceptionPhpM/src/main/java</argument>
-                                <argument>G:/mnt/bc/mydev/workingphp/allbinary_src/hardware/AndroidSystemJavaLibraryPhpM/src/main/java</argument>
-                                <argument>G:/mnt/bc/mydev/workingphp/j2me/android/VirtualKeyboardJavaLibraryPhpM/src/main/java</argument>
                                 <argument>G:/mnt/bc/mydev/workingphp/allbinary_src/logic/BasePreloaderFileJavaLibraryPhpM/src/main/java</argument>
                                 <argument>G:/mnt/bc/mydev/workingphp/j2me/games/GameConfigurationJ2MEJavaLibraryPhpM/src/main/java</argument>
                                 <argument>G:/mnt/bc/mydev/AllBinary-Platform-Integrationphp/embedded/j2me/microemulator/custom/MicroEmulatorCustomJavaLibraryPhpM/src/main/java</argument>
@@ -229,14 +228,11 @@
                                 <argument>G:/mnt/bc/mydev/workingphp/allbinary_src/LogNoPlatformJavaLibraryPhpM/src/main/java</argument>
                                 <argument>G:/mnt/bc/mydev/workingphp/j2me/TempJavaLibraryPhpM/src/main/java</argument>
                                 <argument>G:/mnt/bc/mydev/workingphp/replace_these_stub_projects/allbinary_src/J2MEJsInteropCompatibilityJavaLibraryPhpM/src/main/java</argument>
-                                <argument>G:/mnt/bc/mydev/workingphp/j2me/AndroidResourceLibraryPhpM/src/main/java</argument>
-                                <argument>G:/mnt/bc/mydev/workphp/j2me/android/AndroidToNullLibraryPhpM/src/main/java</argument>
                                 <argument>G:/mnt/bc/mydev/workingphp/j2me/games/GameConfigurationJavaLibraryPhpM/src/main/java</argument>
                                 <argument>G:/mnt/bc/mydev/workingphp/graphics/opengl/OpenGLNoneOtherJavaLibraryPhpM/src/main/java</argument>
                                 <argument>G:/mnt/bc/mydev/workingphp/graphics/opengl/OpenGLESJavaLibraryPhpM/src/main/java</argument>
                                 <argument>G:/mnt/bc/mydev/workingphp/j2me/J2MEWindowingJavaLibraryPhpM/src/main/java</argument>
                                 <argument>G:/mnt/bc/mydev/workingphp/j2me/media/graphics/FormJMEJavaLibraryPhpM/src/main/java</argument>
-                                <argument>G:/mnt/bc/mydev/working_thirdpartyphp/embedded/j2me/microemulator/allbinary_custom_android_version/microemulator/microemu-cldcPhp/src/main/java</argument>
                                 <argument>G:/mnt/bc/mydev/workingphp/allbinary_src/ThreadLibraryPhpM/src/main/java</argument>
                                 <argument>G:/mnt/bc/mydev/workingphp/j2me/J2MEColorJavaLibraryPhpM/src/main/java</argument>
                                 <argument>G:/mnt/bc/mydev/workingphp/j2me/time/TimeJavaLibraryPhpM/src/main/java</argument>
@@ -259,7 +255,6 @@
                                 <argument>G:/mnt/bc/mydev/workingphp/j2me/CommonJavaLibraryPhpM/src/main/java</argument>
                                 <argument>G:/mnt/bc/mydev/workingphp/allbinary_src/LogPhpM/src/main/java</argument>
                                 <argument>G:/mnt/bc/mydev/workingphp/j2me/TempBaseJavaLibraryPhpM/src/main/java</argument>
-                                <argument>G:/mnt/bc/mydev/working_thirdpartyphp/embedded/j2me/microemulator/allbinary_custom_android_version/microemulator/microemu-midpPhp/src/main/java</argument>
                                 <argument>G:/mnt/bc/mydev/workingphp/j2me/games/PreGameJ2MEJavaLibraryPhpM/src/main/java</argument>
                                 <argument>G:/mnt/bc/mydev/workingphp/j2me/media/graphics/NullCustomUIPreJavaLibraryPhpM/src/main/java</argument>
                                 <argument>G:/mnt/bc/mydev/workingphp/j2me/media/graphics/ImageCacheJ2MEJavaLibraryPhpM/src/main/java</argument>

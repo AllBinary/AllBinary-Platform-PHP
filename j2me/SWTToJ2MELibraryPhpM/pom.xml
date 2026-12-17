@@ -157,23 +157,21 @@
             <optional>true</optional>
         </dependency>
                 
-        <!-- The SWT jar has no Php sources so the NoSWT org.eclipse.swt.widgets.Display stub is used like Lua and Go (PlannedLanguageSwtPomFixer) -->
+        <!-- Hack integration s3 (from the Mach integration pom, Mach s1; Io s1 the same): the converted SWT (AllBinary-Platform-Integrationphp swt module);
+             before, the NoSWT Display stub (PlannedLanguageSwtPomFixer) because the SWT jar had no Php sources
         <dependency>
             <groupId>org.allbinary</groupId>
             <artifactId>NoSWTJavaLibraryPhp</artifactId>
-            <!-- AllBinary Platform Version Start -->
             <version>1.0.0-SNAPSHOT</version>
-            <!-- AllBinary Platform Version End -->
             <optional>true</optional>
         </dependency>
-<!-- PlannedLanguageSwtPomFixer: the SWT jar has no planned language version
+        -->
         <dependency>
             <groupId>org.eclipse.swt</groupId>
             <artifactId>org.eclipse.swt.win32.win32.x86_64Php</artifactId>
             <version>4.4.2.0</version>
             <optional>true</optional>
         </dependency>
-        -->
 
 <!--
         <dependency>
@@ -202,10 +200,26 @@
             <version>3.0.0-SNAPSHOT</version>
             <optional>true</optional>
         </dependency>
+        <!-- Hack integration s3 (from the Mach integration pom, Mach s1; Io s1 the same) (from the Teal integration pom, Teal s9): the classes microemu-javase-swt takes from its own optional
+             dependencies (the real SWT SWTProcessorUtil of SWTJavaLibraryPhp, not the NoSWT stub; Player/Controllable/Control of
+             jsr-135-no-javax, not the multiplayer AllBinaryGameClientBase Player) -->
+        <dependency>
+            <groupId>org.allbinary</groupId>
+            <artifactId>SWTJavaLibraryPhp</artifactId>
+            <version>1.0.0-SNAPSHOT</version>
+            <optional>true</optional>
+        </dependency>
+        <dependency>
+            <groupId>org.microemu</groupId>
+            <artifactId>microemu-jsr-135-no-javaxPhp</artifactId>
+            <version>3.0.0-SNAPSHOT</version>
+            <optional>true</optional>
+        </dependency>
     </dependencies>
 
 
 
+    <!-- Planned language build: PlannedLanguagePomBuildUpdater -->
     <build>
 
         <plugins>
@@ -289,8 +303,6 @@
                                 <argument>G:/mnt/bc/mydev/workingphp/j2me/media/sound/NoPlayerJavaLibraryPhpM/src/main/java</argument>
                                 <argument>G:/mnt/bc/mydev/workingphp/allbinary_src/cache/BaseCacheJavaLibraryPhpM/src/main/java</argument>
                                 <argument>G:/mnt/bc/mydev/workingphp/allbinary_src/logic/data/file/FileJavaLibraryPhpM/src/main/java</argument>
-                                <argument>G:/mnt/bc/mydev/workingphp/allbinary_src/hardware/AndroidSystemJavaLibraryPhpM/src/main/java</argument>
-                                <argument>G:/mnt/bc/mydev/workingphp/j2me/android/VirtualKeyboardJavaLibraryPhpM/src/main/java</argument>
                                 <argument>G:/mnt/bc/mydev/workingphp/allbinary_src/logic/BasePreloaderFileJavaLibraryPhpM/src/main/java</argument>
                                 <argument>G:/mnt/bc/mydev/workingphp/j2me/games/GameConfigurationJ2MEJavaLibraryPhpM/src/main/java</argument>
                                 <argument>G:/mnt/bc/mydev/AllBinary-Platform-Integrationphp/embedded/j2me/microemulator/custom/MicroEmulatorCustomJavaLibraryPhpM/src/main/java</argument>
@@ -323,16 +335,12 @@
                                 <argument>G:/mnt/bc/mydev/workingphp/j2me/media/graphics/GameResourceNoneJavaLibraryPhpM/src/main/java</argument>
                                 <argument>G:/mnt/bc/mydev/working_thirdpartyphp/embedded/j2me/microemulator/2_0_4/microemu-cldcPhp/src/main/java</argument>
                                 <argument>G:/mnt/bc/mydev/workingphp/replace_these_stub_projects/allbinary_src/J2MEJsInteropCompatibilityJavaLibraryPhpM/src/main/java</argument>
-                                <argument>G:/mnt/bc/mydev/workingphp/j2me/AndroidResourceLibraryPhpM/src/main/java</argument>
-                                <argument>G:/mnt/bc/mydev/workphp/j2me/android/AndroidToNullLibraryPhpM/src/main/java</argument>
                                 <argument>G:/mnt/bc/mydev/workingphp/j2me/games/GameConfigurationJavaLibraryPhpM/src/main/java</argument>
                                 <argument>G:/mnt/bc/mydev/workingphp/graphics/opengl/OpenGLESJavaLibraryPhpM/src/main/java</argument>
                                 <argument>G:/mnt/bc/mydev/workingphp/j2me/J2MEWindowingJavaLibraryPhpM/src/main/java</argument>
                                 <argument>G:/mnt/bc/mydev/workingphp/j2me/media/graphics/FormJMEJavaLibraryPhpM/src/main/java</argument>
                                 <argument>G:/mnt/bc/mydev/workingphp/j2me/J2SEForJ2MEJavaLibraryPhpM/src/main/java</argument>
-                                <argument>G:/mnt/bc/mydev/working_thirdpartyphp/embedded/j2me/microemulator/allbinary_custom_android_version/microemulator/microemu-cldcPhp/src/main/java</argument>
                                 <argument>G:/mnt/bc/mydev/working_thirdpartyphp/embedded/j2me/microemulator/2_0_4/microemu-injectedPhp/src/main/java</argument>
-                                <argument>G:/mnt/bc/mydev/working_thirdpartyphp/embedded/j2me/microemulator/2_0_4/microemu-javasePhp/src/main/java</argument>
                                 <argument>G:/mnt/bc/mydev/workingphp/j2me/lib/BasicMathLibraryPhpM/src/main/java</argument>
                                 <argument>G:/mnt/bc/mydev/workingphp/j2me/J2MEUtilJavaLibraryPhpM/src/main/java</argument>
                                 <argument>G:/mnt/bc/mydev/workingphp/replace_these_stub_projects/allbinary_src/NoneOnlyJavaLibraryPhpM/src/main/java</argument>
@@ -355,8 +363,6 @@
                                 <argument>G:/mnt/bc/mydev/workingphp/j2me/CommonJavaLibraryPhpM/src/main/java</argument>
                                 <argument>G:/mnt/bc/mydev/workingphp/allbinary_src/LogPhpM/src/main/java</argument>
                                 <argument>G:/mnt/bc/mydev/workingphp/j2me/TempBaseJavaLibraryPhpM/src/main/java</argument>
-                                <argument>G:/mnt/bc/mydev/working_thirdpartyphp/embedded/j2me/microemulator/allbinary_custom_android_version/microemulator/microemu-midpPhp/src/main/java</argument>
-                                <argument>G:/mnt/bc/mydev/working_thirdpartyphp/embedded/j2me/microemulator/2_0_4/microemu-javase-swtPhp/src/main/java</argument>
                                 <argument>G:/mnt/bc/mydev/workingphp/allbinary_src/ThreadJ2MELibraryPhpM/src/main/java</argument>
                                 <argument>G:/mnt/bc/mydev/workingphp/j2me/TempJavaLibraryPhpM/src/main/java</argument>
                                 <argument>G:/mnt/bc/mydev/workingphp/graphics/opengl/OpenGLESBaseJavaLibraryPhpM/src/main/java</argument>

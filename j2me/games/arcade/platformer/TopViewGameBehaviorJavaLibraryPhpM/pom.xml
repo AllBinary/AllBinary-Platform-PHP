@@ -102,6 +102,7 @@
         
     </dependencies>
 
+    <!-- Planned language build: PlannedLanguagePomBuildUpdater -->
     <build>
         <plugins>
             <plugin>
@@ -156,8 +157,6 @@
                                 <argument>G:/mnt/bc/mydev/AllBinary-Platform-Integrationphp/graphics/opengl/min3d/Min3dBaseJavaLibraryPhpM/src/main/java</argument>
                                 <argument>G:/mnt/bc/mydev/workingphp/graphics/opengl/OpenGLJ2MENoneJavaLibraryPhpM/src/main/java</argument>
                                 <argument>G:/mnt/bc/mydev/workingphp/allbinary_src/licensing/ClientInfoLicensingJavaLibraryPhpM/src/main/java</argument>
-                                <argument>G:/mnt/bc/mydev/workingphp/allbinary_src/hardware/AndroidSystemJavaLibraryPhpM/src/main/java</argument>
-                                <argument>G:/mnt/bc/mydev/workingphp/j2me/android/VirtualKeyboardJavaLibraryPhpM/src/main/java</argument>
                                 <argument>G:/mnt/bc/mydev/workingphp/allbinary_src/logic/BasePreloaderFileJavaLibraryPhpM/src/main/java</argument>
                                 <argument>G:/mnt/bc/mydev/AllBinary-Platform-Integrationphp/embedded/j2me/microemulator/custom/MicroEmulatorCustomJavaLibraryPhpM/src/main/java</argument>
                                 <argument>G:/mnt/bc/mydev/workingphp/graphics/opengl/OpenGLESFileConfigurationJavaLibraryPhpM/src/main/java</argument>
@@ -169,10 +168,7 @@
                                 <argument>G:/mnt/bc/mydev/workingphp/store/ThirdPartyStoreJavaLibraryPhpM/src/main/java</argument>
                                 <argument>G:/mnt/bc/mydev/workingphp/allbinary_src/logic/data/file/FileJavaLibraryPhpM/src/main/java</argument>
                                 <argument>G:/mnt/bc/mydev/workingphp/j2me/media/graphics/animation/image/ImageJ2MEJavaLibraryPhpM/src/main/java</argument>
-                                <argument>G:/mnt/bc/mydev/workingphp/j2me/AndroidResourceLibraryPhpM/src/main/java</argument>
-                                <argument>G:/mnt/bc/mydev/workphp/j2me/android/AndroidToNullLibraryPhpM/src/main/java</argument>
                                 <argument>G:/mnt/bc/mydev/workingphp/graphics/opengl/OpenGLESJavaLibraryPhpM/src/main/java</argument>
-                                <argument>G:/mnt/bc/mydev/working_thirdpartyphp/embedded/j2me/microemulator/allbinary_custom_android_version/microemulator/microemu-cldcPhp/src/main/java</argument>
                                 <argument>G:/mnt/bc/mydev/workingphp/j2me/input/TouchScreenJavaLibraryPhpM/src/main/java</argument>
                                 <argument>G:/mnt/bc/mydev/workingphp/j2me/media/graphics/FormJavaLibraryPhpM/src/main/java</argument>
                                 <argument>G:/mnt/bc/mydev/workingphp/j2me/media/graphics/FormValidationJavaLibraryPhpM/src/main/java</argument>
@@ -198,7 +194,6 @@
                                 <argument>G:/mnt/bc/mydev/workingphp/allbinary_src/hardware/NoHardwareJavaLibraryPhpM/src/main/java</argument>
                                 <argument>G:/mnt/bc/mydev/workingphp/j2me/media/graphics/animation/image/AllBinaryImageAnimationJavaLibraryPhpM/src/main/java</argument>
                                 <argument>G:/mnt/bc/mydev/workingphp/j2me/media/graphics/layer/AllBinaryTiledLayerJavaLibraryPhpM/src/main/java</argument>
-                                <argument>G:/mnt/bc/mydev/working_thirdpartyphp/embedded/j2me/microemulator/allbinary_custom_android_version/microemulator/microemu-midpPhp/src/main/java</argument>
                                 <argument>G:/mnt/bc/mydev/workingphp/j2me/media/graphics/geography/GeographicPathFindingLibraryPhpM/src/main/java</argument>
                                 <argument>G:/mnt/bc/mydev/workingphp/j2me/games/PickupLayerJavaLibraryPhpM/src/main/java</argument>
                                 <argument>G:/mnt/bc/mydev/workingphp/j2me/business/advertisement/AllBinaryAdvertisementClientJavaLibraryPhpM/src/main/java</argument>
