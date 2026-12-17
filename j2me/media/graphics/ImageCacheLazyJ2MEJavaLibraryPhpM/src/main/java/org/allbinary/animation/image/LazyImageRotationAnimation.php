@@ -36,7 +36,7 @@ class LazyImageRotationAnimation extends \org\allbinary\animation\RotationAnimat
         $this->scaleProperties = $scaleProperties;
         $this->NULL_INDEX_ANIMATION = \org\allbinary\animation\NullRotationAnimationFactory::getFactoryInstance_0()->getInstance_1(0);
         
-        $this->animation = (new \org\allbinary\animation\image\LazyImageRotationAnimation_ActualRotationAnimation())->jinit_LazyImageRotationAnimation_ActualRotationAnimation_1($this);
+        $this->animation = \JR::capture(new \org\allbinary\animation\image\LazyImageRotationAnimation_ActualRotationAnimation(), ['animationBehavior' => $animationBehavior, 'jouter' => $this])->jinit_LazyImageRotationAnimation_ActualRotationAnimation_1($this);
         return $this;
     }
     public function setRealAnimation_0() {
@@ -191,6 +191,8 @@ class LazyImageRotationAnimation extends \org\allbinary\animation\RotationAnimat
 }
 
 class LazyImageRotationAnimation_ActualRotationAnimation extends \org\allbinary\animation\RotationAnimation {
+    public $animationBehavior = null;
+    public $jouter = null;
     public $lazyImageRotationAnimation = null;
     public $index = 0;
     public static $jci_LazyImageRotationAnimation_ActualRotationAnimation = false;
