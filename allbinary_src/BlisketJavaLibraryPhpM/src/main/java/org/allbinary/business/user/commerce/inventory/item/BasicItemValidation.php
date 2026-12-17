@@ -98,16 +98,16 @@ class BasicItemValidation extends \org\allbinary\logic\control\validate\Validati
                 return false;
             }
             return true;
-        } catch (\Throwable $jxN70086) {
-            $jcN70086 = \JR::caught($jxN70086);
-            if (($jcN70086 instanceof \java\lang\Exception)) {
-                $e = $jcN70086;
+        } catch (\Throwable $jxN71251) {
+            $jcN71251 = \JR::caught($jxN71251);
+            if (($jcN71251 instanceof \java\lang\Exception)) {
+                $e = $jcN71251;
             if (\JV::contains_1(\org\allbinary\logic\communication\log\config\type\LogConfigTypes::$LOGGING, \org\allbinary\logic\communication\log\config\type\LogConfigTypeFactory::getInstance_0()->SQLTAGSERROR)) {
                 $this->logUtil->put_4('Failed to validate form', $this, $this->commonStrings->IS_VALID, $e);
             }
             return false;
             } else {
-                throw $jxN70086;
+                throw $jxN71251;
             }
         }
     }
@@ -182,16 +182,16 @@ class BasicItemValidation extends \org\allbinary\logic\control\validate\Validati
                 $stringBuffer->append_1((('Special item value is invalid. Must be number < ' . (\org\allbinary\logic\communication\sql\AbSqlData::$MAXNUM)) . ' and > 0 digits.<br />'));
             }
             return $stringBuffer->toString_0();
-        } catch (\Throwable $jxN73474) {
-            $jcN73474 = \JR::caught($jxN73474);
-            if (($jcN73474 instanceof \java\lang\Exception)) {
-                $e = $jcN73474;
+        } catch (\Throwable $jxN74639) {
+            $jcN74639 = \JR::caught($jxN74639);
+            if (($jcN74639 instanceof \java\lang\Exception)) {
+                $e = $jcN74639;
             if (\JV::contains_1(\org\allbinary\logic\communication\log\config\type\LogConfigTypes::$LOGGING, \org\allbinary\logic\communication\log\config\type\LogConfigTypeFactory::getInstance_0()->SQLTAGSERROR)) {
                 $this->logUtil->put_4('Failed to generate validation error info', $this, 'validationInfo()', $e);
             }
             return 'Error Validating Form';
             } else {
-                throw $jxN73474;
+                throw $jxN74639;
             }
         }
     }

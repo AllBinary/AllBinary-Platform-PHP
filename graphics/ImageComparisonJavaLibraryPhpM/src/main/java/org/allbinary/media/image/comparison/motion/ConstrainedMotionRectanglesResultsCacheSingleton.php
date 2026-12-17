@@ -20,13 +20,13 @@ class ConstrainedMotionRectanglesResultsCacheSingleton extends \java\lang\Object
             $logUtil->putF_3($commonStrings->START, $instance, $STATIC_BLOCK);
             self::$cacheInterface = \org\allbinary\logic\util\cache\CacheInterfaceFactory::getInstance_2(\org\allbinary\logic\util\cache\CacheTypeFactory::getInstance_0()->CACHE, \org\allbinary\logic\util\cache\CachePolicyFactory::getInstance_0()->ONE_MINUTE_FIVE_MAX);
             $logUtil->putF_3($commonStrings->END, $instance, $STATIC_BLOCK);
-        } catch (\Throwable $jxN67910) {
-            $jcN67910 = \JR::caught($jxN67910);
-            if (($jcN67910 instanceof \java\lang\Exception)) {
-                $e = $jcN67910;
+        } catch (\Throwable $jxN67929) {
+            $jcN67929 = \JR::caught($jxN67929);
+            if (($jcN67929 instanceof \java\lang\Exception)) {
+                $e = $jcN67929;
             $logUtil->put_4($commonStrings->EXCEPTION, $instance, $STATIC_BLOCK, $e);
             } else {
-                throw $jxN67910;
+                throw $jxN67929;
             }
         }
     }

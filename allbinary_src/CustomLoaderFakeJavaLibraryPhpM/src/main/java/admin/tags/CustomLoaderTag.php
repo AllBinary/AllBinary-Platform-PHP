@@ -35,15 +35,15 @@ class CustomLoaderTag extends \tags\CustomTagSupport {
             $urlGlobals = (new \org\allbinary\globals\AppUrlGlobals())->jinit_AppUrlGlobals_0();
             $urlGlobals->setWebappPath_1($this->webappPath);
             \org\allbinary\globals\URLGLOBALS::init_1($urlGlobals);
-        } catch (\Throwable $jxN69125) {
-            $jcN69125 = \JR::caught($jxN69125);
-            if (($jcN69125 instanceof \java\lang\Exception)) {
-                $e = $jcN69125;
+        } catch (\Throwable $jxN69150) {
+            $jcN69150 = \JR::caught($jxN69150);
+            if (($jcN69150 instanceof \java\lang\Exception)) {
+                $e = $jcN69150;
             if (\JV::contains_1(\org\allbinary\logic\communication\log\config\type\LogConfigTypes::$LOGGING, \org\allbinary\logic\communication\log\config\type\LogConfigTypeFactory::getInstance_0()->JSPTAGERROR)) {
                 $this->logUtil->put_4($this->commonStrings->EXCEPTION, $this, 'setCustomLoaderWebappPath()', $e);
             }
             } else {
-                throw $jxN69125;
+                throw $jxN69150;
             }
         }
     }
@@ -58,18 +58,18 @@ class CustomLoaderTag extends \tags\CustomTagSupport {
                 }
             }
             return static::$SKIP_BODY;
-        } catch (\Throwable $jxN69430) {
-            $jcN69430 = \JR::caught($jxN69430);
-            if (($jcN69430 instanceof \org\allbinary\logic\system\security\licensing\LicensingException)) {
-                $e = $jcN69430;
+        } catch (\Throwable $jxN69455) {
+            $jcN69455 = \JR::caught($jxN69455);
+            if (($jcN69455 instanceof \org\allbinary\logic\system\security\licensing\LicensingException)) {
+                $e = $jcN69455;
             \org\allbinary\logic\communication\http\request\AbResponseHandler::sendJspTagLicensingRedirect_2($this->pageContext, $e);
             return static::$SKIP_BODY;
-            } else if (($jcN69430 instanceof \java\lang\Exception)) {
-                $e = $jcN69430;
+            } else if (($jcN69455 instanceof \java\lang\Exception)) {
+                $e = $jcN69455;
             \org\allbinary\logic\communication\http\request\AbResponseHandler::sendJspTagRedirect_2($this->pageContext, $e);
             return static::$SKIP_BODY;
             } else {
-                throw $jxN69430;
+                throw $jxN69455;
             }
         }
     }

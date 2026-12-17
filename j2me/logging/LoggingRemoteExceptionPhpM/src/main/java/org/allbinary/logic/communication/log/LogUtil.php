@@ -75,14 +75,14 @@ class LogUtil extends \java\lang\Object_ {
                     $this->stringBuffer->append_1(\org\allbinary\canvas\SpecialMessageUtil::getInstance_0()->get_0());
                     $hashtable->put_2($this->MESSAGE, $this->stringBuffer->toString_0());
                     (new \org\allbinary\logic\communication\log\XmlRpcRemoteLogClient())->jinit_XmlRpcRemoteLogClient_1($this->abeClientInformation)->get_1($hashtable);
-                } catch (\Throwable $jxN70953) {
-                    $jcN70953 = \JR::caught($jxN70953);
+                } catch (\Throwable $jxN71040) {
+                    $jcN71040 = \JR::caught($jxN71040);
                     if (true) {
-                        $e = $jcN70953;
+                        $e = $jcN71040;
                     \java\lang\System::$out->println_1('Exception');
                     $e->printStackTrace_0();
                     } else {
-                        throw $jxN70953;
+                        throw $jxN71040;
                     }
                 }
             }

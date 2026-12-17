@@ -74,13 +74,13 @@ class PathAnimation extends \org\allbinary\animation\Animation {
                     }
                 }
             }
-        } catch (\Throwable $jxN76357) {
-            $jcN76357 = \JR::caught($jxN76357);
-            if (($jcN76357 instanceof \java\lang\Exception)) {
-                $e = $jcN76357;
+        } catch (\Throwable $jxN76482) {
+            $jcN76482 = \JR::caught($jxN76482);
+            if (($jcN76482 instanceof \java\lang\Exception)) {
+                $e = $jcN76482;
             $this->logUtil->putF_3('Cleared Target', $this, \org\allbinary\graphics\displayable\CanvasStrings::getInstance_0()->PAINT);
             } else {
-                throw $jxN76357;
+                throw $jxN76482;
             }
         }
     }

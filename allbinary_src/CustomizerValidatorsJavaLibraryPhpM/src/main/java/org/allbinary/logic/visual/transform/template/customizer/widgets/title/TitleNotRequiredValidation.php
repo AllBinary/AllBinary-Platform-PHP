@@ -50,16 +50,16 @@ class TitleNotRequiredValidation extends \org\allbinary\logic\visual\transform\t
                 $this->logUtil->putF_3($stringBuffer->toString_0(), $this, $this->commonStrings->IS_VALID);
             }
             return $valid;
-        } catch (\Throwable $jxN69625) {
-            $jcN69625 = \JR::caught($jxN69625);
-            if (($jcN69625 instanceof \java\lang\Exception)) {
-                $e = $jcN69625;
+        } catch (\Throwable $jxN70788) {
+            $jcN70788 = \JR::caught($jxN70788);
+            if (($jcN70788 instanceof \java\lang\Exception)) {
+                $e = $jcN70788;
             if (\JV::contains_1(\org\allbinary\logic\communication\log\config\type\LogConfigTypes::$LOGGING, \org\allbinary\logic\communication\log\config\type\LogConfigTypeFactory::getInstance_0()->VIEWERROR)) {
                 $this->logUtil->put_4('Failed to validate form', $this, $this->commonStrings->IS_VALID, $e);
             }
             return false;
             } else {
-                throw $jxN69625;
+                throw $jxN70788;
             }
         }
     }
@@ -68,16 +68,16 @@ class TitleNotRequiredValidation extends \org\allbinary\logic\visual\transform\t
             $stringBuffer = (new \org\allbinary\logic\string\StringMaker())->jinit_StringMaker_0();
             $stringBuffer->append_1('Title is not valid.');
             return $stringBuffer->toString_0();
-        } catch (\Throwable $jxN70423) {
-            $jcN70423 = \JR::caught($jxN70423);
-            if (($jcN70423 instanceof \java\lang\Exception)) {
-                $e = $jcN70423;
+        } catch (\Throwable $jxN71586) {
+            $jcN71586 = \JR::caught($jxN71586);
+            if (($jcN71586 instanceof \java\lang\Exception)) {
+                $e = $jcN71586;
             if (\JV::contains_1(\org\allbinary\logic\communication\log\config\type\LogConfigTypes::$LOGGING, \org\allbinary\logic\communication\log\config\type\LogConfigTypeFactory::getInstance_0()->VIEWERROR)) {
                 $this->logUtil->put_4('Failed to generate validation error info', $this, 'validationInfo()', $e);
             }
             return 'Error Validating Form';
             } else {
-                throw $jxN70423;
+                throw $jxN71586;
             }
         }
     }

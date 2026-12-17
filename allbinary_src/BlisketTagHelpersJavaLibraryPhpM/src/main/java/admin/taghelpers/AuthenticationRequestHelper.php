@@ -73,16 +73,16 @@ class AuthenticationRequestHelper extends \admin\taghelpers\TagHelper {
                 $this->logUtil->putF_3(('Generated New Password For: ' . \JR::s($userName)), $this, 'newPassword()');
             }
             return true;
-        } catch (\Throwable $jxN73211) {
-            $jcN73211 = \JR::caught($jxN73211);
-            if (($jcN73211 instanceof \java\lang\Exception)) {
-                $e = $jcN73211;
+        } catch (\Throwable $jxN73376) {
+            $jcN73376 = \JR::caught($jxN73376);
+            if (($jcN73376 instanceof \java\lang\Exception)) {
+                $e = $jcN73376;
             if (\JV::contains_1(\org\allbinary\logic\communication\log\config\type\LogConfigTypes::$LOGGING, \org\allbinary\logic\communication\log\config\type\LogConfigTypeFactory::getInstance_0()->TAGHELPERERROR)) {
                 $this->logUtil->put_4($this->commonStrings->EXCEPTION, $this, 'newPassword()', $e);
             }
             return false;
             } else {
-                throw $jxN73211;
+                throw $jxN73376;
             }
         }
     }
@@ -125,16 +125,16 @@ class AuthenticationRequestHelper extends \admin\taghelpers\TagHelper {
                 $this->logUtil->putF_3('Authentication Failed', $this, 'changePassword()');
             }
             return false;
-        } catch (\Throwable $jxN74380) {
-            $jcN74380 = \JR::caught($jxN74380);
-            if (($jcN74380 instanceof \java\lang\Exception)) {
-                $e = $jcN74380;
+        } catch (\Throwable $jxN74545) {
+            $jcN74545 = \JR::caught($jxN74545);
+            if (($jcN74545 instanceof \java\lang\Exception)) {
+                $e = $jcN74545;
             if (\JV::contains_1(\org\allbinary\logic\communication\log\config\type\LogConfigTypes::$LOGGING, \org\allbinary\logic\communication\log\config\type\LogConfigTypeFactory::getInstance_0()->TAGHELPERERROR)) {
                 $this->logUtil->put_4('Authentication Failed', $this, 'changePassword()', $e);
             }
             return false;
             } else {
-                throw $jxN74380;
+                throw $jxN74545;
             }
         }
     }
@@ -169,16 +169,16 @@ class AuthenticationRequestHelper extends \admin\taghelpers\TagHelper {
                 $this->logUtil->putF_3($stringBuffer->toString_0(), $this, 'isRoleValid()');
             }
             return false;
-        } catch (\Throwable $jxN75983) {
-            $jcN75983 = \JR::caught($jxN75983);
-            if (($jcN75983 instanceof \java\lang\Exception)) {
-                $e = $jcN75983;
+        } catch (\Throwable $jxN76148) {
+            $jcN76148 = \JR::caught($jxN76148);
+            if (($jcN76148 instanceof \java\lang\Exception)) {
+                $e = $jcN76148;
             if (\JV::contains_1(\org\allbinary\logic\communication\log\config\type\LogConfigTypes::$LOGGING, \org\allbinary\logic\communication\log\config\type\LogConfigTypeFactory::getInstance_0()->TAGHELPERERROR)) {
                 $this->logUtil->put_4($this->commonStrings->EXCEPTION, $this, 'isRoleValid()', $e);
             }
             return false;
             } else {
-                throw $jxN75983;
+                throw $jxN76148;
             }
         }
     }

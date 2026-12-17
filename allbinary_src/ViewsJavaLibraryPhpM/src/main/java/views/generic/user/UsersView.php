@@ -38,16 +38,16 @@ class UsersView extends \views\business\context\modules\storefront\HttpStoreComp
                 }
             }
             return $usersNode;
-        } catch (\Throwable $jxN73413) {
-            $jcN73413 = \JR::caught($jxN73413);
-            if (($jcN73413 instanceof \java\lang\Exception)) {
-                $e = $jcN73413;
+        } catch (\Throwable $jxN73422) {
+            $jcN73422 = \JR::caught($jxN73422);
+            if (($jcN73422 instanceof \java\lang\Exception)) {
+                $e = $jcN73422;
             if (\JV::contains_1(\org\allbinary\logic\communication\log\config\type\LogConfigTypes::$LOGGING, \org\allbinary\logic\communication\log\config\type\LogConfigTypeFactory::getInstance_0()->XSLLOGGINGERROR)) {
                 $this->logUtil->put_4($this->commonStrings->FAILURE, $this, 'toXmlNode', $e);
             }
             return null;
             } else {
-                throw $jxN73413;
+                throw $jxN73422;
             }
         }
     }
@@ -58,16 +58,16 @@ class UsersView extends \views\business\context\modules\storefront\HttpStoreComp
         try {
             $this->addDomNodeInterfaces_0();
             return parent::view_0();
-        } catch (\Throwable $jxN74128) {
-            $jcN74128 = \JR::caught($jxN74128);
-            if (($jcN74128 instanceof \java\lang\Exception)) {
-                $e = $jcN74128;
+        } catch (\Throwable $jxN74137) {
+            $jcN74137 = \JR::caught($jxN74137);
+            if (($jcN74137 instanceof \java\lang\Exception)) {
+                $e = $jcN74137;
             if (\JV::contains_1(\org\allbinary\logic\communication\log\config\type\LogConfigTypes::$LOGGING, \org\allbinary\logic\communication\log\config\type\LogConfigTypeFactory::getInstance_0()->TAGHELPERERROR)) {
                 $this->logUtil->put_4($this->commonStrings->EXCEPTION, $this, 'view()', $e);
             }
             throw \JR::t($e);
             } else {
-                throw $jxN74128;
+                throw $jxN74137;
             }
         }
     }

@@ -25,25 +25,25 @@ class LoggingInitInfo extends \java\lang\Object_ {
     public static function write_0() {
         try {
             self::$hasRead = false;
-        } catch (\Throwable $jxN66834) {
-            $jcN66834 = \JR::caught($jxN66834);
-            if (($jcN66834 instanceof \java\lang\Exception)) {
-                $e = $jcN66834;
+        } catch (\Throwable $jxN66949) {
+            $jcN66949 = \JR::caught($jxN66949);
+            if (($jcN66949 instanceof \java\lang\Exception)) {
+                $e = $jcN66949;
             throw \JR::t($e);
             } else {
-                throw $jxN66834;
+                throw $jxN66949;
             }
         }
     }
     public static function read_0() {
         try {
-        } catch (\Throwable $jxN66970) {
-            $jcN66970 = \JR::caught($jxN66970);
-            if (($jcN66970 instanceof \java\lang\Exception)) {
-                $e = $jcN66970;
+        } catch (\Throwable $jxN67085) {
+            $jcN67085 = \JR::caught($jxN67085);
+            if (($jcN67085 instanceof \java\lang\Exception)) {
+                $e = $jcN67085;
             throw \JR::t($e);
             } else {
-                throw $jxN66970;
+                throw $jxN67085;
             }
         }
     }
@@ -62,13 +62,13 @@ class LoggingInitInfo extends \java\lang\Object_ {
     public function isValid_0() {
         try {
             return true;
-        } catch (\Throwable $jxN67332) {
-            $jcN67332 = \JR::caught($jxN67332);
-            if (($jcN67332 instanceof \java\lang\Exception)) {
-                $e = $jcN67332;
+        } catch (\Throwable $jxN67447) {
+            $jcN67447 = \JR::caught($jxN67447);
+            if (($jcN67447 instanceof \java\lang\Exception)) {
+                $e = $jcN67447;
             return false;
             } else {
-                throw $jxN67332;
+                throw $jxN67447;
             }
         }
     }
@@ -99,13 +99,13 @@ class LoggingInitInfo extends \java\lang\Object_ {
     public function toString_0() {
         try {
             return null;
-        } catch (\Throwable $jxN68102) {
-            $jcN68102 = \JR::caught($jxN68102);
-            if (($jcN68102 instanceof \java\lang\Exception)) {
-                $e = $jcN68102;
+        } catch (\Throwable $jxN68217) {
+            $jcN68217 = \JR::caught($jxN68217);
+            if (($jcN68217 instanceof \java\lang\Exception)) {
+                $e = $jcN68217;
             return 'Error';
             } else {
-                throw $jxN68102;
+                throw $jxN68217;
             }
         }
     }

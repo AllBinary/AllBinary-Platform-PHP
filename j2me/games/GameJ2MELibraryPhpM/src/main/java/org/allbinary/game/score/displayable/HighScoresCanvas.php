@@ -79,13 +79,13 @@ class HighScoresCanvas extends \org\allbinary\game\displayable\canvas\GameComman
     public function executeUpdate_0() {
         try {
             $this->highScoresFactoryInterface->fetchHighScores_2($this->getGameInfo_0(), $this);
-        } catch (\Throwable $jxN85934) {
-            $jcN85934 = \JR::caught($jxN85934);
-            if (($jcN85934 instanceof \java\lang\Exception)) {
-                $e = $jcN85934;
+        } catch (\Throwable $jxN86201) {
+            $jcN86201 = \JR::caught($jxN86201);
+            if (($jcN86201 instanceof \java\lang\Exception)) {
+                $e = $jcN86201;
             $this->logUtil->put_4($this->commonStrings->EXCEPTION, $this, $this->commonStrings->UPDATE, $e);
             } else {
-                throw $jxN85934;
+                throw $jxN86201;
             }
         }
     }
@@ -102,13 +102,13 @@ class HighScoresCanvas extends \org\allbinary\game\displayable\canvas\GameComman
             $this->highScoresHelper->setHighScoresArray_1($highScoresArray);
             $this->updateCommand_1($this->currentCommand);
             $this->setPaintable_1($this->getHighScoresPaintable_0());
-        } catch (\Throwable $jxN86163) {
-            $jcN86163 = \JR::caught($jxN86163);
-            if (($jcN86163 instanceof \java\lang\Exception)) {
-                $e = $jcN86163;
+        } catch (\Throwable $jxN86430) {
+            $jcN86430 = \JR::caught($jxN86430);
+            if (($jcN86430 instanceof \java\lang\Exception)) {
+                $e = $jcN86430;
             $this->logUtil->put_4($this->commonStrings->EXCEPTION, $this, $this->commonStrings->UPDATE, $e);
             } else {
-                throw $jxN86163;
+                throw $jxN86430;
             }
         }
     }

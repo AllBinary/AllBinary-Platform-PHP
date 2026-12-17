@@ -40,16 +40,16 @@ class PickUpShippingModuleView extends \org\allbinary\business\user\commerce\shi
             $shippingMethodNode->appendChild_1(\org\allbinary\data\tree\dom\ModDomHelper::createNameValueNodes_3($document, \org\allbinary\business\user\commerce\shipping\ShippingMethodData::$NAME, $this->getName_0()));
             $shippingMethodNode->appendChild_1(\org\allbinary\data\tree\dom\ModDomHelper::createNameValueNodes_3($document, \org\allbinary\business\user\commerce\shipping\ShippingMethodData::$DESCRIPTION, $this->getDescription_0()));
             return $shippingMethodNode;
-        } catch (\Throwable $jxN69524) {
-            $jcN69524 = \JR::caught($jxN69524);
-            if (($jcN69524 instanceof \java\lang\Exception)) {
-                $e = $jcN69524;
+        } catch (\Throwable $jxN70685) {
+            $jcN70685 = \JR::caught($jxN70685);
+            if (($jcN70685 instanceof \java\lang\Exception)) {
+                $e = $jcN70685;
             if (\JV::contains_1(\org\allbinary\logic\communication\log\config\type\LogConfigTypes::$LOGGING, \org\allbinary\logic\communication\log\config\type\LogConfigTypeFactory::getInstance_0()->SQLLOGGING)) {
                 $this->logUtil->put_4($this->commonStrings->EXCEPTION, $this, 'toXmlNode', $e);
             }
             return null;
             } else {
-                throw $jxN69524;
+                throw $jxN70685;
             }
         }
     }

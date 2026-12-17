@@ -24,17 +24,17 @@ class OrderItemsEntityFactory extends \java\lang\Object_ {
         $logUtil = \org\allbinary\logic\communication\log\LogUtil::getInstance_0();
         try {
             return (new \org\allbinary\data\tables\user\commerce\inventory\order\OrderItemsEntity())->jinit_OrderItemsEntity_0();
-        } catch (\Throwable $jxN71275) {
-            $jcN71275 = \JR::caught($jxN71275);
-            if (($jcN71275 instanceof \java\lang\Exception)) {
-                $e = $jcN71275;
+        } catch (\Throwable $jxN71326) {
+            $jcN71326 = \JR::caught($jxN71326);
+            if (($jcN71326 instanceof \java\lang\Exception)) {
+                $e = $jcN71326;
             $commonStrings = \org\allbinary\string\CommonStrings::getInstance_0();
             if (\JV::contains_1(\org\allbinary\logic\communication\log\config\type\LogConfigTypes::$LOGGING, \org\allbinary\logic\communication\log\config\type\LogConfigTypeFactory::getInstance_0()->ENTITYFACTORYERROR)) {
                 $logUtil->put_4($commonStrings->EXCEPTION, 'OrderItemsEntityFactory', $commonStrings->GET_INSTANCE, $e);
             }
             return null;
             } else {
-                throw $jxN71275;
+                throw $jxN71326;
             }
         }
     }

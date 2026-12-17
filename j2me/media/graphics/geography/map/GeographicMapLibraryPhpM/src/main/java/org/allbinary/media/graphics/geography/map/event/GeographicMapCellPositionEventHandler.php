@@ -46,13 +46,13 @@ class GeographicMapCellPositionEventHandler extends \org\allbinary\logic\util\ev
             try {
                 $miniMapLayer = $this->list->get_1($index);
                 $miniMapLayer->onGeographicMapCellPositionEvent_1($eventObject);
-            } catch (\Throwable $jxN70526) {
-                $jcN70526 = \JR::caught($jxN70526);
-                if (($jcN70526 instanceof \java\lang\Exception)) {
-                    $e = $jcN70526;
+            } catch (\Throwable $jxN70591) {
+                $jcN70591 = \JR::caught($jxN70591);
+                if (($jcN70591 instanceof \java\lang\Exception)) {
+                    $e = $jcN70591;
                 $this->logUtil->put_4($this->commonStrings->EXCEPTION, $this, \org\allbinary\logic\util\event\EventStrings::getInstance_0()->FIRE_EVENT, $e);
                 } else {
-                    throw $jxN70526;
+                    throw $jxN70591;
                 }
             }
         }
@@ -65,13 +65,13 @@ class GeographicMapCellPositionEventHandler extends \org\allbinary\logic\util\ev
             try {
                 $miniMapLayer = $this->list->get_1($index);
                 $miniMapLayer->onRemoveGeographicMapCellPositionEvent_1($eventObject);
-            } catch (\Throwable $jxN70966) {
-                $jcN70966 = \JR::caught($jxN70966);
-                if (($jcN70966 instanceof \java\lang\Exception)) {
-                    $e = $jcN70966;
+            } catch (\Throwable $jxN71031) {
+                $jcN71031 = \JR::caught($jxN71031);
+                if (($jcN71031 instanceof \java\lang\Exception)) {
+                    $e = $jcN71031;
                 $this->logUtil->put_4($this->commonStrings->EXCEPTION, $this, \org\allbinary\logic\util\event\EventStrings::getInstance_0()->FIRE_EVENT, $e);
                 } else {
-                    throw $jxN70966;
+                    throw $jxN71031;
                 }
             }
         }
@@ -84,13 +84,13 @@ class GeographicMapCellPositionEventHandler extends \org\allbinary\logic\util\ev
                 $eventListenerInterface = $list->get_1($index);
                 $geographicMapCellPositionEventListenerInterface = ($eventListenerInterface);
                 $geographicMapCellPositionEventListenerInterface->onRemoveGeographicMapCellPositionEvent_1($eventObject);
-            } catch (\Throwable $jxN71374) {
-                $jcN71374 = \JR::caught($jxN71374);
-                if (($jcN71374 instanceof \java\lang\Exception)) {
-                    $e = $jcN71374;
+            } catch (\Throwable $jxN71439) {
+                $jcN71439 = \JR::caught($jxN71439);
+                if (($jcN71439 instanceof \java\lang\Exception)) {
+                    $e = $jcN71439;
                 $this->logUtil->put_4($this->commonStrings->EXCEPTION, $this, \org\allbinary\logic\util\event\EventStrings::getInstance_0()->FIRE_EVENT, $e);
                 } else {
-                    throw $jxN71374;
+                    throw $jxN71439;
                 }
             }
         }

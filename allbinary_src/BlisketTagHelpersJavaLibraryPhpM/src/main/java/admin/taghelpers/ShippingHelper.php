@@ -48,17 +48,17 @@ class ShippingHelper extends \admin\taghelpers\TagHelper {
                 $this->logUtil->putF_3($success, $this, 'setShippingType()');
             }
             return $success;
-        } catch (\Throwable $jxN71254) {
-            $jcN71254 = \JR::caught($jxN71254);
-            if (($jcN71254 instanceof \java\lang\Exception)) {
-                $e = $jcN71254;
+        } catch (\Throwable $jxN71289) {
+            $jcN71289 = \JR::caught($jxN71289);
+            if (($jcN71289 instanceof \java\lang\Exception)) {
+                $e = $jcN71289;
             $error = 'Failed to view Shipping Type';
             if (\JV::contains_1(\org\allbinary\logic\communication\log\config\type\LogConfigTypes::$LOGGING, \org\allbinary\logic\communication\log\config\type\LogConfigTypeFactory::getInstance_0()->SQLTAGSERROR)) {
                 $this->logUtil->put_4($this->commonStrings->EXCEPTION, $this, 'setShippingType()', $e);
             }
             return $error;
             } else {
-                throw $jxN71254;
+                throw $jxN71289;
             }
         }
     }

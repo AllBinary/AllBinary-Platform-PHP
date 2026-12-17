@@ -72,13 +72,13 @@ class BasicEventHandler extends \java\lang\Object_ implements \org\allbinary\log
             try {
                 $eventListenerInterface = $this->eventListenerInterfaceList->get_1($index);
                 $this->process_2($eventObject, $eventListenerInterface);
-            } catch (\Throwable $jxN69625) {
-                $jcN69625 = \JR::caught($jxN69625);
-                if (($jcN69625 instanceof \java\lang\Exception)) {
-                    $e = $jcN69625;
+            } catch (\Throwable $jxN69647) {
+                $jcN69647 = \JR::caught($jxN69647);
+                if (($jcN69647 instanceof \java\lang\Exception)) {
+                    $e = $jcN69647;
                 $this->logUtil->put_4($this->commonStrings->EXCEPTION, $this, $this->eventStrings->FIRE_EVENT, $e);
                 } else {
-                    throw $jxN69625;
+                    throw $jxN69647;
                 }
             }
             $index = \JR::i32($index + 1);
@@ -101,13 +101,13 @@ class BasicEventHandler extends \java\lang\Object_ implements \org\allbinary\log
                 $eventListenerInterface = $this->eventListenerInterfaceList->get_1($index);
                 $stringBuffer->append_1($this->eventStrings->LISTENER_LABEL);
                 $stringBuffer->append_1($eventListenerInterface->toString_0());
-            } catch (\Throwable $jxN70353) {
-                $jcN70353 = \JR::caught($jxN70353);
-                if (($jcN70353 instanceof \java\lang\Exception)) {
-                    $e = $jcN70353;
+            } catch (\Throwable $jxN70375) {
+                $jcN70375 = \JR::caught($jxN70375);
+                if (($jcN70375 instanceof \java\lang\Exception)) {
+                    $e = $jcN70375;
                 $this->logUtil->put_4($this->commonStrings->EXCEPTION, $this, $this->commonStrings->TOSTRING, $e);
                 } else {
-                    throw $jxN70353;
+                    throw $jxN70375;
                 }
             }
             $index = \JR::i32($index + 1);

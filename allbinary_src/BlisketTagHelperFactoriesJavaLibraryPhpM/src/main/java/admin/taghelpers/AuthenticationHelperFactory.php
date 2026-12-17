@@ -25,32 +25,32 @@ class AuthenticationHelperFactory extends \admin\taghelpers\TagHelperFactory {
     public function getInstance_2_HashMap_PageContext($hashMap, $pageContext) {
         try {
             return (new \admin\taghelpers\AuthenticationHelper())->jinit_AuthenticationHelper_2($hashMap, $pageContext);
-        } catch (\Throwable $jxN69129) {
-            $jcN69129 = \JR::caught($jxN69129);
-            if (($jcN69129 instanceof \java\lang\Exception)) {
-                $e = $jcN69129;
+        } catch (\Throwable $jxN69160) {
+            $jcN69160 = \JR::caught($jxN69160);
+            if (($jcN69160 instanceof \java\lang\Exception)) {
+                $e = $jcN69160;
             if (\JV::contains_1(\org\allbinary\logic\communication\log\config\type\LogConfigTypes::$LOGGING, \org\allbinary\logic\communication\log\config\type\LogConfigTypeFactory::getInstance_0()->TAGHELPERFACTORYERROR)) {
                 $this->logUtil->put_4($this->commonStrings->EXCEPTION, $this, $this->commonStrings->GET_INSTANCE, $e);
             }
             return null;
             } else {
-                throw $jxN69129;
+                throw $jxN69160;
             }
         }
     }
     public function getInstance_2_HashMap_HttpServletRequest($hashMap, $httpServletRequest) {
         try {
             return (new \admin\taghelpers\AuthenticationHelper())->jinit_AuthenticationHelper_2($hashMap, $httpServletRequest);
-        } catch (\Throwable $jxN69429) {
-            $jcN69429 = \JR::caught($jxN69429);
-            if (($jcN69429 instanceof \java\lang\Exception)) {
-                $e = $jcN69429;
+        } catch (\Throwable $jxN69460) {
+            $jcN69460 = \JR::caught($jxN69460);
+            if (($jcN69460 instanceof \java\lang\Exception)) {
+                $e = $jcN69460;
             if (\JV::contains_1(\org\allbinary\logic\communication\log\config\type\LogConfigTypes::$LOGGING, \org\allbinary\logic\communication\log\config\type\LogConfigTypeFactory::getInstance_0()->TAGHELPERFACTORYERROR)) {
                 $this->logUtil->put_4($this->commonStrings->EXCEPTION, $this, $this->commonStrings->GET_INSTANCE, $e);
             }
             return null;
             } else {
-                throw $jxN69429;
+                throw $jxN69460;
             }
         }
     }

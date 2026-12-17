@@ -38,15 +38,15 @@ class AddFileValidationView extends \views\admin\inventory\download\Downloadable
             try {
                 $inventoryEntity = \org\allbinary\data\tables\user\commerce\inventory\item\InventoryEntityFactory::getInstance_0()->getInventoryEntityInstance_0();
                 $this->itemInterface = $inventoryEntity->getItem_1($this->id);
-            } catch (\Throwable $jxN78472) {
-                $jcN78472 = \JR::caught($jxN78472);
-                if (($jcN78472 instanceof \org\allbinary\business\user\commerce\money\MoneyException)) {
-                    $e = $jcN78472;
+            } catch (\Throwable $jxN79880) {
+                $jcN79880 = \JR::caught($jxN79880);
+                if (($jcN79880 instanceof \org\allbinary\business\user\commerce\money\MoneyException)) {
+                    $e = $jcN79880;
                 if (\JV::contains_1(\org\allbinary\logic\communication\log\config\type\LogConfigTypes::$LOGGING, \org\allbinary\logic\communication\log\config\type\LogConfigTypeFactory::getInstance_0()->VIEW)) {
                     $this->logUtil->put_4('Existing Item With MoneyException', $this, $this->commonStrings->IS_VALID, $e);
                 }
                 } else {
-                    throw $jxN78472;
+                    throw $jxN79880;
                 }
             }
             if (($this->itemInterface === null)) {
@@ -135,16 +135,16 @@ class AddFileValidationView extends \views\admin\inventory\download\Downloadable
                 return false;
             }
             return true;
-        } catch (\Throwable $jxN78100) {
-            $jcN78100 = \JR::caught($jxN78100);
-            if (($jcN78100 instanceof \java\lang\Exception)) {
-                $e = $jcN78100;
+        } catch (\Throwable $jxN79508) {
+            $jcN79508 = \JR::caught($jxN79508);
+            if (($jcN79508 instanceof \java\lang\Exception)) {
+                $e = $jcN79508;
             if (\JV::contains_1(\org\allbinary\logic\communication\log\config\type\LogConfigTypes::$LOGGING, \org\allbinary\logic\communication\log\config\type\LogConfigTypeFactory::getInstance_0()->VIEWERROR)) {
                 $this->logUtil->put_4('Exception in validation', $this, $this->commonStrings->IS_VALID, $e);
             }
             return false;
             } else {
-                throw $jxN78100;
+                throw $jxN79508;
             }
         }
     }
@@ -223,16 +223,16 @@ class AddFileValidationView extends \views\admin\inventory\download\Downloadable
                 }
             }
             return $stringBuffer->toString_0();
-        } catch (\Throwable $jxN82051) {
-            $jcN82051 = \JR::caught($jxN82051);
-            if (($jcN82051 instanceof \java\lang\Exception)) {
-                $e = $jcN82051;
+        } catch (\Throwable $jxN83459) {
+            $jcN83459 = \JR::caught($jxN83459);
+            if (($jcN83459 instanceof \java\lang\Exception)) {
+                $e = $jcN83459;
             if (\JV::contains_1(\org\allbinary\logic\communication\log\config\type\LogConfigTypes::$LOGGING, \org\allbinary\logic\communication\log\config\type\LogConfigTypeFactory::getInstance_0()->VIEWERROR)) {
                 $this->logUtil->put_4('Failed to generate validation error info', $this, 'validationInfo()', $e);
             }
             return 'Error Getting Validation Info';
             } else {
-                throw $jxN82051;
+                throw $jxN83459;
             }
         }
     }

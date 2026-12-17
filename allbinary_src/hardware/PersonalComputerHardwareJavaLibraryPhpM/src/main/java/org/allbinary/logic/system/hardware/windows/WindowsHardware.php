@@ -52,13 +52,13 @@ class WindowsHardware extends \java\lang\Object_ implements \org\allbinary\logic
             if (($this->componentInterfaceVector->size_0() < $this->MINHARDWARE)) {
                 throw \JR::t((new \java\lang\Exception())->jinit_Exception_1('Not Enough Data For A Valid License On Windows'));
             }
-        } catch (\Throwable $jxN69594) {
-            $jcN69594 = \JR::caught($jxN69594);
-            if (($jcN69594 instanceof \java\lang\Exception)) {
-                $e = $jcN69594;
+        } catch (\Throwable $jxN69680) {
+            $jcN69680 = \JR::caught($jxN69680);
+            if (($jcN69680 instanceof \java\lang\Exception)) {
+                $e = $jcN69680;
             throw \JR::t($e);
             } else {
-                throw $jxN69594;
+                throw $jxN69680;
             }
         }
         return $this;

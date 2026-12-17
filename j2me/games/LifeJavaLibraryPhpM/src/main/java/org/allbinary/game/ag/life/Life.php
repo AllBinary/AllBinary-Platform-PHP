@@ -23,13 +23,13 @@ class Life extends \java\lang\Object_ implements \org\allbinary\game\ag\life\Lif
     public static function createLife_0() {
         try {
             return (new \org\allbinary\game\ag\life\Life())->jinit_Life_2(\JR::i16(0), \JR::i16(0));
-        } catch (\Throwable $jxN66082) {
-            $jcN66082 = \JR::caught($jxN66082);
-            if (($jcN66082 instanceof \java\lang\Exception)) {
-                $e = $jcN66082;
+        } catch (\Throwable $jxN66088) {
+            $jcN66088 = \JR::caught($jxN66088);
+            if (($jcN66088 instanceof \java\lang\Exception)) {
+                $e = $jcN66088;
             throw \JR::t((new \java\lang\RuntimeException())->jinit_RuntimeException_0());
             } else {
-                throw $jxN66082;
+                throw $jxN66088;
             }
         }
     }

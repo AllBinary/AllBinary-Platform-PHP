@@ -69,14 +69,14 @@ class AbDatabaseManagement extends \org\allbinary\logic\communication\sql\AbSqlB
         try {
             $addr = \java\net\InetAddress::getLocalHost_0();
             return $addr->getHostName_0();
-        } catch (\Throwable $jxN71336) {
-            $jcN71336 = \JR::caught($jxN71336);
-            if (($jcN71336 instanceof \java\lang\Exception)) {
-                $e = $jcN71336;
+        } catch (\Throwable $jxN71379) {
+            $jcN71379 = \JR::caught($jxN71379);
+            if (($jcN71379 instanceof \java\lang\Exception)) {
+                $e = $jcN71379;
             $this->logUtil->put_4($this->FAILED, $this, $this->GET_HOST_NAME, $e);
             return null;
             } else {
-                throw $jxN71336;
+                throw $jxN71379;
             }
         }
     }
@@ -105,14 +105,14 @@ class AbDatabaseManagement extends \org\allbinary\logic\communication\sql\AbSqlB
                 $this->addDbUser_4($hostName, $db, $userName, $password);
             }
             return true;
-        } catch (\Throwable $jxN72140) {
-            $jcN72140 = \JR::caught($jxN72140);
-            if (($jcN72140 instanceof \java\lang\Exception)) {
-                $e = $jcN72140;
+        } catch (\Throwable $jxN72183) {
+            $jcN72183 = \JR::caught($jxN72183);
+            if (($jcN72183 instanceof \java\lang\Exception)) {
+                $e = $jcN72183;
             $this->logUtil->put_4((\JR::s($this->UNABLE_TO_CREATE_USER) . \JR::s($userName)), $this, $this->METHOD_ADD_USER, $e);
             return false;
             } else {
-                throw $jxN72140;
+                throw $jxN72183;
             }
         }
     }
@@ -123,14 +123,14 @@ class AbDatabaseManagement extends \org\allbinary\logic\communication\sql\AbSqlB
             $this->sqlCommandLog->append_1($this->commonSeps->NEW_LINE);
             parent::executeSQLStatement_1($sqlStatement);
             return true;
-        } catch (\Throwable $jxN72519) {
-            $jcN72519 = \JR::caught($jxN72519);
-            if (($jcN72519 instanceof \java\lang\Exception)) {
-                $e = $jcN72519;
+        } catch (\Throwable $jxN72562) {
+            $jcN72562 = \JR::caught($jxN72562);
+            if (($jcN72562 instanceof \java\lang\Exception)) {
+                $e = $jcN72562;
             $this->logUtil->put_4((\JR::s($this->UNABLE_TO_CREATE_DATABASE) . \JR::s($db)), $this, $this->METHOD_ADD_DB, $e);
             return false;
             } else {
-                throw $jxN72519;
+                throw $jxN72562;
             }
         }
     }

@@ -34,14 +34,14 @@ class AllBinaryPreloaderActivator extends \java\lang\Object_ implements \org\osg
             $this->logUtil->putF_3($this->commonStrings->START, $this, 'start');
             self::$context = $context;
             $this->registerAsService_0();
-        } catch (\Throwable $jxN69279) {
-            $jcN69279 = \JR::caught($jxN69279);
-            if (($jcN69279 instanceof \java\lang\Exception)) {
-                $e = $jcN69279;
+        } catch (\Throwable $jxN69360) {
+            $jcN69360 = \JR::caught($jxN69360);
+            if (($jcN69360 instanceof \java\lang\Exception)) {
+                $e = $jcN69360;
             $this->logUtil->put_4($this->commonStrings->EXCEPTION, $this, 'start', $e);
             throw \JR::t($e);
             } else {
-                throw $jxN69279;
+                throw $jxN69360;
             }
         }
     }

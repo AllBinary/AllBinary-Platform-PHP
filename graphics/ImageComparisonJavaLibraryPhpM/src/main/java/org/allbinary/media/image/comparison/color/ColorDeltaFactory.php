@@ -20,13 +20,13 @@ class ColorDeltaFactory extends \java\lang\Object_ {
             $logUtil->putF_3($commonStrings->START, $instance, $STATIC_BLOCK);
             self::$cacheInterface = \org\allbinary\logic\util\cache\CacheInterfaceFactory::getInstance_2(\org\allbinary\logic\util\cache\CacheTypeFactory::getInstance_0()->CACHE, \org\allbinary\logic\util\cache\CachePolicyFactory::getInstance_0()->THIRTY_MINUTES_TEN_THOUSAND_MAX);
             $logUtil->putF_3($commonStrings->END, $instance, $STATIC_BLOCK);
-        } catch (\Throwable $jxN68068) {
-            $jcN68068 = \JR::caught($jxN68068);
-            if (($jcN68068 instanceof \java\lang\Exception)) {
-                $e = $jcN68068;
+        } catch (\Throwable $jxN68091) {
+            $jcN68091 = \JR::caught($jxN68091);
+            if (($jcN68091 instanceof \java\lang\Exception)) {
+                $e = $jcN68091;
             $logUtil->put_4($commonStrings->EXCEPTION, $instance, $STATIC_BLOCK, $e);
             } else {
-                throw $jxN68068;
+                throw $jxN68091;
             }
         }
     }

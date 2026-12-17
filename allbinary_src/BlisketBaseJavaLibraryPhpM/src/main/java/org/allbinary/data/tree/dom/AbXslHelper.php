@@ -36,13 +36,13 @@ class AbXslHelper extends \java\lang\Object_ {
         try {
             $outputStream = (new \java\io\ByteArrayOutputStream())->jinit_ByteArrayOutputStream_0();
             return \JV::toString_0(\org\allbinary\data\tree\dom\XslHelper::getInstance_0()->translate_3((new \javax\xml\transform\stream\StreamSource())->jinit_StreamSource_1($xsltFilePath), (new \javax\xml\transform\stream\StreamSource())->jinit_StreamSource_1($xmlFilePath), (new \javax\xml\transform\stream\StreamResult())->jinit_StreamResult_1($outputStream)));
-        } catch (\Throwable $jxN68365) {
-            $jcN68365 = \JR::caught($jxN68365);
-            if (($jcN68365 instanceof \java\lang\Exception)) {
-                $e = $jcN68365;
+        } catch (\Throwable $jxN68496) {
+            $jcN68496 = \JR::caught($jxN68496);
+            if (($jcN68496 instanceof \java\lang\Exception)) {
+                $e = $jcN68496;
             throw \JR::t($e);
             } else {
-                throw $jxN68365;
+                throw $jxN68496;
             }
         }
     }

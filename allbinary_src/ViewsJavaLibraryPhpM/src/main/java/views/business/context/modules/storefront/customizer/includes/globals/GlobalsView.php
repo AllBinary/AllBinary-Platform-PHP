@@ -30,16 +30,16 @@ class GlobalsView extends \views\business\context\modules\storefront\HttpStoreCo
     public function toXmlNode_1($document) {
         try {
             return $this->globalsValidation->toXmlNode_1($document);
-        } catch (\Throwable $jxN70780) {
-            $jcN70780 = \JR::caught($jxN70780);
-            if (($jcN70780 instanceof \java\lang\Exception)) {
-                $e = $jcN70780;
+        } catch (\Throwable $jxN71954) {
+            $jcN71954 = \JR::caught($jxN71954);
+            if (($jcN71954 instanceof \java\lang\Exception)) {
+                $e = $jcN71954;
             if (\JV::contains_1(\org\allbinary\logic\communication\log\config\type\LogConfigTypes::$LOGGING, \org\allbinary\logic\communication\log\config\type\LogConfigTypeFactory::getInstance_0()->XSLLOGGINGERROR)) {
                 $this->logUtil->put_4($this->commonStrings->FAILURE, $this, 'toXmlNode', $e);
             }
             throw \JR::t($e);
             } else {
-                throw $jxN70780;
+                throw $jxN71954;
             }
         }
     }
@@ -47,16 +47,16 @@ class GlobalsView extends \views\business\context\modules\storefront\HttpStoreCo
         try {
             $this->addDomNodeInterfaces_0();
             return parent::view_0();
-        } catch (\Throwable $jxN71052) {
-            $jcN71052 = \JR::caught($jxN71052);
-            if (($jcN71052 instanceof \java\lang\Exception)) {
-                $e = $jcN71052;
+        } catch (\Throwable $jxN72226) {
+            $jcN72226 = \JR::caught($jxN72226);
+            if (($jcN72226 instanceof \java\lang\Exception)) {
+                $e = $jcN72226;
             if (\JV::contains_1(\org\allbinary\logic\communication\log\config\type\LogConfigTypes::$LOGGING, \org\allbinary\logic\communication\log\config\type\LogConfigTypeFactory::getInstance_0()->VIEWERROR)) {
                 $this->logUtil->put_4($this->commonStrings->EXCEPTION, $this, 'view()', $e);
             }
             throw \JR::t($e);
             } else {
-                throw $jxN71052;
+                throw $jxN72226;
             }
         }
     }

@@ -46,16 +46,16 @@ class GenericCssStyleValidation extends \org\allbinary\logic\control\validate\Va
                 $this->logUtil->putF_3(('End: ' . \JR::str($isValid)), $this, $this->commonStrings->IS_VALID);
             }
             return $isValid;
-        } catch (\Throwable $jxN69843) {
-            $jcN69843 = \JR::caught($jxN69843);
-            if (($jcN69843 instanceof \java\lang\Exception)) {
-                $e = $jcN69843;
+        } catch (\Throwable $jxN71006) {
+            $jcN71006 = \JR::caught($jxN71006);
+            if (($jcN71006 instanceof \java\lang\Exception)) {
+                $e = $jcN71006;
             if (\JV::contains_1(\org\allbinary\logic\communication\log\config\type\LogConfigTypes::$LOGGING, \org\allbinary\logic\communication\log\config\type\LogConfigTypeFactory::getInstance_0()->SQLTAGSERROR)) {
                 $this->logUtil->put_4('Failed to validate form', $this, $this->commonStrings->IS_VALID, $e);
             }
             return false;
             } else {
-                throw $jxN69843;
+                throw $jxN71006;
             }
         }
     }
@@ -63,16 +63,16 @@ class GenericCssStyleValidation extends \org\allbinary\logic\control\validate\Va
         try {
             $stringBuffer = (new \org\allbinary\logic\string\StringMaker())->jinit_StringMaker_0();
             return $stringBuffer->toString_0();
-        } catch (\Throwable $jxN70373) {
-            $jcN70373 = \JR::caught($jxN70373);
-            if (($jcN70373 instanceof \java\lang\Exception)) {
-                $e = $jcN70373;
+        } catch (\Throwable $jxN71536) {
+            $jcN71536 = \JR::caught($jxN71536);
+            if (($jcN71536 instanceof \java\lang\Exception)) {
+                $e = $jcN71536;
             if (\JV::contains_1(\org\allbinary\logic\communication\log\config\type\LogConfigTypes::$LOGGING, \org\allbinary\logic\communication\log\config\type\LogConfigTypeFactory::getInstance_0()->VIEWERROR)) {
                 $this->logUtil->put_4('Failed to generate validation error info', $this, 'validationInfo()', $e);
             }
             return 'Error Validating Form';
             } else {
-                throw $jxN70373;
+                throw $jxN71536;
             }
         }
     }

@@ -34,16 +34,16 @@ class HttpContextView extends \views\HttpComponentView {
             $success = \org\allbinary\data\tree\dom\document\XmlDocumentHelper::toString_1($this->getDoc_0());
             $result = (new \org\allbinary\logic\visual\transform\ContextTransformer())->jinit_ContextTransformer_2($this->abeClientInformation, $this->getTransformInfoInterface_0())->translate_1($success);
             return $result;
-        } catch (\Throwable $jxN70458) {
-            $jcN70458 = \JR::caught($jxN70458);
-            if (($jcN70458 instanceof \java\lang\Exception)) {
-                $e = $jcN70458;
+        } catch (\Throwable $jxN70605) {
+            $jcN70605 = \JR::caught($jxN70605);
+            if (($jcN70605 instanceof \java\lang\Exception)) {
+                $e = $jcN70605;
             if (\JV::contains_1(\org\allbinary\logic\communication\log\config\type\LogConfigTypes::$LOGGING, \org\allbinary\logic\communication\log\config\type\LogConfigTypeFactory::getInstance_0()->VIEWERROR)) {
                 $this->logUtil->put_4($this->commonStrings->EXCEPTION, $this, 'view', $e);
             }
             throw \JR::t($e);
             } else {
-                throw $jxN70458;
+                throw $jxN70605;
             }
         }
     }

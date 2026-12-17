@@ -61,13 +61,13 @@ class ImagePersistanceUtil extends \java\lang\Object_ {
             $iwp->setCompressionQuality_1(\JR::f32(0.95));
             $writer->write_3(null, (new \javax\imageio\IIOImage())->jinit_IIOImage_3($bufferedImage, null, null), $iwp);
             $this->logUtil->putF_3(('Wrote Image: ' . \JR::s($file->getAbsolutePath_0())), $this, $this->commonStrings->SAVE);
-        } catch (\Throwable $jxN69790) {
-            $jcN69790 = \JR::caught($jxN69790);
-            if (($jcN69790 instanceof \java\lang\Exception)) {
-                $e = $jcN69790;
+        } catch (\Throwable $jxN69843) {
+            $jcN69843 = \JR::caught($jxN69843);
+            if (($jcN69843 instanceof \java\lang\Exception)) {
+                $e = $jcN69843;
             $this->logUtil->put_4($this->commonStrings->EXCEPTION, $this, $this->commonStrings->SAVE, $e);
             } else {
-                throw $jxN69790;
+                throw $jxN69843;
             }
         } finally {
             try {
@@ -78,26 +78,26 @@ class ImagePersistanceUtil extends \java\lang\Object_ {
                             $this->logUtil->putF_3($ios->toString_0(), $ios, $this->commonStrings->CLOSE);
                             $ios->close_0();
                         }
-                    } catch (\Throwable $jxN69850) {
-                        $jcN69850 = \JR::caught($jxN69850);
-                        if (($jcN69850 instanceof \java\lang\Exception)) {
-                            $e = $jcN69850;
+                    } catch (\Throwable $jxN69903) {
+                        $jcN69903 = \JR::caught($jxN69903);
+                        if (($jcN69903 instanceof \java\lang\Exception)) {
+                            $e = $jcN69903;
                         $this->logUtil->put_4($this->commonStrings->EXCEPTION, $ios, $this->commonStrings->CLOSE, $e);
                         } else {
-                            throw $jxN69850;
+                            throw $jxN69903;
                         }
                     }
                 }
                 if (($writer !== null)) {
                     $writer->dispose_0();
                 }
-            } catch (\Throwable $jxN69798) {
-                $jcN69798 = \JR::caught($jxN69798);
-                if (($jcN69798 instanceof \java\io\IOException)) {
-                    $e2 = $jcN69798;
+            } catch (\Throwable $jxN69851) {
+                $jcN69851 = \JR::caught($jxN69851);
+                if (($jcN69851 instanceof \java\io\IOException)) {
+                    $e2 = $jcN69851;
                 $this->logUtil->put_4($this->commonStrings->EXCEPTION, $this, $this->commonStrings->SAVE, $e2);
                 } else {
-                    throw $jxN69798;
+                    throw $jxN69851;
                 }
             }
         }

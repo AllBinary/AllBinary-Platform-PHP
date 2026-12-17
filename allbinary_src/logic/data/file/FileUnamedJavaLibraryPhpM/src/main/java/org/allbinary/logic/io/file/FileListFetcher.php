@@ -32,14 +32,14 @@ class FileListFetcher extends \java\lang\Object_ {
         try {
             $files = $this->subDirectory->search_1(\org\allbinary\logic\io\file\AbFile::createAbFile_1($path));
             return $files;
-        } catch (\Throwable $jxN68933) {
-            $jcN68933 = \JR::caught($jxN68933);
-            if (($jcN68933 instanceof \java\lang\Exception)) {
-                $e = $jcN68933;
+        } catch (\Throwable $jxN68965) {
+            $jcN68965 = \JR::caught($jxN68965);
+            if (($jcN68965 instanceof \java\lang\Exception)) {
+                $e = $jcN68965;
             $e->printStackTrace_0();
             \java\lang\System::$out->println_1(((('Error: ' . \JR::str($e)) . "\nMsg: ") . \JR::s($e->getMessage_0())));
             } else {
-                throw $jxN68933;
+                throw $jxN68965;
             }
         }
         return null;
@@ -55,14 +55,14 @@ class FileListFetcher extends \java\lang\Object_ {
             $visitorFileFilter = (new \org\allbinary\logic\io\file\filter\VisitorFileFilter())->jinit_VisitorFileFilter_1((new \org\allbinary\logic\io\file\directory\DirectoryOrIncludeFileExtensionBooleanFileVisitor())->jinit_DirectoryOrIncludeFileExtensionBooleanFileVisitor_1($includeExtensionBasicArrayList));
             $files = $this->subDirectory->search_2($visitorFileFilter, \org\allbinary\logic\io\file\AbFile::createAbFile_1($path));
             return $files;
-        } catch (\Throwable $jxN69226) {
-            $jcN69226 = \JR::caught($jxN69226);
-            if (($jcN69226 instanceof \java\lang\Exception)) {
-                $e = $jcN69226;
+        } catch (\Throwable $jxN69258) {
+            $jcN69258 = \JR::caught($jxN69258);
+            if (($jcN69258 instanceof \java\lang\Exception)) {
+                $e = $jcN69258;
             $e->printStackTrace_0();
             \java\lang\System::$out->println_1(((('Error: ' . \JR::str($e)) . "\nMsg: ") . \JR::s($e->getMessage_0())));
             } else {
-                throw $jxN69226;
+                throw $jxN69258;
             }
         }
         return null;
@@ -74,14 +74,14 @@ class FileListFetcher extends \java\lang\Object_ {
             $visitorFileFilter = (new \org\allbinary\logic\io\file\filter\VisitorFileFilter())->jinit_VisitorFileFilter_1((new \org\allbinary\logic\io\file\directory\DirectoryOrIncludeFileExtensionBooleanFileVisitor())->jinit_DirectoryOrIncludeFileExtensionBooleanFileVisitor_1($includeExtensionBasicArrayList));
             $files = $this->subDirectory->search_2($visitorFileFilter, \org\allbinary\logic\io\file\AbFile::createAbFile_1($path));
             return $files;
-        } catch (\Throwable $jxN69844) {
-            $jcN69844 = \JR::caught($jxN69844);
-            if (($jcN69844 instanceof \java\lang\Exception)) {
-                $e = $jcN69844;
+        } catch (\Throwable $jxN69876) {
+            $jcN69876 = \JR::caught($jxN69876);
+            if (($jcN69876 instanceof \java\lang\Exception)) {
+                $e = $jcN69876;
             $e->printStackTrace_0();
             \java\lang\System::$out->println_1(((('Error: ' . \JR::str($e)) . "\nMsg: ") . \JR::s($e->getMessage_0())));
             } else {
-                throw $jxN69844;
+                throw $jxN69876;
             }
         }
         return null;
@@ -93,14 +93,14 @@ class FileListFetcher extends \java\lang\Object_ {
             $visitorFileFilter = (new \org\allbinary\logic\io\file\filter\VisitorFileFilter())->jinit_VisitorFileFilter_1((new \org\allbinary\logic\io\file\directory\DirectoryOrIncludeFileExtensionBooleanFileVisitor())->jinit_DirectoryOrIncludeFileExtensionBooleanFileVisitor_2($includeExtensionBasicArrayList, $pathIncludes));
             $files = $this->subDirectory->search_2($visitorFileFilter, \org\allbinary\logic\io\file\AbFile::createAbFile_1($path));
             return $files;
-        } catch (\Throwable $jxN70325) {
-            $jcN70325 = \JR::caught($jxN70325);
-            if (($jcN70325 instanceof \java\lang\Exception)) {
-                $e = $jcN70325;
+        } catch (\Throwable $jxN70357) {
+            $jcN70357 = \JR::caught($jxN70357);
+            if (($jcN70357 instanceof \java\lang\Exception)) {
+                $e = $jcN70357;
             $e->printStackTrace_0();
             \java\lang\System::$out->println_1(((('Error: ' . \JR::str($e)) . "\nMsg: ") . \JR::s($e->getMessage_0())));
             } else {
-                throw $jxN70325;
+                throw $jxN70357;
             }
         }
         return null;
@@ -116,14 +116,14 @@ class FileListFetcher extends \java\lang\Object_ {
             $visitorFileFilter = (new \org\allbinary\logic\io\file\filter\VisitorFileFilter())->jinit_VisitorFileFilter_1((new \org\allbinary\logic\io\file\directory\DirectoryOrIncludeFileExtensionAndTrackedBooleanFileVisitor())->jinit_DirectoryOrIncludeFileExtensionAndTrackedBooleanFileVisitor_1($includeExtensionBasicArrayList));
             $files = $this->subDirectory->search_2($visitorFileFilter, \org\allbinary\logic\io\file\AbFile::createAbFile_1($path));
             return $files;
-        } catch (\Throwable $jxN70838) {
-            $jcN70838 = \JR::caught($jxN70838);
-            if (($jcN70838 instanceof \java\lang\Exception)) {
-                $e = $jcN70838;
+        } catch (\Throwable $jxN70870) {
+            $jcN70870 = \JR::caught($jxN70870);
+            if (($jcN70870 instanceof \java\lang\Exception)) {
+                $e = $jcN70870;
             $e->printStackTrace_0();
             \java\lang\System::$out->println_1(((('Error: ' . \JR::str($e)) . "\nMsg: ") . \JR::s($e->getMessage_0())));
             } else {
-                throw $jxN70838;
+                throw $jxN70870;
             }
         }
         return null;
@@ -135,14 +135,14 @@ class FileListFetcher extends \java\lang\Object_ {
             $visitorFileFilter = (new \org\allbinary\logic\io\file\filter\VisitorFileFilter())->jinit_VisitorFileFilter_1((new \org\allbinary\logic\io\file\directory\DirectoryOrIncludeFileExtensionAndTrackedBooleanFileVisitor())->jinit_DirectoryOrIncludeFileExtensionAndTrackedBooleanFileVisitor_1($includeExtensionBasicArrayList));
             $files = $this->subDirectory->search_2($visitorFileFilter, \org\allbinary\logic\io\file\AbFile::createAbFile_1($path));
             return $files;
-        } catch (\Throwable $jxN71456) {
-            $jcN71456 = \JR::caught($jxN71456);
-            if (($jcN71456 instanceof \java\lang\Exception)) {
-                $e = $jcN71456;
+        } catch (\Throwable $jxN71488) {
+            $jcN71488 = \JR::caught($jxN71488);
+            if (($jcN71488 instanceof \java\lang\Exception)) {
+                $e = $jcN71488;
             $e->printStackTrace_0();
             \java\lang\System::$out->println_1(((('Error: ' . \JR::str($e)) . "\nMsg: ") . \JR::s($e->getMessage_0())));
             } else {
-                throw $jxN71456;
+                throw $jxN71488;
             }
         }
         return null;
@@ -152,14 +152,14 @@ class FileListFetcher extends \java\lang\Object_ {
             $visitorFileFilter = (new \org\allbinary\logic\io\file\filter\VisitorFileFilter())->jinit_VisitorFileFilter_1((new \org\allbinary\logic\io\file\directory\DirectoryBooleanFileVisitor())->jinit_DirectoryBooleanFileVisitor_0());
             $files = $this->subDirectory->search_2($visitorFileFilter, \org\allbinary\logic\io\file\AbFile::createAbFile_1($path));
             return $files;
-        } catch (\Throwable $jxN71937) {
-            $jcN71937 = \JR::caught($jxN71937);
-            if (($jcN71937 instanceof \java\lang\Exception)) {
-                $e = $jcN71937;
+        } catch (\Throwable $jxN71969) {
+            $jcN71969 = \JR::caught($jxN71969);
+            if (($jcN71969 instanceof \java\lang\Exception)) {
+                $e = $jcN71969;
             $e->printStackTrace_0();
             \java\lang\System::$out->println_1(((('Error: ' . \JR::str($e)) . "\nMsg: ") . \JR::s($e->getMessage_0())));
             } else {
-                throw $jxN71937;
+                throw $jxN71969;
             }
         }
         return null;

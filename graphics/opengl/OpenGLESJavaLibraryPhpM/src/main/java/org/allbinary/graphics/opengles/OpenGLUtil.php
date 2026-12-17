@@ -56,13 +56,13 @@ class OpenGLUtil extends \java\lang\Object_ {
                 $this->created = true;
                 \org\allbinary\logic\communication\log\PreLogUtil::put_3((\JR::s(\org\allbinary\string\CommonLabels::getInstance_0()->START_LABEL) . \JR::s(\org\allbinary\graphics\opengles\OpenGLCapabilities::getInstance_0()->toString_0())), $this, $this->renderStrings->ON_SURFACE_CREATED);
             }
-        } catch (\Throwable $jxN87236) {
-            $jcN87236 = \JR::caught($jxN87236);
-            if (($jcN87236 instanceof \java\lang\Exception)) {
-                $e = $jcN87236;
+        } catch (\Throwable $jxN87480) {
+            $jcN87480 = \JR::caught($jxN87480);
+            if (($jcN87480 instanceof \java\lang\Exception)) {
+                $e = $jcN87480;
             $this->logUtil->put_4($this->commonStrings->EXCEPTION, $this, $this->renderStrings->ON_SURFACE_CREATED, $e);
             } else {
-                throw $jxN87236;
+                throw $jxN87480;
             }
         }
     }
@@ -70,13 +70,13 @@ class OpenGLUtil extends \java\lang\Object_ {
         try {
             $loadTextures->load_1($gl);
             \org\allbinary\graphics\opengles\OpenGLLogUtil::getInstance_0()->logError_1($gl);
-        } catch (\Throwable $jxN87555) {
-            $jcN87555 = \JR::caught($jxN87555);
-            if (($jcN87555 instanceof \java\lang\Exception)) {
-                $e = $jcN87555;
+        } catch (\Throwable $jxN87799) {
+            $jcN87799 = \JR::caught($jxN87799);
+            if (($jcN87799 instanceof \java\lang\Exception)) {
+                $e = $jcN87799;
             $this->logUtil->put_4($this->commonStrings->EXCEPTION, $this, $this->renderStrings->ON_SURFACE_CREATED, $e);
             } else {
-                throw $jxN87555;
+                throw $jxN87799;
             }
         }
     }

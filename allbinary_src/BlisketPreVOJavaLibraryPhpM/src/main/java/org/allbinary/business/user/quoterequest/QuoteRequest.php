@@ -80,16 +80,16 @@ class QuoteRequest extends \java\lang\Object_ {
                 $valid = false;
             }
             return $valid;
-        } catch (\Throwable $jxN73668) {
-            $jcN73668 = \JR::caught($jxN73668);
-            if (($jcN73668 instanceof \java\lang\Exception)) {
-                $e = $jcN73668;
+        } catch (\Throwable $jxN73725) {
+            $jcN73725 = \JR::caught($jxN73725);
+            if (($jcN73725 instanceof \java\lang\Exception)) {
+                $e = $jcN73725;
             if (\JV::contains_1(\org\allbinary\logic\communication\log\config\type\LogConfigTypes::$LOGGING, \org\allbinary\logic\communication\log\config\type\LogConfigTypeFactory::getInstance_0()->SQLTAGSERROR)) {
                 $this->logUtil->put_4('Failed to validate form', $this, $this->commonStrings->IS_VALID, $e);
             }
             return false;
             } else {
-                throw $jxN73668;
+                throw $jxN73725;
             }
         }
     }
@@ -115,16 +115,16 @@ class QuoteRequest extends \java\lang\Object_ {
                 $stringBuffer->append_1((('Please enter comments with less than ' . (\org\allbinary\logic\communication\sql\AbSqlData::$MAXBLOB)) . ' characters.<br>'));
             }
             return $stringBuffer->toString_0();
-        } catch (\Throwable $jxN74772) {
-            $jcN74772 = \JR::caught($jxN74772);
-            if (($jcN74772 instanceof \java\lang\Exception)) {
-                $e = $jcN74772;
+        } catch (\Throwable $jxN74829) {
+            $jcN74829 = \JR::caught($jxN74829);
+            if (($jcN74829 instanceof \java\lang\Exception)) {
+                $e = $jcN74829;
             if (\JV::contains_1(\org\allbinary\logic\communication\log\config\type\LogConfigTypes::$LOGGING, \org\allbinary\logic\communication\log\config\type\LogConfigTypeFactory::getInstance_0()->SQLTAGSERROR)) {
                 $this->logUtil->put_4('Failed to generate validation error info', $this, 'validationInfo()', $e);
             }
             return 'Error Validating Form';
             } else {
-                throw $jxN74772;
+                throw $jxN74829;
             }
         }
     }

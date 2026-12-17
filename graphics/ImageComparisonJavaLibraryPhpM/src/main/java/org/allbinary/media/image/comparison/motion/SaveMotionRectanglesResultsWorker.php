@@ -55,13 +55,13 @@ class SaveMotionRectanglesResultsWorker extends \java\lang\Object_ implements \o
             $this->getMotionRectanglesVector_0()->remove_1($motionRectangles);
             $this->logUtil->putF_3((\JR::s(\org\allbinary\string\CommonLabels::getInstance_0()->ELAPSED) . ($timeHelper->getElapsedTNT_0())), $this, $this->commonStrings->RUN);
             $this->logUtil->putF_3($this->commonStrings->END, $this, $this->commonStrings->RUN);
-        } catch (\Throwable $jxN69837) {
-            $jcN69837 = \JR::caught($jxN69837);
-            if (($jcN69837 instanceof \java\lang\Exception)) {
-                $e = $jcN69837;
+        } catch (\Throwable $jxN69876) {
+            $jcN69876 = \JR::caught($jxN69876);
+            if (($jcN69876 instanceof \java\lang\Exception)) {
+                $e = $jcN69876;
             $this->logUtil->put_4($this->commonStrings->EXCEPTION, $this, $this->commonStrings->RUN, $e);
             } else {
-                throw $jxN69837;
+                throw $jxN69876;
             }
         }
     }

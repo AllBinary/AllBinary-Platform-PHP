@@ -35,17 +35,17 @@ class StoreTagWorkFlowHelper extends \admin\taghelpers\TagHelper {
                 $this->logUtil->putF_3('Process', $this, $this->commonStrings->PROCESS);
             }
             return $this->storeWorkFlowInterface->process_0();
-        } catch (\Throwable $jxN69621) {
-            $jcN69621 = \JR::caught($jxN69621);
-            if (($jcN69621 instanceof \java\lang\Exception)) {
-                $e = $jcN69621;
+        } catch (\Throwable $jxN69654) {
+            $jcN69654 = \JR::caught($jxN69654);
+            if (($jcN69654 instanceof \java\lang\Exception)) {
+                $e = $jcN69654;
             $error = 'Failed to process workflow: ';
             if (\JV::contains_1(\org\allbinary\logic\communication\log\config\type\LogConfigTypes::$LOGGING, \org\allbinary\logic\communication\log\config\type\LogConfigTypeFactory::getInstance_0()->SQLTAGSERROR)) {
                 $this->logUtil->put_4($this->commonStrings->EXCEPTION, $this, 'view()', $e);
             }
             throw \JR::t($e);
             } else {
-                throw $jxN69621;
+                throw $jxN69654;
             }
         }
     }

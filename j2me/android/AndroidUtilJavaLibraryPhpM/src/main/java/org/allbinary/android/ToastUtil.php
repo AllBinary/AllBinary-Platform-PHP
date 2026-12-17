@@ -61,14 +61,14 @@ class ToastUtil_MakeToast extends \java\lang\Object_ implements \java\lang\Runna
             $logUtil = \org\allbinary\logic\communication\log\LogUtil::getInstance_0();
             try {
                 \android\widget\Toast::makeText_3($this->context, $this->string, $this->time)->show_0();
-            } catch (\Throwable $jxN68021) {
-                $jcN68021 = \JR::caught($jxN68021);
-                if (($jcN68021 instanceof \java\lang\Exception)) {
-                    $e = $jcN68021;
+            } catch (\Throwable $jxN69546) {
+                $jcN69546 = \JR::caught($jxN69546);
+                if (($jcN69546 instanceof \java\lang\Exception)) {
+                    $e = $jcN69546;
                 $commonStrings = \org\allbinary\string\CommonStrings::getInstance_0();
                 $logUtil->put_4($commonStrings->EXCEPTION, $this, $commonStrings->RUN, $e);
                 } else {
-                    throw $jxN68021;
+                    throw $jxN69546;
                 }
             }
         }

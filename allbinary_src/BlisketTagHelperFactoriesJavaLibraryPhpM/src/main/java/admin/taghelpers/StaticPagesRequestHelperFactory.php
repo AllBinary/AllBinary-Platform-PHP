@@ -25,16 +25,16 @@ class StaticPagesRequestHelperFactory extends \admin\taghelpers\TagHelperFactory
     public function getInstance_2($hashMap, $pageContext) {
         try {
             return (new \admin\taghelpers\StaticPagesRequestHelper())->jinit_StaticPagesRequestHelper_2($hashMap, $pageContext);
-        } catch (\Throwable $jxN68837) {
-            $jcN68837 = \JR::caught($jxN68837);
-            if (($jcN68837 instanceof \java\lang\Exception)) {
-                $e = $jcN68837;
+        } catch (\Throwable $jxN68864) {
+            $jcN68864 = \JR::caught($jxN68864);
+            if (($jcN68864 instanceof \java\lang\Exception)) {
+                $e = $jcN68864;
             if (\JV::contains_1(\org\allbinary\logic\communication\log\config\type\LogConfigTypes::$LOGGING, \org\allbinary\logic\communication\log\config\type\LogConfigTypeFactory::getInstance_0()->TAGHELPERFACTORYERROR)) {
                 $this->logUtil->put_4($this->commonStrings->EXCEPTION, $this, $this->commonStrings->GET_INSTANCE, $e);
             }
             return null;
             } else {
-                throw $jxN68837;
+                throw $jxN68864;
             }
         }
     }

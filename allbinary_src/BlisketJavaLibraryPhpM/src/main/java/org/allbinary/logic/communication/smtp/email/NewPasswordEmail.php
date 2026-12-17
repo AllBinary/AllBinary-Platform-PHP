@@ -45,15 +45,15 @@ class NewPasswordEmail extends \java\lang\Object_ {
             $emailInfo = (new \org\allbinary\logic\communication\smtp\info\EmailInfo())->jinit_EmailInfo_1($basicEmailInfo);
             $adminUserEmailEventHandler = \org\allbinary\logic\communication\smtp\event\handler\factory\AdminUserEmailEventHandlerSingletons::getInstance_0()->getInstance_2($this->abeClientInformation, \org\allbinary\logic\communication\smtp\event\UserEmailEventNameData::$NEWPASSWORD);
             $adminUserEmailEventHandler->receiveEmailInfo_2(\org\allbinary\logic\communication\smtp\event\UserEmailEventNameData::$NEWPASSWORD, $emailInfo);
-        } catch (\Throwable $jxN70755) {
-            $jcN70755 = \JR::caught($jxN70755);
-            if (($jcN70755 instanceof \java\lang\Exception)) {
-                $e = $jcN70755;
+        } catch (\Throwable $jxN70899) {
+            $jcN70899 = \JR::caught($jxN70899);
+            if (($jcN70899 instanceof \java\lang\Exception)) {
+                $e = $jcN70899;
             if (\JV::contains_1(\org\allbinary\logic\communication\log\config\type\LogConfigTypes::$LOGGING, \org\allbinary\logic\communication\log\config\type\LogConfigTypeFactory::getInstance_0()->EMAILLOGGINGERROR)) {
                 $this->logUtil->put_4($this->commonStrings->EXCEPTION, $this, 'emailAdmin', $e);
             }
             } else {
-                throw $jxN70755;
+                throw $jxN70899;
             }
         }
     }
@@ -68,16 +68,16 @@ class NewPasswordEmail extends \java\lang\Object_ {
             $emailInfo = (new \org\allbinary\logic\communication\smtp\info\EmailInfo())->jinit_EmailInfo_1($basicEmailInfo);
             $userEmailEventHandler = \org\allbinary\logic\communication\smtp\event\handler\factory\UserEmailEventHandlerSingletons::getInstance_0()->getInstance_3($this->abeClientInformation, \org\allbinary\logic\communication\smtp\event\UserEmailEventNameData::$NEWPASSWORD, $this->userInterface);
             $userEmailEventHandler->receiveEmailInfo_2(\org\allbinary\logic\communication\smtp\event\UserEmailEventNameData::$NEWPASSWORD, $emailInfo);
-        } catch (\Throwable $jxN71417) {
-            $jcN71417 = \JR::caught($jxN71417);
-            if (($jcN71417 instanceof \java\lang\Exception)) {
-                $e = $jcN71417;
+        } catch (\Throwable $jxN71561) {
+            $jcN71561 = \JR::caught($jxN71561);
+            if (($jcN71561 instanceof \java\lang\Exception)) {
+                $e = $jcN71561;
             if (\JV::contains_1(\org\allbinary\logic\communication\log\config\type\LogConfigTypes::$LOGGING, \org\allbinary\logic\communication\log\config\type\LogConfigTypeFactory::getInstance_0()->EMAILLOGGINGERROR)) {
                 $this->logUtil->put_4($this->commonStrings->EXCEPTION, $this, 'notifyUser', $e);
             }
             throw \JR::t($e);
             } else {
-                throw $jxN71417;
+                throw $jxN71561;
             }
         }
     }

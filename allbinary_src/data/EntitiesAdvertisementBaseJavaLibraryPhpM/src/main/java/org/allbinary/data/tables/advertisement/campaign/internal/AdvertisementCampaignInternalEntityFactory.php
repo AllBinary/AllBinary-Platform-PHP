@@ -25,17 +25,17 @@ class AdvertisementCampaignInternalEntityFactory extends \java\lang\Object_ {
         $logUtil = \org\allbinary\logic\communication\log\LogUtil::getInstance_0();
         try {
             return (new \org\allbinary\data\tables\advertisement\campaign\internal\AdvertisementCampaignInternalEntity())->jinit_AdvertisementCampaignInternalEntity_0();
-        } catch (\Throwable $jxN71130) {
-            $jcN71130 = \JR::caught($jxN71130);
-            if (($jcN71130 instanceof \java\lang\Exception)) {
-                $e = $jcN71130;
+        } catch (\Throwable $jxN71181) {
+            $jcN71181 = \JR::caught($jxN71181);
+            if (($jcN71181 instanceof \java\lang\Exception)) {
+                $e = $jcN71181;
             if (\JV::contains_1(\org\allbinary\logic\communication\log\config\type\LogConfigTypes::$LOGGING, \org\allbinary\logic\communication\log\config\type\LogConfigTypeFactory::getInstance_0()->ENTITYFACTORYERROR)) {
                 $commonStrings = \org\allbinary\string\CommonStrings::getInstance_0();
                 $logUtil->put_4($commonStrings->EXCEPTION, 'AdvertisementCampaignEntityFactory', $commonStrings->GET_INSTANCE, $e);
             }
             return null;
             } else {
-                throw $jxN71130;
+                throw $jxN71181;
             }
         }
     }

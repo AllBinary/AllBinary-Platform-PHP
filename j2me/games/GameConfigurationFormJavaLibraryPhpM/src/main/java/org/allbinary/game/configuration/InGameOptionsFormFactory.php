@@ -39,14 +39,14 @@ class InGameOptionsFormFactory extends \java\lang\Object_ {
                 $initInterface->init_0();
                 $this->SINGLETON = (new \org\allbinary\game\configuration\InGameOptionsForm())->jinit_InGameOptionsForm_4($commandListener, $title, $backgrounBasicColor, $foregroundBasicColor);
             }
-        } catch (\Throwable $jxN75712) {
-            $jcN75712 = \JR::caught($jxN75712);
-            if (($jcN75712 instanceof \java\lang\Exception)) {
-                $e = $jcN75712;
+        } catch (\Throwable $jxN76616) {
+            $jcN76616 = \JR::caught($jxN76616);
+            if (($jcN76616 instanceof \java\lang\Exception)) {
+                $e = $jcN76616;
             $commonStrings = \org\allbinary\string\CommonStrings::getInstance_0();
             $this->logUtil->put_4($commonStrings->EXCEPTION, $this, $commonStrings->INIT, $e);
             } else {
-                throw $jxN75712;
+                throw $jxN76616;
             }
         }
     }

@@ -81,10 +81,10 @@ class AbSqlBasic extends \java\lang\Object_ {
             $this->conn = null;
             $this->sqlConnectionPool->add_2($this->getDatabaseConnectionInfoInterface_0()->getUrl_0(), $tempConnection);
             return $rset;
-        } catch (\Throwable $jxN76135) {
-            $jcN76135 = \JR::caught($jxN76135);
-            if (($jcN76135 instanceof \java\sql\SQLException)) {
-                $e = $jcN76135;
+        } catch (\Throwable $jxN76249) {
+            $jcN76249 = \JR::caught($jxN76249);
+            if (($jcN76249 instanceof \java\sql\SQLException)) {
+                $e = $jcN76249;
             if (\JV::contains_1(\org\allbinary\logic\communication\log\config\type\LogConfigTypes::$LOGGING, \org\allbinary\logic\communication\log\config\type\LogConfigTypeFactory::getInstance_0()->SQLLOGGINGERROR)) {
                 $this->logUtil->put_4((\JR::s($this->FAILED_SQL_STATEMENT) . \JR::s($statement)), $this, $this->METHOD_EXECUTED_SQL_STATEMENT, $e);
             }
@@ -92,7 +92,7 @@ class AbSqlBasic extends \java\lang\Object_ {
             $this->conn = null;
             throw \JR::t($e);
             } else {
-                throw $jxN76135;
+                throw $jxN76249;
             }
         }
     }
@@ -103,26 +103,26 @@ class AbSqlBasic extends \java\lang\Object_ {
                 $this->logUtil->putF_3((\JR::s($this->DATABASE_CREATED_LABEL) . \JR::s($databaseName)), $this, $this->METHOD_CREATE);
             }
             return (\JR::s($databaseName) . \JR::s($this->sqlStrings->CREATE_RETURN));
-        } catch (\Throwable $jxN76732) {
-            $jcN76732 = \JR::caught($jxN76732);
-            if (($jcN76732 instanceof \java\lang\Exception)) {
-                $e = $jcN76732;
+        } catch (\Throwable $jxN76846) {
+            $jcN76846 = \JR::caught($jxN76846);
+            if (($jcN76846 instanceof \java\lang\Exception)) {
+                $e = $jcN76846;
             if (\JV::contains_1(\org\allbinary\logic\communication\log\config\type\LogConfigTypes::$LOGGING, \org\allbinary\logic\communication\log\config\type\LogConfigTypeFactory::getInstance_0()->SQLLOGGINGERROR)) {
                 $this->logUtil->put_4((\JR::s($this->DATABASE_CREATION_FAILED_LABEL) . \JR::s($databaseName)), $this, $this->METHOD_CREATE, $e);
             }
             return (\JR::s($this->DATABASE_CREATION_FAILED_LABEL) . \JR::s($databaseName));
             } else {
-                throw $jxN76732;
+                throw $jxN76846;
             }
         }
     }
     public function createConnection_0() {
         try {
             $this->conn = $this->sqlConnectionPool->get_1($this->getDatabaseConnectionInfoInterface_0()->getUrl_0());
-        } catch (\Throwable $jxN77206) {
-            $jcN77206 = \JR::caught($jxN77206);
-            if (($jcN77206 instanceof \java\sql\SQLException)) {
-                $se = $jcN77206;
+        } catch (\Throwable $jxN77320) {
+            $jcN77320 = \JR::caught($jxN77320);
+            if (($jcN77320 instanceof \java\sql\SQLException)) {
+                $se = $jcN77320;
             if (\JV::contains_1(\org\allbinary\logic\communication\log\config\type\LogConfigTypes::$LOGGING, \org\allbinary\logic\communication\log\config\type\LogConfigTypeFactory::getInstance_0()->SQLLOGGINGERROR)) {
                 $this->logUtil->put_4($this->SQL_CONNECTION_RETRYING, $this, $this->METHOD_CREATE_CONNECTION, $se);
             }
@@ -132,19 +132,19 @@ class AbSqlBasic extends \java\lang\Object_ {
                     $this->connectAttemptCounter = \JR::i32($this->connectAttemptCounter + 1);
                     $this->initialize_0();
                 }
-            } catch (\Throwable $jxN77409) {
-                $jcN77409 = \JR::caught($jxN77409);
-                if (($jcN77409 instanceof \java\lang\Exception)) {
-                    $e = $jcN77409;
+            } catch (\Throwable $jxN77523) {
+                $jcN77523 = \JR::caught($jxN77523);
+                if (($jcN77523 instanceof \java\lang\Exception)) {
+                    $e = $jcN77523;
                 if (\JV::contains_1(\org\allbinary\logic\communication\log\config\type\LogConfigTypes::$LOGGING, \org\allbinary\logic\communication\log\config\type\LogConfigTypeFactory::getInstance_0()->SQLLOGGINGERROR)) {
                     $this->logUtil->put_4((\JR::s($this->SQL_CONNECTION_RETRY) . \JR::s($se->getMessage_0())), $this, $this->METHOD_CREATE_CONNECTION, $e);
                 }
                 } else {
-                    throw $jxN77409;
+                    throw $jxN77523;
                 }
             }
             } else {
-                throw $jxN77206;
+                throw $jxN77320;
             }
         }
     }
@@ -155,28 +155,28 @@ class AbSqlBasic extends \java\lang\Object_ {
                     $loader = \java\lang\Thread::currentThread_0()->getContextClassLoader_0();
                     $jdbcDriverClass = $loader->loadClass_1($this->getDatabaseConnectionInfoInterface_0()->getJdbcDriver_0());
                     $jdbcDriverClass->newInstance_0();
-                } catch (\Throwable $jxN77767) {
-                    $jcN77767 = \JR::caught($jxN77767);
-                    if (($jcN77767 instanceof \java\lang\Exception)) {
-                        $e = $jcN77767;
+                } catch (\Throwable $jxN77881) {
+                    $jcN77881 = \JR::caught($jxN77881);
+                    if (($jcN77881 instanceof \java\lang\Exception)) {
+                        $e = $jcN77881;
                     if (\JV::contains_1(\org\allbinary\logic\communication\log\config\type\LogConfigTypes::$LOGGING, \org\allbinary\logic\communication\log\config\type\LogConfigTypeFactory::getInstance_0()->SQLLOGGINGERROR)) {
                         $this->logUtil->put_4((\JR::s($this->LOAD_JDBC_DRIVER_FAILED_LABEL) . \JR::s($this->getDatabaseConnectionInfoInterface_0()->getJdbcDriver_0())), $this, $this->METHOD_INITIALIZE, $e);
                     }
                     } else {
-                        throw $jxN77767;
+                        throw $jxN77881;
                     }
                 }
             }
             $this->createConnection_0();
-        } catch (\Throwable $jxN77750) {
-            $jcN77750 = \JR::caught($jxN77750);
-            if (($jcN77750 instanceof \java\lang\Exception)) {
-                $se = $jcN77750;
+        } catch (\Throwable $jxN77864) {
+            $jcN77864 = \JR::caught($jxN77864);
+            if (($jcN77864 instanceof \java\lang\Exception)) {
+                $se = $jcN77864;
             if (\JV::contains_1(\org\allbinary\logic\communication\log\config\type\LogConfigTypes::$LOGGING, \org\allbinary\logic\communication\log\config\type\LogConfigTypeFactory::getInstance_0()->SQLLOGGINGERROR)) {
                 $this->logUtil->put_4($this->SQL_CONNECTION_FAILED, $this, $this->METHOD_INITIALIZE, $se);
             }
             } else {
-                throw $jxN77750;
+                throw $jxN77864;
             }
         }
     }

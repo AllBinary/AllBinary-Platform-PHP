@@ -71,16 +71,16 @@ class PersistentInputMapping extends \java\lang\Object_ {
         $this->logUtil->putF_3($this->commonStrings->START, $this, $this->commonStrings->INIT);
         try {
             $this->inputPersistance->loadAll_1($abeClientInformation);
-        } catch (\Throwable $jxN71541) {
-            $jcN71541 = \JR::caught($jxN71541);
-            if (($jcN71541 instanceof \java\lang\Exception)) {
-                $e = $jcN71541;
+        } catch (\Throwable $jxN71632) {
+            $jcN71632 = \JR::caught($jxN71632);
+            if (($jcN71632 instanceof \java\lang\Exception)) {
+                $e = $jcN71632;
             \org\allbinary\logic\communication\log\PreLogUtil::putOE_4($this->commonStrings->EXCEPTION, $this, $this->commonStrings->INIT, $e);
             $this->inputPersistance->deleteRecoreStore_1($abeClientInformation);
             $this->setDefault_1($abeClientInformation);
             $this->inputPersistance->loadAll_1($abeClientInformation);
             } else {
-                throw $jxN71541;
+                throw $jxN71632;
             }
         }
         $list = $this->inputPersistance->getList_0();

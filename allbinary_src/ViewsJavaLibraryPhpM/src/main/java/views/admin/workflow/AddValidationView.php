@@ -28,16 +28,16 @@ class AddValidationView extends \views\admin\workflow\WorkFlowView implements \o
     public function isValid_0() {
         try {
             return true;
-        } catch (\Throwable $jxN71884) {
-            $jcN71884 = \JR::caught($jxN71884);
-            if (($jcN71884 instanceof \java\lang\Exception)) {
-                $e = $jcN71884;
+        } catch (\Throwable $jxN73079) {
+            $jcN73079 = \JR::caught($jxN73079);
+            if (($jcN73079 instanceof \java\lang\Exception)) {
+                $e = $jcN73079;
             if (\JV::contains_1(\org\allbinary\logic\communication\log\config\type\LogConfigTypes::$LOGGING, \org\allbinary\logic\communication\log\config\type\LogConfigTypeFactory::getInstance_0()->VIEWERROR)) {
                 $this->logUtil->put_4('Failed to validate', $this, $this->commonStrings->IS_VALID, $e);
             }
             return false;
             } else {
-                throw $jxN71884;
+                throw $jxN73079;
             }
         }
     }
@@ -51,16 +51,16 @@ class AddValidationView extends \views\admin\workflow\WorkFlowView implements \o
                 $stringBuffer->append_1('The WorkFlow name you selected is already in use.<br/>  Please select another Name.<br />');
             }
             return $stringBuffer->toString_0();
-        } catch (\Throwable $jxN72123) {
-            $jcN72123 = \JR::caught($jxN72123);
-            if (($jcN72123 instanceof \java\lang\Exception)) {
-                $e = $jcN72123;
+        } catch (\Throwable $jxN73318) {
+            $jcN73318 = \JR::caught($jxN73318);
+            if (($jcN73318 instanceof \java\lang\Exception)) {
+                $e = $jcN73318;
             if (\JV::contains_1(\org\allbinary\logic\communication\log\config\type\LogConfigTypes::$LOGGING, \org\allbinary\logic\communication\log\config\type\LogConfigTypeFactory::getInstance_0()->VIEWERROR)) {
                 $this->logUtil->put_4('Failed to generate validation error info', $this, 'validationInfo()', $e);
             }
             return 'Error Getting Validation Info';
             } else {
-                throw $jxN72123;
+                throw $jxN73318;
             }
         }
     }

@@ -33,15 +33,15 @@ class InventoryEntity extends \org\allbinary\logic\communication\sql\AbSqlBean i
             if (\JV::contains_1(\org\allbinary\logic\communication\log\config\type\LogConfigTypes::$LOGGING, \org\allbinary\logic\communication\log\config\type\LogConfigTypeFactory::getInstance_0()->SQLLOGGING)) {
                 $this->logUtil->putF_3($this->commonStrings->SUCCESS, $this, $this->INSERT);
             }
-        } catch (\Throwable $jxN74954) {
-            $jcN74954 = \JR::caught($jxN74954);
-            if (($jcN74954 instanceof \java\lang\Exception)) {
-                $e = $jcN74954;
+        } catch (\Throwable $jxN75032) {
+            $jcN75032 = \JR::caught($jxN75032);
+            if (($jcN75032 instanceof \java\lang\Exception)) {
+                $e = $jcN75032;
             if (\JV::contains_1(\org\allbinary\logic\communication\log\config\type\LogConfigTypes::$LOGGING, \org\allbinary\logic\communication\log\config\type\LogConfigTypeFactory::getInstance_0()->SQLLOGGING)) {
                 $this->logUtil->put_4($this->commonStrings->FAILURE, $this, $this->INSERT, $e);
             }
             } else {
-                throw $jxN74954;
+                throw $jxN75032;
             }
         }
     }
@@ -51,15 +51,15 @@ class InventoryEntity extends \org\allbinary\logic\communication\sql\AbSqlBean i
             if (\JV::contains_1(\org\allbinary\logic\communication\log\config\type\LogConfigTypes::$LOGGING, \org\allbinary\logic\communication\log\config\type\LogConfigTypeFactory::getInstance_0()->SQLLOGGING)) {
                 $this->logUtil->putF_3($this->commonStrings->SUCCESS, $this, $this->commonStrings->delete);
             }
-        } catch (\Throwable $jxN75312) {
-            $jcN75312 = \JR::caught($jxN75312);
-            if (($jcN75312 instanceof \java\lang\Exception)) {
-                $e = $jcN75312;
+        } catch (\Throwable $jxN75390) {
+            $jcN75390 = \JR::caught($jxN75390);
+            if (($jcN75390 instanceof \java\lang\Exception)) {
+                $e = $jcN75390;
             if (\JV::contains_1(\org\allbinary\logic\communication\log\config\type\LogConfigTypes::$LOGGING, \org\allbinary\logic\communication\log\config\type\LogConfigTypeFactory::getInstance_0()->SQLLOGGING)) {
                 $this->logUtil->put_4($this->commonStrings->FAILURE, $this, $this->commonStrings->delete, $e);
             }
             } else {
-                throw $jxN75312;
+                throw $jxN75390;
             }
         }
     }

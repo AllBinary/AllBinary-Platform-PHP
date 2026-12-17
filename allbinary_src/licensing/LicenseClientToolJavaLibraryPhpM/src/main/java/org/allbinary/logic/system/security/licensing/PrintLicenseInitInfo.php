@@ -41,14 +41,14 @@ class PrintLicenseInitInfo extends \java\lang\Object_ {
             for (; ($index < $size); $index = \JR::i32($index + 1)) {
                 \java\lang\System::$out->println_1(('Lic Serv: ' . \JR::str($list->get_1($index))));
             }
-        } catch (\Throwable $jxN68295) {
-            $jcN68295 = \JR::caught($jxN68295);
-            if (($jcN68295 instanceof \java\lang\Exception)) {
-                $e = $jcN68295;
+        } catch (\Throwable $jxN68435) {
+            $jcN68435 = \JR::caught($jxN68435);
+            if (($jcN68435 instanceof \java\lang\Exception)) {
+                $e = $jcN68435;
             \java\lang\System::$out->print_1(('Error: ' . \JR::str($e)));
             $e->printStackTrace_0();
             } else {
-                throw $jxN68295;
+                throw $jxN68435;
             }
         }
     }

@@ -67,13 +67,13 @@ class TouchButtonsPaintableComposite extends \org\allbinary\graphics\paint\Proce
             $this->released = false;
             $this->logUtil->putF_3((new \org\allbinary\logic\string\StringMaker())->jinit_StringMaker_0()->append_1('GameKey: ')->append_1(\org\allbinary\logic\string\StringUtil::getInstance_0()->toString_1($gameKey))->append_1(' MotionGestureInput: ')->append_1(\org\allbinary\logic\string\StringUtil::getInstance_0()->toString_1($motionGestureInput))->toString_0(), $this, $this->METHOD_NAME);
             $this->inputMappingInterface->processInputMapping_2($gameKey, $motionGestureInput);
-        } catch (\Throwable $jxN70176) {
-            $jcN70176 = \JR::caught($jxN70176);
-            if (($jcN70176 instanceof \java\lang\Exception)) {
-                $e = $jcN70176;
+        } catch (\Throwable $jxN70220) {
+            $jcN70220 = \JR::caught($jxN70220);
+            if (($jcN70220 instanceof \java\lang\Exception)) {
+                $e = $jcN70220;
             $this->logUtil->put_4($this->commonStrings->EXCEPTION, $this, $this->METHOD_NAME, $e);
             } else {
-                throw $jxN70176;
+                throw $jxN70220;
             }
         }
     }

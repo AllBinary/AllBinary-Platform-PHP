@@ -34,13 +34,13 @@ class DrawStringUtil extends \java\lang\Object_ {
         $width = (\JR::shr($graphics->getFont_0()->substringWidth_3($string, $offset, $length), 1));
         try {
             $graphics->drawSubstring_6($string, $offset, $length, \JR::i32($x - $width), $y, $this->anchor);
-        } catch (\Throwable $jxN68669) {
-            $jcN68669 = \JR::caught($jxN68669);
-            if (($jcN68669 instanceof \java\lang\Exception)) {
-                $e = $jcN68669;
+        } catch (\Throwable $jxN68694) {
+            $jcN68694 = \JR::caught($jxN68694);
+            if (($jcN68694 instanceof \java\lang\Exception)) {
+                $e = $jcN68694;
             \org\allbinary\logic\communication\log\PreLogUtil::put_3((new \org\allbinary\logic\string\StringMaker())->jinit_StringMaker_0()->append_1('Exception: stringLength: ')->appendint_1(\JS::length_0($string))->append_1(' offset: ')->appendint_1($offset)->append_1(' currentLength: ')->appendint_1($length)->toString_0(), $this, 'drawCenterString');
             } else {
-                throw $jxN68669;
+                throw $jxN68694;
             }
         }
     }

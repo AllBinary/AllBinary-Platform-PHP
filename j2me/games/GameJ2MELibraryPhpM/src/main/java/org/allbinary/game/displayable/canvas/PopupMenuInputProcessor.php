@@ -62,14 +62,14 @@ class PopupMenuInputProcessor extends \org\allbinary\game\displayable\canvas\Bas
             } else {
                 return -1;
             }
-        } catch (\Throwable $jxN82629) {
-            $jcN82629 = \JR::caught($jxN82629);
-            if (($jcN82629 instanceof \java\lang\Exception)) {
-                $e = $jcN82629;
+        } catch (\Throwable $jxN82872) {
+            $jcN82872 = \JR::caught($jxN82872);
+            if (($jcN82872 instanceof \java\lang\Exception)) {
+                $e = $jcN82872;
             $this->logUtil->put_4($this->commonStrings->EXCEPTION, $this, \org\allbinary\game\input\GameInputStrings::getInstance_0()->PROCESS_INPUT, $e);
             return -1;
             } else {
-                throw $jxN82629;
+                throw $jxN82872;
             }
         }
     }

@@ -27,16 +27,16 @@ class TransformStoreDocument extends \org\allbinary\logic\visual\transform\data\
             }
             $this->getBaseNode_0()->appendChild_1(\org\allbinary\business\context\modules\storefront\StoreFrontViewFactory::getInstance_1($storeName)->toXmlNode_1($this->getDoc_0()));
             $this->getBaseNode_0()->appendChild_1((new \org\allbinary\logic\communication\http\request\RequestParams())->jinit_RequestParams_1($pageContext->getRequest_0())->toXmlNode_1($this->getDoc_0()));
-        } catch (\Throwable $jxN70174) {
-            $jcN70174 = \JR::caught($jxN70174);
-            if (($jcN70174 instanceof \java\lang\Exception)) {
-                $e = $jcN70174;
+        } catch (\Throwable $jxN70313) {
+            $jcN70313 = \JR::caught($jxN70313);
+            if (($jcN70313 instanceof \java\lang\Exception)) {
+                $e = $jcN70313;
             if (\JV::contains_1(\org\allbinary\logic\communication\log\config\type\LogConfigTypes::$LOGGING, \org\allbinary\logic\communication\log\config\type\LogConfigTypeFactory::getInstance_0()->VIEWERROR)) {
                 $this->logUtil->put_4($this->commonStrings->EXCEPTION, $this, $this->commonStrings->CONSTRUCTOR, $e);
             }
             throw \JR::t($e);
             } else {
-                throw $jxN70174;
+                throw $jxN70313;
             }
         }
         return $this;
@@ -47,16 +47,16 @@ class TransformStoreDocument extends \org\allbinary\logic\visual\transform\data\
         try {
             $this->getBaseNode_0()->appendChild_1(\org\allbinary\business\context\modules\storefront\StoreFrontViewFactory::getInstance_1($searchRequest->getStoreFront_0()->getName_0())->toXmlNode_1($this->getDoc_0()));
             $this->getBaseNode_0()->appendChild_1($searchRequest->getParams_0()->getParamsNode_1($this->getDoc_0()));
-        } catch (\Throwable $jxN70800) {
-            $jcN70800 = \JR::caught($jxN70800);
-            if (($jcN70800 instanceof \java\lang\Exception)) {
-                $e = $jcN70800;
+        } catch (\Throwable $jxN70939) {
+            $jcN70939 = \JR::caught($jxN70939);
+            if (($jcN70939 instanceof \java\lang\Exception)) {
+                $e = $jcN70939;
             if (\JV::contains_1(\org\allbinary\logic\communication\log\config\type\LogConfigTypes::$LOGGING, \org\allbinary\logic\communication\log\config\type\LogConfigTypeFactory::getInstance_0()->VIEWERROR)) {
                 $this->logUtil->put_4($this->commonStrings->EXCEPTION, $this, $this->commonStrings->CONSTRUCTOR, $e);
             }
             throw \JR::t($e);
             } else {
-                throw $jxN70800;
+                throw $jxN70939;
             }
         }
         return $this;

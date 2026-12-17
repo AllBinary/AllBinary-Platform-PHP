@@ -39,17 +39,17 @@ class CategoryPropertiesFactory extends \java\lang\Object_ implements \org\allbi
     public function getInstance_0() {
         try {
             return $this->categoryPropertiesInterface;
-        } catch (\Throwable $jxN69599) {
-            $jcN69599 = \JR::caught($jxN69599);
-            if (($jcN69599 instanceof \java\lang\Exception)) {
-                $e = $jcN69599;
+        } catch (\Throwable $jxN70761) {
+            $jcN70761 = \JR::caught($jxN70761);
+            if (($jcN70761 instanceof \java\lang\Exception)) {
+                $e = $jcN70761;
             $commonStrings = \org\allbinary\string\CommonStrings::getInstance_0();
             if (\JV::contains_1(\org\allbinary\logic\communication\log\config\type\LogConfigTypes::$LOGGING, \org\allbinary\logic\communication\log\config\type\LogConfigTypeFactory::getInstance_0()->ENTITYFACTORYERROR)) {
                 $this->logUtil->put_4($commonStrings->EXCEPTION, $this, $commonStrings->GET_INSTANCE, $e);
             }
             return null;
             } else {
-                throw $jxN69599;
+                throw $jxN70761;
             }
         }
     }

@@ -50,7 +50,7 @@ class ImageCache extends \org\allbinary\image\ImageCacheBase {
         $this->totalLoaded = 0;
         $this->progressEnded = false;
         $this->hasAnyLazyAnimationFactories = false;
-        $this->processor = (new \org\allbinary\image\ImageCache_FirstProcessor())->jinit_ImageCache_FirstProcessor_0();
+        $this->processor = (new \org\allbinary\image\ImageCache_FirstProcessor())->jinit_ImageCache_FirstProcessor_0($this);
         $this->endProcessor = \org\allbinary\canvas\Processor::getInstance_0();
         $this->LOAD_IMAGE_FOR_ANIMATION = 'Load Image Animation';
         return $this;
@@ -65,19 +65,19 @@ class ImageCache extends \org\allbinary\image\ImageCacheBase {
         $isHTML = \org\allbinary\J2MEUtil::isHTML_0();
         if ($isHTML) {
             $this->processor = \org\allbinary\canvas\Processor::getInstance_0();
-            $this->endProcessor = (new \org\allbinary\image\ImageCache_HTMLEndProcessor())->jinit_ImageCache_HTMLEndProcessor_0();
+            $this->endProcessor = (new \org\allbinary\image\ImageCache_HTMLEndProcessor())->jinit_ImageCache_HTMLEndProcessor_0($this);
         } else {
-            $this->processor = (new \org\allbinary\image\ImageCache_NotHTMLProcessor())->jinit_ImageCache_NotHTMLProcessor_0();
-            $this->endProcessor = (new \org\allbinary\image\ImageCache_NotHTMLEndProcessor())->jinit_ImageCache_NotHTMLEndProcessor_0();
+            $this->processor = (new \org\allbinary\image\ImageCache_NotHTMLProcessor())->jinit_ImageCache_NotHTMLProcessor_0($this);
+            $this->endProcessor = (new \org\allbinary\image\ImageCache_NotHTMLEndProcessor())->jinit_ImageCache_NotHTMLEndProcessor_0($this);
             try {
                 $this->runTask_0();
-            } catch (\Throwable $jxN93989) {
-                $jcN93989 = \JR::caught($jxN93989);
-                if (($jcN93989 instanceof \java\lang\Exception)) {
-                    $e = $jcN93989;
+            } catch (\Throwable $jxN94370) {
+                $jcN94370 = \JR::caught($jxN94370);
+                if (($jcN94370 instanceof \java\lang\Exception)) {
+                    $e = $jcN94370;
                 $logUtil->putF_3($this->commonStrings->EXCEPTION, $this, $this->commonStrings->END_METHOD_NAME);
                 } else {
-                    throw $jxN93989;
+                    throw $jxN94370;
                 }
             }
         }
@@ -253,10 +253,10 @@ class ImageCache extends \org\allbinary\image\ImageCacheBase {
             $inputStream = null;
             try {
                 $image = $this->createImageFromInputStream_2($key, $inputStream);
-            } catch (\Throwable $jxN98585) {
-                $jcN98585 = \JR::caught($jxN98585);
-                if (($jcN98585 instanceof \java\lang\Exception)) {
-                    $e = $jcN98585;
+            } catch (\Throwable $jxN98966) {
+                $jcN98966 = \JR::caught($jxN98966);
+                if (($jcN98966 instanceof \java\lang\Exception)) {
+                    $e = $jcN98966;
                 $this->logUtil->put_4('Exception: Trying Again After GC', $this, $this->commonStrings->GET, $e);
                 $this->logUtil->putF_3((new \org\allbinary\logic\string\StringMaker())->jinit_StringMaker_0()->append_1('InputStream: ')->append_1(\org\allbinary\logic\string\StringUtil::getInstance_0()->toString_1($inputStream))->toString_0(), $this, $this->commonStrings->GET);
                 $this->tsUtil->gc_0();
@@ -265,7 +265,7 @@ class ImageCache extends \org\allbinary\image\ImageCacheBase {
                 \java\lang\Thread::sleep_1(100);
                 $image = $this->createImageFromInputStream_2($key, $inputStream);
                 } else {
-                    throw $jxN98585;
+                    throw $jxN98966;
                 }
             }
             $this->hashtable->put_2($key, $image);
@@ -360,6 +360,7 @@ class ImageCache extends \org\allbinary\image\ImageCacheBase {
 }
 
 class ImageCache_NotHTMLProcessor extends \org\allbinary\canvas\Processor {
+    public $jouter = null;
     public static $jci_ImageCache_NotHTMLProcessor = false;
 
     public static function jclinit() {
@@ -373,17 +374,19 @@ class ImageCache_NotHTMLProcessor extends \org\allbinary\canvas\Processor {
         return $this;
     }
 
-    public function jinit_ImageCache_NotHTMLProcessor_0() {
+    public function jinit_ImageCache_NotHTMLProcessor_0($jouter) {
+        $this->jouter = $jouter;
         $this->jinit_Processor_0();
         $this->initFields_ImageCache_NotHTMLProcessor();
         return $this;
     }
         public function process_0() {
-            $this->concurrentImageLoadingProcessor->runTask_0();
+            $this->jouter->concurrentImageLoadingProcessor->runTask_0();
         }
 }
 
 class ImageCache_NotHTMLEndProcessor extends \org\allbinary\canvas\Processor {
+    public $jouter = null;
     public static $jci_ImageCache_NotHTMLEndProcessor = false;
 
     public static function jclinit() {
@@ -397,7 +400,8 @@ class ImageCache_NotHTMLEndProcessor extends \org\allbinary\canvas\Processor {
         return $this;
     }
 
-    public function jinit_ImageCache_NotHTMLEndProcessor_0() {
+    public function jinit_ImageCache_NotHTMLEndProcessor_0($jouter) {
+        $this->jouter = $jouter;
         $this->jinit_Processor_0();
         $this->initFields_ImageCache_NotHTMLEndProcessor();
         return $this;
@@ -409,6 +413,7 @@ class ImageCache_NotHTMLEndProcessor extends \org\allbinary\canvas\Processor {
 }
 
 class ImageCache_HTMLEndProcessor extends \org\allbinary\canvas\Processor {
+    public $jouter = null;
     public static $jci_ImageCache_HTMLEndProcessor = false;
 
     public static function jclinit() {
@@ -422,25 +427,27 @@ class ImageCache_HTMLEndProcessor extends \org\allbinary\canvas\Processor {
         return $this;
     }
 
-    public function jinit_ImageCache_HTMLEndProcessor_0() {
+    public function jinit_ImageCache_HTMLEndProcessor_0($jouter) {
+        $this->jouter = $jouter;
         $this->jinit_Processor_0();
         $this->initFields_ImageCache_HTMLEndProcessor();
         return $this;
     }
         public function process_0() {
-            $size = $this->gdResources->currentLayoutRequiredTotal;
+            $size = $this->jouter->gdResources->currentLayoutRequiredTotal;
             if (($size == 0)) {
                 $progressCanvas = \org\allbinary\graphics\canvas\transition\progress\ProgressCanvasFactory::getInstance_0();
                 $progressCanvas->endIfPaintedSinceStart_0();
-            } else if (($this->totalLoaded > \JR::idiv($size, 12))) {
+            } else if (($this->jouter->totalLoaded > \JR::idiv($size, 12))) {
                 $progressCanvas = \org\allbinary\graphics\canvas\transition\progress\ProgressCanvasFactory::getInstance_0();
                 $progressCanvas->endIfPaintedSinceStart_0();
-                $this->endProcessor = (new \org\allbinary\image\ImageCache_NotHTMLEndProcessor())->jinit_ImageCache_NotHTMLEndProcessor_0();
+                $this->jouter->endProcessor = (new \org\allbinary\image\ImageCache_NotHTMLEndProcessor())->jinit_ImageCache_NotHTMLEndProcessor_0($this->jouter);
             }
         }
 }
 
 class ImageCache_FirstProcessor extends \org\allbinary\canvas\Processor {
+    public $jouter = null;
     public static $jci_ImageCache_FirstProcessor = false;
 
     public static function jclinit() {
@@ -454,7 +461,8 @@ class ImageCache_FirstProcessor extends \org\allbinary\canvas\Processor {
         return $this;
     }
 
-    public function jinit_ImageCache_FirstProcessor_0() {
+    public function jinit_ImageCache_FirstProcessor_0($jouter) {
+        $this->jouter = $jouter;
         $this->jinit_Processor_0();
         $this->initFields_ImageCache_FirstProcessor();
         return $this;

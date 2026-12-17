@@ -135,13 +135,13 @@ class SelectedRTSLayersPlayerGameInput extends \org\allbinary\game\input\PlayerG
             } else {
                 $this->update_0();
             }
-        } catch (\Throwable $jxN92529) {
-            $jcN92529 = \JR::caught($jxN92529);
-            if (($jcN92529 instanceof \java\lang\Exception)) {
-                $e = $jcN92529;
+        } catch (\Throwable $jxN92851) {
+            $jcN92851 = \JR::caught($jxN92851);
+            if (($jcN92851 instanceof \java\lang\Exception)) {
+                $e = $jcN92851;
             $this->logUtil->put_4($this->commonStrings->EXCEPTION, $this, $this->gameInputStrings->PROCESS_INPUT, $e);
             } else {
-                throw $jxN92529;
+                throw $jxN92851;
             }
         }
     }

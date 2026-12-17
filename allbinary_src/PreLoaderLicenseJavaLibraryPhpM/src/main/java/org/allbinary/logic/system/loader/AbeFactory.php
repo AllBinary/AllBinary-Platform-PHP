@@ -32,22 +32,22 @@ class AbeFactory extends \java\lang\Object_ {
     public function getInstance_2($abeClientInformation, $className) {
         try {
             return $this->getClass_2($abeClientInformation, $className)->newInstance_0();
-        } catch (\Throwable $jxN69513) {
-            $jcN69513 = \JR::caught($jxN69513);
-            if (($jcN69513 instanceof \org\allbinary\logic\system\security\licensing\LicensingException)) {
-                $e = $jcN69513;
+        } catch (\Throwable $jxN69549) {
+            $jcN69549 = \JR::caught($jxN69549);
+            if (($jcN69549 instanceof \org\allbinary\logic\system\security\licensing\LicensingException)) {
+                $e = $jcN69549;
             if (\JV::contains_1(\org\allbinary\logic\communication\log\config\type\LogConfigTypes::$LOGGING, \org\allbinary\logic\communication\log\config\type\LogConfigTypeFactory::getInstance_0()->LOADERERROR)) {
                 $this->logUtil->put_4(('Failure for: ' . \JR::s($className)), $this, 'getInstance(classname)', $e);
             }
             throw \JR::t($e);
-            } else if (($jcN69513 instanceof \java\lang\Exception)) {
-                $e = $jcN69513;
+            } else if (($jcN69549 instanceof \java\lang\Exception)) {
+                $e = $jcN69549;
             if (\JV::contains_1(\org\allbinary\logic\communication\log\config\type\LogConfigTypes::$LOGGING, \org\allbinary\logic\communication\log\config\type\LogConfigTypeFactory::getInstance_0()->LOADERERROR)) {
                 $this->logUtil->put_4(('Failure for: ' . \JR::s($className)), $this, 'getInstance(classname)', $e);
             }
             return null;
             } else {
-                throw $jxN69513;
+                throw $jxN69549;
             }
         }
     }
@@ -65,10 +65,10 @@ class AbeFactory extends \java\lang\Object_ {
                 $constructor = $myClass->getConstructor_1($classes);
                 return $constructor->newInstance_1($params);
             }
-        } catch (\Throwable $jxN70015) {
-            $jcN70015 = \JR::caught($jxN70015);
-            if (($jcN70015 instanceof \org\allbinary\logic\system\security\licensing\LicensingException)) {
-                $e = $jcN70015;
+        } catch (\Throwable $jxN70051) {
+            $jcN70051 = \JR::caught($jxN70051);
+            if (($jcN70051 instanceof \org\allbinary\logic\system\security\licensing\LicensingException)) {
+                $e = $jcN70051;
             if (\JV::contains_1(\org\allbinary\logic\communication\log\config\type\LogConfigTypes::$LOGGING, \org\allbinary\logic\communication\log\config\type\LogConfigTypeFactory::getInstance_0()->LOADERERROR)) {
                 $stringBuffer = (new \org\allbinary\logic\string\StringMaker())->jinit_StringMaker_0();
                 $stringBuffer->append_1('Failure for: ');
@@ -78,8 +78,8 @@ class AbeFactory extends \java\lang\Object_ {
                 $this->logUtil->put_4($stringBuffer->toString_0(), $this, 'getInstance(className,params)', $e);
             }
             throw \JR::t($e);
-            } else if (($jcN70015 instanceof \java\lang\Exception)) {
-                $e = $jcN70015;
+            } else if (($jcN70051 instanceof \java\lang\Exception)) {
+                $e = $jcN70051;
             if (\JV::contains_1(\org\allbinary\logic\communication\log\config\type\LogConfigTypes::$LOGGING, \org\allbinary\logic\communication\log\config\type\LogConfigTypeFactory::getInstance_0()->LOADERERROR)) {
                 $stringBuffer = (new \org\allbinary\logic\string\StringMaker())->jinit_StringMaker_0();
                 $stringBuffer->append_1('Failure for: ');
@@ -90,7 +90,7 @@ class AbeFactory extends \java\lang\Object_ {
             }
             return null;
             } else {
-                throw $jxN70015;
+                throw $jxN70051;
             }
         }
     }
@@ -105,22 +105,22 @@ class AbeFactory extends \java\lang\Object_ {
                 $c = $parent->loadClass_1($className);
                 return $c;
             }
-        } catch (\Throwable $jxN71343) {
-            $jcN71343 = \JR::caught($jxN71343);
-            if (($jcN71343 instanceof \org\allbinary\logic\system\security\licensing\LicensingException)) {
-                $e = $jcN71343;
+        } catch (\Throwable $jxN71379) {
+            $jcN71379 = \JR::caught($jxN71379);
+            if (($jcN71379 instanceof \org\allbinary\logic\system\security\licensing\LicensingException)) {
+                $e = $jcN71379;
             if (\JV::contains_1(\org\allbinary\logic\communication\log\config\type\LogConfigTypes::$LOGGING, \org\allbinary\logic\communication\log\config\type\LogConfigTypeFactory::getInstance_0()->LOADERERROR)) {
                 $this->logUtil->put_4(('Failure for: ' . \JR::s($className)), $this, 'getClass(className)', $e);
             }
             throw \JR::t($e);
-            } else if (($jcN71343 instanceof \java\lang\Exception)) {
-                $e = $jcN71343;
+            } else if (($jcN71379 instanceof \java\lang\Exception)) {
+                $e = $jcN71379;
             if (\JV::contains_1(\org\allbinary\logic\communication\log\config\type\LogConfigTypes::$LOGGING, \org\allbinary\logic\communication\log\config\type\LogConfigTypeFactory::getInstance_0()->LOADERERROR)) {
                 $this->logUtil->put_4(('Failure for: ' . \JR::s($className)), $this, 'getClass(className)', $e);
             }
             return null;
             } else {
-                throw $jxN71343;
+                throw $jxN71379;
             }
         }
     }

@@ -46,13 +46,13 @@ class CompleteMotionGestureInputEventHandler extends \org\allbinary\logic\util\e
             try {
                 $completeMotionGestureInputEventListener = $this->list->objectArray[$index];
                 $completeMotionGestureInputEventListener->onCompleteMotionGestureInputEvent_1($eventObject);
-            } catch (\Throwable $jxN67815) {
-                $jcN67815 = \JR::caught($jxN67815);
-                if (($jcN67815 instanceof \java\lang\Exception)) {
-                    $e = $jcN67815;
+            } catch (\Throwable $jxN67838) {
+                $jcN67838 = \JR::caught($jxN67838);
+                if (($jcN67838 instanceof \java\lang\Exception)) {
+                    $e = $jcN67838;
                 $this->logUtil->put_4($this->commonStrings->EXCEPTION, $this, \org\allbinary\logic\util\event\EventStrings::getInstance_0()->FIRE_EVENT, $e);
                 } else {
-                    throw $jxN67815;
+                    throw $jxN67838;
                 }
             }
         }

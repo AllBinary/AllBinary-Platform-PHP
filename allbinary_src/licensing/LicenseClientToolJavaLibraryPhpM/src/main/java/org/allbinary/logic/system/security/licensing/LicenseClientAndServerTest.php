@@ -64,25 +64,25 @@ class LicenseClientAndServerTest extends \java\lang\Object_ {
                     $stringBuffer->append_1($END);
                     $this->logUtil->putF_3((\JR::s($RESULT) . \JR::s($stringBuffer->toString_0())), $this, 'test');
                     $stringBuffer->delete_2(0, $stringBuffer->length_0());
-                } catch (\Throwable $jxN70427) {
-                    $jcN70427 = \JR::caught($jxN70427);
-                    if (($jcN70427 instanceof \java\lang\Exception)) {
-                        $e = $jcN70427;
+                } catch (\Throwable $jxN70464) {
+                    $jcN70464 = \JR::caught($jxN70464);
+                    if (($jcN70464 instanceof \java\lang\Exception)) {
+                        $e = $jcN70464;
                     $list->add_1($serverName);
                     $this->logUtil->put_4(('Test Error: ' . \JR::s($stringBuffer->toString_0())), $this, 'test', $e);
                     } else {
-                        throw $jxN70427;
+                        throw $jxN70464;
                     }
                 }
             }
             $this->logUtil->putF_3(((('Total Servers Failed: ' . ($list->size_0())) . ' Failed Servers: ') . \JR::s($list->toString_0())), $this, 'test');
-        } catch (\Throwable $jxN70071) {
-            $jcN70071 = \JR::caught($jxN70071);
-            if (($jcN70071 instanceof \java\lang\Exception)) {
-                $e = $jcN70071;
+        } catch (\Throwable $jxN70108) {
+            $jcN70108 = \JR::caught($jxN70108);
+            if (($jcN70108 instanceof \java\lang\Exception)) {
+                $e = $jcN70108;
             $this->logUtil->put_4(('Test Error: ' . \JR::s($stringBuffer->toString_0())), $this, 'test', $e);
             } else {
-                throw $jxN70071;
+                throw $jxN70108;
             }
         }
     }
@@ -90,14 +90,14 @@ class LicenseClientAndServerTest extends \java\lang\Object_ {
         try {
             $licensingTest = (new \org\allbinary\logic\system\security\licensing\LicenseClientAndServerTest())->jinit_LicenseClientAndServerTest_1($args);
             $licensingTest->test_0();
-        } catch (\Throwable $jxN71350) {
-            $jcN71350 = \JR::caught($jxN71350);
-            if (($jcN71350 instanceof \java\lang\Exception)) {
-                $e = $jcN71350;
+        } catch (\Throwable $jxN71387) {
+            $jcN71387 = \JR::caught($jxN71387);
+            if (($jcN71387 instanceof \java\lang\Exception)) {
+                $e = $jcN71387;
             $logUtil = \org\allbinary\logic\communication\log\LogUtil::getInstance_0();
             $logUtil->put_4(\org\allbinary\string\CommonStrings::getInstance_0()->EXCEPTION, 'main()', 'main()', $e);
             } else {
-                throw $jxN71350;
+                throw $jxN71387;
             }
         }
     }

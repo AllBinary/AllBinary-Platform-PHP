@@ -36,24 +36,24 @@ class XmlRpcRemoteLogClient extends \org\allbinary\logic\communication\xmlrpc\Xm
             $result = $xmlRpcClient->executeWithCrypt_3($this->getRemoteMethod_0(), $param, $this->noCrypt);
             \java\lang\System::$out->println_1(((\JR::s(\org\allbinary\string\CommonLabels::getInstance_0()->RESULT_) . \JR::s(\org\allbinary\string\CommonSeps::getInstance_0()->NEW_LINE)) . \JR::s(\JV::toString_0($result))));
             return $result;
-        } catch (\Throwable $jxN70151) {
-            $jcN70151 = \JR::caught($jxN70151);
-            if (($jcN70151 instanceof \java\io\IOException)) {
-                $e = $jcN70151;
+        } catch (\Throwable $jxN70288) {
+            $jcN70288 = \JR::caught($jxN70288);
+            if (($jcN70288 instanceof \java\io\IOException)) {
+                $e = $jcN70288;
             \java\lang\System::$out->println_1('IOException Trying Other Servers');
             if ((!\JS::startsWith_1($e->getMessage_0(), $this->HOST_NOT_RESOLVED))) {
                 return $this->tryAnother_1($anyType);
             } else {
                 throw \JR::t((new \java\lang\Exception())->jinit_Exception_1($this->HOST_NOT_RESOLVED_MSG));
             }
-            } else if (($jcN70151 instanceof \org\apache\xmlrpc\XmlRpcException)) {
-                $e = $jcN70151;
+            } else if (($jcN70288 instanceof \org\apache\xmlrpc\XmlRpcException)) {
+                $e = $jcN70288;
             return $this->tryAnother_1($anyType);
-            } else if (($jcN70151 instanceof \java\lang\Exception)) {
-                $e = $jcN70151;
+            } else if (($jcN70288 instanceof \java\lang\Exception)) {
+                $e = $jcN70288;
             return $this->tryAnother_1($anyType);
             } else {
-                throw $jxN70151;
+                throw $jxN70288;
             }
         }
     }

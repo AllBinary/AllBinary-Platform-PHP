@@ -46,13 +46,13 @@ class DeleteFileValidationView extends \views\admin\inventory\download\Downloada
                 return false;
             }
             return true;
-        } catch (\Throwable $jxN74318) {
-            $jcN74318 = \JR::caught($jxN74318);
-            if (($jcN74318 instanceof \java\lang\Exception)) {
-                $e = $jcN74318;
+        } catch (\Throwable $jxN75534) {
+            $jcN75534 = \JR::caught($jxN75534);
+            if (($jcN75534 instanceof \java\lang\Exception)) {
+                $e = $jcN75534;
             return false;
             } else {
-                throw $jxN74318;
+                throw $jxN75534;
             }
         }
     }
@@ -80,13 +80,13 @@ class DeleteFileValidationView extends \views\admin\inventory\download\Downloada
                 $stringBuffer->append_1('To Many DownloadItems exist.<br />');
             }
             return $stringBuffer->toString_0();
-        } catch (\Throwable $jxN74948) {
-            $jcN74948 = \JR::caught($jxN74948);
-            if (($jcN74948 instanceof \java\lang\Exception)) {
-                $e = $jcN74948;
+        } catch (\Throwable $jxN76164) {
+            $jcN76164 = \JR::caught($jxN76164);
+            if (($jcN76164 instanceof \java\lang\Exception)) {
+                $e = $jcN76164;
             return 'Unkown Validation Error.<br />';
             } else {
-                throw $jxN74948;
+                throw $jxN76164;
             }
         }
     }

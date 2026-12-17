@@ -30,17 +30,17 @@ class InventoryEntityFactory extends \java\lang\Object_ {
     public function getInventoryEntityInstance_0() {
         try {
             return (new \org\allbinary\data\tables\user\commerce\inventory\item\InventoryEntity())->jinit_InventoryEntity_0();
-        } catch (\Throwable $jxN71730) {
-            $jcN71730 = \JR::caught($jxN71730);
-            if (($jcN71730 instanceof \java\lang\Exception)) {
-                $e = $jcN71730;
+        } catch (\Throwable $jxN71782) {
+            $jcN71782 = \JR::caught($jxN71782);
+            if (($jcN71782 instanceof \java\lang\Exception)) {
+                $e = $jcN71782;
             $commonStrings = \org\allbinary\string\CommonStrings::getInstance_0();
             if (\JV::contains_1(\org\allbinary\logic\communication\log\config\type\LogConfigTypes::$LOGGING, \org\allbinary\logic\communication\log\config\type\LogConfigTypeFactory::getInstance_0()->ENTITYFACTORYERROR)) {
                 $this->logUtil->put_4($commonStrings->EXCEPTION, $this, 'getInventoryEntityInstance()', $e);
             }
             return null;
             } else {
-                throw $jxN71730;
+                throw $jxN71782;
             }
         }
     }

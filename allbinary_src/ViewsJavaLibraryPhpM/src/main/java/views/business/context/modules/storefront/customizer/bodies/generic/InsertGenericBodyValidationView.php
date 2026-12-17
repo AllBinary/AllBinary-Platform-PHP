@@ -37,16 +37,16 @@ class InsertGenericBodyValidationView extends \views\business\context\modules\st
                 \views\business\context\modules\storefront\customizer\CustomizerUtil::getInstance_0()->insert_2($this->getTransformInfoInterface_0(), $this->body);
             }
             return $isValid;
-        } catch (\Throwable $jxN70925) {
-            $jcN70925 = \JR::caught($jxN70925);
-            if (($jcN70925 instanceof \java\lang\Exception)) {
-                $e = $jcN70925;
+        } catch (\Throwable $jxN72105) {
+            $jcN72105 = \JR::caught($jxN72105);
+            if (($jcN72105 instanceof \java\lang\Exception)) {
+                $e = $jcN72105;
             if (\JV::contains_1(\org\allbinary\logic\communication\log\config\type\LogConfigTypes::$LOGGING, \org\allbinary\logic\communication\log\config\type\LogConfigTypeFactory::getInstance_0()->VIEWERROR)) {
                 $this->logUtil->put_4('Failed to validate', $this, $this->commonStrings->IS_VALID, $e);
             }
             return false;
             } else {
-                throw $jxN70925;
+                throw $jxN72105;
             }
         }
     }
@@ -55,16 +55,16 @@ class InsertGenericBodyValidationView extends \views\business\context\modules\st
             $stringBuffer = (new \org\allbinary\logic\string\StringMaker())->jinit_StringMaker_0();
             $stringBuffer->append_1($this->body->validationInfo_0());
             return $stringBuffer->toString_0();
-        } catch (\Throwable $jxN71421) {
-            $jcN71421 = \JR::caught($jxN71421);
-            if (($jcN71421 instanceof \java\lang\Exception)) {
-                $e = $jcN71421;
+        } catch (\Throwable $jxN72601) {
+            $jcN72601 = \JR::caught($jxN72601);
+            if (($jcN72601 instanceof \java\lang\Exception)) {
+                $e = $jcN72601;
             if (\JV::contains_1(\org\allbinary\logic\communication\log\config\type\LogConfigTypes::$LOGGING, \org\allbinary\logic\communication\log\config\type\LogConfigTypeFactory::getInstance_0()->VIEWERROR)) {
                 $this->logUtil->put_4('Failed to generate validation error info', $this, 'validationInfo()', $e);
             }
             return 'Error Getting Validation Info';
             } else {
-                throw $jxN71421;
+                throw $jxN72601;
             }
         }
     }
@@ -77,16 +77,16 @@ class InsertGenericBodyValidationView extends \views\business\context\modules\st
     public function view_0() {
         try {
             return \views\business\context\modules\storefront\customizer\StoreCustomizerComponentUtil::getInstance_0()->generate_2($this->abeClientInformation, $this->getTransformInfoInterface_0());
-        } catch (\Throwable $jxN71806) {
-            $jcN71806 = \JR::caught($jxN71806);
-            if (($jcN71806 instanceof \java\lang\Exception)) {
-                $e = $jcN71806;
+        } catch (\Throwable $jxN72986) {
+            $jcN72986 = \JR::caught($jxN72986);
+            if (($jcN72986 instanceof \java\lang\Exception)) {
+                $e = $jcN72986;
             if (\JV::contains_1(\org\allbinary\logic\communication\log\config\type\LogConfigTypes::$LOGGING, \org\allbinary\logic\communication\log\config\type\LogConfigTypeFactory::getInstance_0()->TAGHELPERERROR)) {
                 $this->logUtil->put_4($this->commonStrings->EXCEPTION, $this, 'view()', $e);
             }
             throw \JR::t($e);
             } else {
-                throw $jxN71806;
+                throw $jxN72986;
             }
         }
     }

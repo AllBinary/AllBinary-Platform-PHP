@@ -117,17 +117,17 @@ class User extends \java\lang\Object_ implements \org\allbinary\business\user\Us
                 $valid = false;
             }
             return $valid;
-        } catch (\Throwable $jxN79450) {
-            $jcN79450 = \JR::caught($jxN79450);
-            if (($jcN79450 instanceof \java\lang\Exception)) {
-                $e = $jcN79450;
+        } catch (\Throwable $jxN79649) {
+            $jcN79649 = \JR::caught($jxN79649);
+            if (($jcN79649 instanceof \java\lang\Exception)) {
+                $e = $jcN79649;
             if (\JV::contains_1(\org\allbinary\logic\communication\log\config\type\LogConfigTypes::$LOGGING, \org\allbinary\logic\communication\log\config\type\LogConfigTypeFactory::getInstance_0()->VALIDATIONERROR)) {
                 $commonStrings = \org\allbinary\string\CommonStrings::getInstance_0();
                 $this->logUtil->put_4('Failed to validate form', $this, $commonStrings->IS_VALID, $e);
             }
             return false;
             } else {
-                throw $jxN79450;
+                throw $jxN79649;
             }
         }
     }
@@ -147,16 +147,16 @@ class User extends \java\lang\Object_ implements \org\allbinary\business\user\Us
                 $stringBuffer->append_1('Please enter a valid email address.<br />');
             }
             return $stringBuffer->toString_0();
-        } catch (\Throwable $jxN80330) {
-            $jcN80330 = \JR::caught($jxN80330);
-            if (($jcN80330 instanceof \java\lang\Exception)) {
-                $e = $jcN80330;
+        } catch (\Throwable $jxN80529) {
+            $jcN80529 = \JR::caught($jxN80529);
+            if (($jcN80529 instanceof \java\lang\Exception)) {
+                $e = $jcN80529;
             if (\JV::contains_1(\org\allbinary\logic\communication\log\config\type\LogConfigTypes::$LOGGING, \org\allbinary\logic\communication\log\config\type\LogConfigTypeFactory::getInstance_0()->SQLTAGSERROR)) {
                 $this->logUtil->put_4('Failed to generate validation error info', $this, 'validationInfo()', $e);
             }
             return 'Error Validating Form';
             } else {
-                throw $jxN80330;
+                throw $jxN80529;
             }
         }
     }

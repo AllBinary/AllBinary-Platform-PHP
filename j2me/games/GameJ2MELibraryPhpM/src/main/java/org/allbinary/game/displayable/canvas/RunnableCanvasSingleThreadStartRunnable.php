@@ -27,14 +27,14 @@ class RunnableCanvasSingleThreadStartRunnable extends \org\allbinary\game\displa
     public function run_0() {
         try {
             $this->runnableCanvas->run_0();
-        } catch (\Throwable $jxN76033) {
-            $jcN76033 = \JR::caught($jxN76033);
-            if (($jcN76033 instanceof \java\lang\Exception)) {
-                $e = $jcN76033;
+        } catch (\Throwable $jxN76171) {
+            $jcN76171 = \JR::caught($jxN76171);
+            if (($jcN76171 instanceof \java\lang\Exception)) {
+                $e = $jcN76171;
             $commonStrings = \org\allbinary\string\CommonStrings::getInstance_0();
             $this->logUtil->put_4($commonStrings->EXCEPTION, $this, $commonStrings->RUN, $e);
             } else {
-                throw $jxN76033;
+                throw $jxN76171;
             }
         }
     }

@@ -30,13 +30,22 @@ class TimeTypeTest extends \java\lang\Object_ {
         return $cal->getTimeInMillis_0();
     }
     public function isNight_returnsTrue_for_hours_less_than_6_0() {
-        /* Otherwise - statement - ForEachStmt */
+        foreach (\JR::iter(\JR::arr([0, 1, 2, 3, 4, 5])) as $h) {
+            $util = (new \org\allbinary\time\TimeTypeTest_TestableTimeTypeUtil())->jinit_TimeTypeTest_TestableTimeTypeUtil_1($h);
+            \org\junit\jupiter\api\Assertions::assertTrue_2($util->isNight_0(), ('Expected night for hour=' . ($h)));
+        }
     }
     public function isNight_returnsTrue_for_hours_greater_than_18_0() {
-        /* Otherwise - statement - ForEachStmt */
+        foreach (\JR::iter(\JR::arr([19, 20, 21, 22, 23])) as $h) {
+            $util = (new \org\allbinary\time\TimeTypeTest_TestableTimeTypeUtil())->jinit_TimeTypeTest_TestableTimeTypeUtil_1($h);
+            \org\junit\jupiter\api\Assertions::assertTrue_2($util->isNight_0(), ('Expected night for hour=' . ($h)));
+        }
     }
     public function isNight_returnsFalse_for_boundary_hours_6_and_18_0() {
-        /* Otherwise - statement - ForEachStmt */
+        foreach (\JR::iter(\JR::arr([6, 18])) as $h) {
+            $util = (new \org\allbinary\time\TimeTypeTest_TestableTimeTypeUtil())->jinit_TimeTypeTest_TestableTimeTypeUtil_1($h);
+            \org\junit\jupiter\api\Assertions::assertFalse_2($util->isNight_0(), ('Expected day for boundary hour=' . ($h)));
+        }
     }
     public function getNightOrDay_returns_expected_label_0() {
         $nightUtil = (new \org\allbinary\time\TimeTypeTest_TestableTimeTypeUtil())->jinit_TimeTypeTest_TestableTimeTypeUtil_1(0);
@@ -46,12 +55,21 @@ class TimeTypeTest extends \java\lang\Object_ {
     }
     public function getHourOfDay_long_converts_epoch_to_local_hour_0() {
         $util = (new \org\allbinary\time\TimeTypeUtil())->jinit_TimeTypeUtil_0();
-        /* Otherwise - statement - ForEachStmt */
+        foreach (\JR::iter(\JR::arr([0, 6, 12, 18, 23])) as $h) {
+            $millis = \org\allbinary\time\TimeTypeTest::millisForHourLocal_1($h);
+            \org\junit\jupiter\api\Assertions::assertEquals_3($h, $util->getHourOfDay_1($millis), ('Hour mismatch for h=' . ($h)));
+        }
     }
     public function isNight_long_expected_ranges_0() {
         $util = (new \org\allbinary\time\TimeTypeUtil())->jinit_TimeTypeUtil_0();
-        /* Otherwise - statement - ForEachStmt */
-        /* Otherwise - statement - ForEachStmt */
+        foreach (\JR::iter(\JR::arr([0, 1, 2, 3, 4, 5, 19, 20, 21, 22, 23])) as $h) {
+            $millis = \org\allbinary\time\TimeTypeTest::millisForHourLocal_1($h);
+            \org\junit\jupiter\api\Assertions::assertTrue_2($util->isNight_1($millis), ('Expected night for hour=' . ($h)));
+        }
+        foreach (\JR::iter(\JR::arr([6, 7, 12, 18])) as $h) {
+            $millis = \org\allbinary\time\TimeTypeTest::millisForHourLocal_1($h);
+            \org\junit\jupiter\api\Assertions::assertFalse_2($util->isNight_1($millis), ('Expected day for hour=' . ($h)));
+        }
     }
     public function getNightOrDay_long_consistency_0() {
         $util = (new \org\allbinary\time\TimeTypeUtil())->jinit_TimeTypeUtil_0();
@@ -62,7 +80,11 @@ class TimeTypeTest extends \java\lang\Object_ {
     }
     public function boundaries_day_for_long_based_api_0() {
         $util = (new \org\allbinary\time\TimeTypeUtil())->jinit_TimeTypeUtil_0();
-        /* Otherwise - statement - ForEachStmt */
+        foreach (\JR::iter(\JR::arr([6, 18])) as $h) {
+            $millis = \org\allbinary\time\TimeTypeTest::millisForHourLocal_1($h);
+            \org\junit\jupiter\api\Assertions::assertFalse_1($util->isNight_1($millis));
+            \org\junit\jupiter\api\Assertions::assertEquals_2($util->DAY, $util->getNightOrDay_1($millis));
+        }
     }
     public function constants_accessible_and_stable_0() {
         $util = (new \org\allbinary\time\TimeTypeUtil())->jinit_TimeTypeUtil_0();

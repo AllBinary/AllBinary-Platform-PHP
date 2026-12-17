@@ -31,14 +31,14 @@ class KeylessBasicArrayListCache extends \org\allbinary\logic\util\cache\Indexed
             }
             $list = $this->getAt_1(\JR::postInc($this->index, +1, ''));
             return $list;
-        } catch (\Throwable $jxN68063) {
-            $jcN68063 = \JR::caught($jxN68063);
-            if (($jcN68063 instanceof \java\lang\Exception)) {
-                $e = $jcN68063;
+        } catch (\Throwable $jxN68084) {
+            $jcN68084 = \JR::caught($jxN68084);
+            if (($jcN68084 instanceof \java\lang\Exception)) {
+                $e = $jcN68084;
             $this->logUtil->put_4($this->commonStrings->EXCEPTION, $this, $this->commonStrings->GET, $e);
             return $this->basicArrayListUtil->getImmutableInstance_0();
             } else {
-                throw $jxN68063;
+                throw $jxN68084;
             }
         }
     }

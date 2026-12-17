@@ -93,32 +93,32 @@ class BasicWorkFlow extends \java\lang\Object_ {
                 $node->appendChild_1(\org\allbinary\data\tree\dom\ModDomHelper::createNameValueNodes_3($document, $name, $value));
             }
             return $node;
-        } catch (\Throwable $jxN74544) {
-            $jcN74544 = \JR::caught($jxN74544);
-            if (($jcN74544 instanceof \java\lang\Exception)) {
-                $e = $jcN74544;
+        } catch (\Throwable $jxN75908) {
+            $jcN75908 = \JR::caught($jxN75908);
+            if (($jcN75908 instanceof \java\lang\Exception)) {
+                $e = $jcN75908;
             if (\JV::contains_1(\org\allbinary\logic\communication\log\config\type\LogConfigTypes::$LOGGING, \org\allbinary\logic\communication\log\config\type\LogConfigTypeFactory::getInstance_0()->SQLTAGSERROR)) {
                 $this->logUtil->put_4($this->commonStrings->EXCEPTION, $this, 'toXmlNode()', $e);
             }
             return null;
             } else {
-                throw $jxN74544;
+                throw $jxN75908;
             }
         }
     }
     public function toXmlDoc_0() {
         try {
             return $this->workFlowDoc;
-        } catch (\Throwable $jxN75312) {
-            $jcN75312 = \JR::caught($jxN75312);
-            if (($jcN75312 instanceof \java\lang\Exception)) {
-                $e = $jcN75312;
+        } catch (\Throwable $jxN76676) {
+            $jcN76676 = \JR::caught($jxN76676);
+            if (($jcN76676 instanceof \java\lang\Exception)) {
+                $e = $jcN76676;
             if (\JV::contains_1(\org\allbinary\logic\communication\log\config\type\LogConfigTypes::$LOGGING, \org\allbinary\logic\communication\log\config\type\LogConfigTypeFactory::getInstance_0()->SQLTAGSERROR)) {
                 $this->logUtil->put_4($this->commonStrings->EXCEPTION, $this, 'toXmlDoc()', $e);
             }
             return null;
             } else {
-                throw $jxN75312;
+                throw $jxN76676;
             }
         }
     }
@@ -129,16 +129,16 @@ class BasicWorkFlow extends \java\lang\Object_ {
                 $returnBoolean = false;
             }
             return $returnBoolean;
-        } catch (\Throwable $jxN75529) {
-            $jcN75529 = \JR::caught($jxN75529);
-            if (($jcN75529 instanceof \java\lang\Exception)) {
-                $e = $jcN75529;
+        } catch (\Throwable $jxN76893) {
+            $jcN76893 = \JR::caught($jxN76893);
+            if (($jcN76893 instanceof \java\lang\Exception)) {
+                $e = $jcN76893;
             if (\JV::contains_1(\org\allbinary\logic\communication\log\config\type\LogConfigTypes::$LOGGING, \org\allbinary\logic\communication\log\config\type\LogConfigTypeFactory::getInstance_0()->SQLTAGSERROR)) {
                 $this->logUtil->put_4('Failed to validate', $this, $this->commonStrings->IS_VALID, $e);
             }
             return false;
             } else {
-                throw $jxN75529;
+                throw $jxN76893;
             }
         }
     }
@@ -149,16 +149,16 @@ class BasicWorkFlow extends \java\lang\Object_ {
                 $stringBuffer->append_1('No WorkFlow name specified.');
             }
             return $stringBuffer->toString_0();
-        } catch (\Throwable $jxN75866) {
-            $jcN75866 = \JR::caught($jxN75866);
-            if (($jcN75866 instanceof \java\lang\Exception)) {
-                $e = $jcN75866;
+        } catch (\Throwable $jxN77230) {
+            $jcN77230 = \JR::caught($jxN77230);
+            if (($jcN77230 instanceof \java\lang\Exception)) {
+                $e = $jcN77230;
             if (\JV::contains_1(\org\allbinary\logic\communication\log\config\type\LogConfigTypes::$LOGGING, \org\allbinary\logic\communication\log\config\type\LogConfigTypeFactory::getInstance_0()->VIEWERROR)) {
                 $this->logUtil->put_4('Failed to generate validation error info', $this, 'validationInfo()', $e);
             }
             return 'Error Getting Validation Info';
             } else {
-                throw $jxN75866;
+                throw $jxN77230;
             }
         }
     }

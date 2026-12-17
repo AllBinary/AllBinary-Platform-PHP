@@ -34,16 +34,16 @@ class SmallInsert extends \java\lang\Object_ {
             $idOutData = (new \java\io\DataOutputStream())->jinit_DataOutputStream_1($idFile);
             $idOutData->writeBytes_1((\JR::s($text) . \JR::s($this->string)));
             return true;
-        } catch (\Throwable $jxN69212) {
-            $jcN69212 = \JR::caught($jxN69212);
-            if (($jcN69212 instanceof \java\lang\Exception)) {
-                $e = $jcN69212;
+        } catch (\Throwable $jxN69239) {
+            $jcN69239 = \JR::caught($jxN69239);
+            if (($jcN69239 instanceof \java\lang\Exception)) {
+                $e = $jcN69239;
             if (\JV::contains_1(\org\allbinary\logic\communication\log\config\type\LogConfigTypes::$LOGGING, \org\allbinary\logic\communication\log\config\type\LogConfigTypeFactory::getInstance_0()->IDLOGGING)) {
                 $this->logUtil->put_4($this->commonStrings->EXCEPTION, $this, 'insertAtBeginning', $e);
             }
             return false;
             } else {
-                throw $jxN69212;
+                throw $jxN69239;
             }
         }
     }
@@ -63,16 +63,16 @@ class SmallInsert extends \java\lang\Object_ {
             $idOutData->close_0();
             $idFile->close_0();
             return true;
-        } catch (\Throwable $jxN69593) {
-            $jcN69593 = \JR::caught($jxN69593);
-            if (($jcN69593 instanceof \java\lang\Exception)) {
-                $e = $jcN69593;
+        } catch (\Throwable $jxN69620) {
+            $jcN69620 = \JR::caught($jxN69620);
+            if (($jcN69620 instanceof \java\lang\Exception)) {
+                $e = $jcN69620;
             if (\JV::contains_1(\org\allbinary\logic\communication\log\config\type\LogConfigTypes::$LOGGING, \org\allbinary\logic\communication\log\config\type\LogConfigTypeFactory::getInstance_0()->IDLOGGING)) {
                 $this->logUtil->put_4($this->commonStrings->EXCEPTION, $this, 'after', $e);
             }
             return false;
             } else {
-                throw $jxN69593;
+                throw $jxN69620;
             }
         }
     }
@@ -82,16 +82,16 @@ class SmallInsert extends \java\lang\Object_ {
             $idOutData = (new \java\io\DataOutputStream())->jinit_DataOutputStream_1($idFile);
             $idOutData->writeBytes_1((\JR::s($this->string) . \JR::s($text)));
             return true;
-        } catch (\Throwable $jxN70395) {
-            $jcN70395 = \JR::caught($jxN70395);
-            if (($jcN70395 instanceof \java\lang\Exception)) {
-                $e = $jcN70395;
+        } catch (\Throwable $jxN70422) {
+            $jcN70422 = \JR::caught($jxN70422);
+            if (($jcN70422 instanceof \java\lang\Exception)) {
+                $e = $jcN70422;
             if (\JV::contains_1(\org\allbinary\logic\communication\log\config\type\LogConfigTypes::$LOGGING, \org\allbinary\logic\communication\log\config\type\LogConfigTypeFactory::getInstance_0()->IDLOGGING)) {
                 $this->logUtil->put_4($this->commonStrings->EXCEPTION, $this, 'insertAtEnd', $e);
             }
             return false;
             } else {
-                throw $jxN70395;
+                throw $jxN70422;
             }
         }
     }

@@ -41,14 +41,14 @@ class GameKeyFromMotionGestureEventListener extends \org\allbinary\game\input\Co
                     \org\allbinary\game\input\event\DownGameKeyEventHandler::getInstance_0()->fireEvent_1($gameKeyEvent);
                 }
             }
-        } catch (\Throwable $jxN69230) {
-            $jcN69230 = \JR::caught($jxN69230);
-            if (($jcN69230 instanceof \java\lang\Exception)) {
-                $e = $jcN69230;
+        } catch (\Throwable $jxN69270) {
+            $jcN69270 = \JR::caught($jxN69270);
+            if (($jcN69270 instanceof \java\lang\Exception)) {
+                $e = $jcN69270;
             $commonStrings = \org\allbinary\string\CommonStrings::getInstance_0();
             $this->logUtil->put_4($commonStrings->EXCEPTION, $this, 'onCompleteMotionGestureInputEvent', $e);
             } else {
-                throw $jxN69230;
+                throw $jxN69270;
             }
         }
     }

@@ -31,15 +31,15 @@ class AffiliateSalesEntity extends \org\allbinary\logic\communication\sql\AbSqlB
             if (\JV::contains_1(\org\allbinary\logic\communication\log\config\type\LogConfigTypes::$LOGGING, \org\allbinary\logic\communication\log\config\type\LogConfigTypeFactory::getInstance_0()->SQLLOGGING)) {
                 $this->logUtil->putF_3($this->commonStrings->SUCCESS, $this, $this->commonStrings->delete);
             }
-        } catch (\Throwable $jxN72069) {
-            $jcN72069 = \JR::caught($jxN72069);
-            if (($jcN72069 instanceof \java\lang\Exception)) {
-                $e = $jcN72069;
+        } catch (\Throwable $jxN72127) {
+            $jcN72127 = \JR::caught($jxN72127);
+            if (($jcN72127 instanceof \java\lang\Exception)) {
+                $e = $jcN72127;
             if (\JV::contains_1(\org\allbinary\logic\communication\log\config\type\LogConfigTypes::$LOGGING, \org\allbinary\logic\communication\log\config\type\LogConfigTypeFactory::getInstance_0()->SQLLOGGING)) {
                 $this->logUtil->put_4($this->commonStrings->FAILURE, $this, $this->commonStrings->delete, $e);
             }
             } else {
-                throw $jxN72069;
+                throw $jxN72127;
             }
         }
     }

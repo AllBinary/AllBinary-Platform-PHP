@@ -23,16 +23,16 @@ class IdGeneratorEntityFactory extends \java\lang\Object_ {
     public static function getInstance_0() {
         try {
             return (new \org\allbinary\data\tables\generator\IdGeneratorEntity())->jinit_IdGeneratorEntity_0();
-        } catch (\Throwable $jxN70357) {
-            $jcN70357 = \JR::caught($jxN70357);
-            if (($jcN70357 instanceof \java\lang\Exception)) {
-                $e = $jcN70357;
+        } catch (\Throwable $jxN70403) {
+            $jcN70403 = \JR::caught($jxN70403);
+            if (($jcN70403 instanceof \java\lang\Exception)) {
+                $e = $jcN70403;
             $logUtil = \org\allbinary\logic\communication\log\LogUtil::getInstance_0();
             $commonStrings = \org\allbinary\string\CommonStrings::getInstance_0();
             $logUtil->put_4($commonStrings->EXCEPTION, 'ServerLicenseRequestEntityFactory', $commonStrings->GET_INSTANCE, $e);
             return null;
             } else {
-                throw $jxN70357;
+                throw $jxN70403;
             }
         }
     }

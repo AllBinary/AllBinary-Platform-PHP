@@ -18,20 +18,20 @@ class BasicPlatormGeographicMapCellType extends \java\lang\Object_ {
     }
     public static function createType_1($type) {
         $types = (new \org\allbinary\util\BasicArrayListS())->jinit_BasicArrayListS_1(1);
-        \JA::add_1($types, \org\allbinary\logic\math\SmallIntegerSingletonFactory::getInstance_0()->getAt_1($type));
+        $types->add_1(\org\allbinary\logic\math\SmallIntegerSingletonFactory::getInstance_0()->getAt_1($type));
         $basicPlatormGeographicMapCellType = (new \org\allbinary\media\graphics\geography\map\platform\BasicPlatormGeographicMapCellType())->jinit_BasicPlatormGeographicMapCellType_1($types);
         return $basicPlatormGeographicMapCellType;
     }
     public function jinit_BasicPlatormGeographicMapCellType_1($types) {
         $this->jinit_Object_0();
         $this->initFields_BasicPlatormGeographicMapCellType();
-        $size = \JA::size_0($types);
+        $size = $types->size_0();
         $typeArray = \JR::newArray($size, 0);
         $typeAsInteger = null;
         $type = 0;
         $index = 0;
         for (; ($index < $size); $index = \JR::i32($index + 1)) {
-            $typeAsInteger = (\JA::get_1($types, $index));
+            $typeAsInteger = ($types->get_1($index));
             $type = \JN::intValue_0($typeAsInteger);
             (new \org\allbinary\media\graphics\geography\map\GeographicMapCellType())->jinit_GeographicMapCellType_2($type, 0);
             $typeArray[$index] = $type;

@@ -41,14 +41,14 @@ class Directory extends \java\lang\Object_ {
                 }
             }
             return true;
-        } catch (\Throwable $jxN68653) {
-            $jcN68653 = \JR::caught($jxN68653);
-            if (($jcN68653 instanceof \java\lang\Exception)) {
-                $e = $jcN68653;
+        } catch (\Throwable $jxN68798) {
+            $jcN68798 = \JR::caught($jxN68798);
+            if (($jcN68798 instanceof \java\lang\Exception)) {
+                $e = $jcN68798;
             \org\allbinary\logic\communication\log\PreLogUtil::putOE_4(('Error Creating Directories: ' . \JR::s($directory)), $this, 'create', $e);
             return false;
             } else {
-                throw $jxN68653;
+                throw $jxN68798;
             }
         }
     }

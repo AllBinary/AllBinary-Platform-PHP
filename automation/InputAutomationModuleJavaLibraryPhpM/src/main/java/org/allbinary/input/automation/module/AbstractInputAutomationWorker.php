@@ -78,13 +78,13 @@ class AbstractInputAutomationWorker extends \java\lang\Object_ implements \org\a
             $this->stopDataWorkers_0();
             $this->waitForDataWorkers_0();
             $this->logUtil->putF_3($this->commonStrings->END, $this, $this->commonStrings->RUN);
-        } catch (\Throwable $jxN71218) {
-            $jcN71218 = \JR::caught($jxN71218);
-            if (($jcN71218 instanceof \java\lang\Exception)) {
-                $e = $jcN71218;
+        } catch (\Throwable $jxN71260) {
+            $jcN71260 = \JR::caught($jxN71260);
+            if (($jcN71260 instanceof \java\lang\Exception)) {
+                $e = $jcN71260;
             $this->logUtil->put_4($this->commonStrings->EXCEPTION, $this, $this->commonStrings->RUN, $e);
             } else {
-                throw $jxN71218;
+                throw $jxN71260;
             }
         }
     }

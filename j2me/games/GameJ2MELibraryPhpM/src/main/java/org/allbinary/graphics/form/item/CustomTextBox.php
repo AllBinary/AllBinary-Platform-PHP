@@ -53,13 +53,13 @@ class CustomTextBox extends \org\allbinary\game\displayable\canvas\GameCommandCa
             } else {
                 $this->textFieldItem->keyPressed_1($keyCode);
             }
-        } catch (\Throwable $jxN84479) {
-            $jcN84479 = \JR::caught($jxN84479);
-            if (($jcN84479 instanceof \java\lang\Exception)) {
-                $e = $jcN84479;
+        } catch (\Throwable $jxN84717) {
+            $jcN84717 = \JR::caught($jxN84717);
+            if (($jcN84717 instanceof \java\lang\Exception)) {
+                $e = $jcN84717;
             $this->logUtil->put_4($this->commonStrings->EXCEPTION, $this, $this->gameInputStrings->KEY_PRESSED, $e);
             } else {
-                throw $jxN84479;
+                throw $jxN84717;
             }
         }
     }

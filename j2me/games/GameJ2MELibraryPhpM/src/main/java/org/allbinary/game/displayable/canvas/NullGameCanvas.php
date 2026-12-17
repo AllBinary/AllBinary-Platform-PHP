@@ -24,14 +24,14 @@ class NullGameCanvas extends \org\allbinary\game\displayable\canvas\AllBinaryGam
     public static function createNull_0() {
         try {
             return (new \org\allbinary\game\displayable\canvas\NullGameCanvas())->jinit_NullGameCanvas_1(\org\allbinary\game\layer\AllBinaryGameLayerManager::getNullInstance_0());
-        } catch (\Throwable $jxN83306) {
-            $jcN83306 = \JR::caught($jxN83306);
-            if (($jcN83306 instanceof \java\lang\Exception)) {
-                $e = $jcN83306;
+        } catch (\Throwable $jxN83552) {
+            $jcN83552 = \JR::caught($jxN83552);
+            if (($jcN83552 instanceof \java\lang\Exception)) {
+                $e = $jcN83552;
             \org\allbinary\logic\communication\log\LogUtil::getInstance_0()->put_4(\org\allbinary\string\CommonStrings::getInstance_0()->EXCEPTION, 'NullGameCanvas', \org\allbinary\string\CommonStrings::getInstance_0()->GET_INSTANCE, $e);
             throw \JR::t((new \java\lang\RuntimeException())->jinit_RuntimeException_0());
             } else {
-                throw $jxN83306;
+                throw $jxN83552;
             }
         }
     }
@@ -80,13 +80,13 @@ class NullGameCanvas extends \org\allbinary\game\displayable\canvas\AllBinaryGam
         try {
             $this->logUtil->putF_3($this->commonStrings->START_RUNNABLE, $this, $this->commonStrings->RUN);
             $this->logUtil->putF_3($this->commonStrings->END_RUNNABLE, $this, $this->commonStrings->RUN);
-        } catch (\Throwable $jxN84728) {
-            $jcN84728 = \JR::caught($jxN84728);
-            if (($jcN84728 instanceof \java\lang\Exception)) {
-                $e = $jcN84728;
+        } catch (\Throwable $jxN84974) {
+            $jcN84974 = \JR::caught($jxN84974);
+            if (($jcN84974 instanceof \java\lang\Exception)) {
+                $e = $jcN84974;
             $this->logUtil->put_4($this->commonStrings->EXCEPTION, $this, $this->commonStrings->RUN, $e);
             } else {
-                throw $jxN84728;
+                throw $jxN84974;
             }
         }
     }

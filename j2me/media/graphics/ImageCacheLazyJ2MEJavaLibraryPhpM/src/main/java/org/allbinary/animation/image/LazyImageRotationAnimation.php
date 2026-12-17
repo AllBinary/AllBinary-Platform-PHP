@@ -45,13 +45,13 @@ class LazyImageRotationAnimation extends \org\allbinary\animation\RotationAnimat
             $this->animationInterfaceFactoryInterface->setInitialScale_1($this->scaleProperties);
             $this->animation = $this->animationInterfaceFactoryInterface->getInstance_1($this->instanceId);
             $this->animation->setState_1($animation);
-        } catch (\Throwable $jxN77116) {
-            $jcN77116 = \JR::caught($jxN77116);
-            if (($jcN77116 instanceof \java\lang\Exception)) {
-                $e = $jcN77116;
+        } catch (\Throwable $jxN77303) {
+            $jcN77303 = \JR::caught($jxN77303);
+            if (($jcN77303 instanceof \java\lang\Exception)) {
+                $e = $jcN77303;
             $this->logUtil->put_4($this->commonStrings->EXCEPTION, $this, self::$SET_REAL_ANIMATION, $e);
             } else {
-                throw $jxN77116;
+                throw $jxN77303;
             }
         }
     }
@@ -160,26 +160,26 @@ class LazyImageRotationAnimation extends \org\allbinary\animation\RotationAnimat
     public function paintXY_3($graphics, $x, $y) {
         try {
             $this->animation->paintXY_3($graphics, $x, $y);
-        } catch (\Throwable $jxN80148) {
-            $jcN80148 = \JR::caught($jxN80148);
-            if (($jcN80148 instanceof \java\lang\Exception)) {
-                $e = $jcN80148;
+        } catch (\Throwable $jxN80335) {
+            $jcN80335 = \JR::caught($jxN80335);
+            if (($jcN80335 instanceof \java\lang\Exception)) {
+                $e = $jcN80335;
             $this->logUtil->put_4($this->commonStrings->EXCEPTION, $this, $this->commonStrings->PROCESS, $e);
             } else {
-                throw $jxN80148;
+                throw $jxN80335;
             }
         }
     }
     public function paintThreedXYZ_4($graphics, $x, $y, $z) {
         try {
             $this->animation->paintThreedXYZ_4($graphics, $x, $y, $z);
-        } catch (\Throwable $jxN80419) {
-            $jcN80419 = \JR::caught($jxN80419);
-            if (($jcN80419 instanceof \java\lang\Exception)) {
-                $e = $jcN80419;
+        } catch (\Throwable $jxN80606) {
+            $jcN80606 = \JR::caught($jxN80606);
+            if (($jcN80606 instanceof \java\lang\Exception)) {
+                $e = $jcN80606;
             $this->logUtil->put_4($this->commonStrings->EXCEPTION, $this, $this->commonStrings->PROCESS, $e);
             } else {
-                throw $jxN80419;
+                throw $jxN80606;
             }
         }
     }
@@ -221,14 +221,14 @@ class LazyImageRotationAnimation_ActualRotationAnimation extends \org\allbinary\
                 try {
                     \org\allbinary\image\ImageCacheFactory::getInstance_0()->insertFirst_1($this->jouter);
                     $this->lazyImageRotationAnimation->animation = $this->lazyImageRotationAnimation->NULL_INDEX_ANIMATION;
-                } catch (\Throwable $jxN76165) {
-                    $jcN76165 = \JR::caught($jxN76165);
-                    if (($jcN76165 instanceof \java\lang\Exception)) {
-                        $e = $jcN76165;
+                } catch (\Throwable $jxN76352) {
+                    $jcN76352 = \JR::caught($jxN76352);
+                    if (($jcN76352 instanceof \java\lang\Exception)) {
+                        $e = $jcN76352;
                     $logUtil = \org\allbinary\logic\communication\log\LogUtil::getInstance_0();
                     $logUtil->put_4($this->commonStrings->EXCEPTION, $this, $this->commonStrings->PROCESS, $e);
                     } else {
-                        throw $jxN76165;
+                        throw $jxN76352;
                     }
                 }
             }
@@ -236,14 +236,14 @@ class LazyImageRotationAnimation_ActualRotationAnimation extends \org\allbinary\
                 try {
                     \org\allbinary\image\ImageCacheFactory::getInstance_0()->insertFirst_1($this->jouter);
                     $this->lazyImageRotationAnimation->animation = $this->lazyImageRotationAnimation->NULL_INDEX_ANIMATION;
-                } catch (\Throwable $jxN76519) {
-                    $jcN76519 = \JR::caught($jxN76519);
-                    if (($jcN76519 instanceof \java\lang\Exception)) {
-                        $e = $jcN76519;
+                } catch (\Throwable $jxN76706) {
+                    $jcN76706 = \JR::caught($jxN76706);
+                    if (($jcN76706 instanceof \java\lang\Exception)) {
+                        $e = $jcN76706;
                     $logUtil = \org\allbinary\logic\communication\log\LogUtil::getInstance_0();
                     $logUtil->put_4($this->commonStrings->EXCEPTION, $this, $this->commonStrings->PROCESS, $e);
                     } else {
-                        throw $jxN76519;
+                        throw $jxN76706;
                     }
                 }
             }

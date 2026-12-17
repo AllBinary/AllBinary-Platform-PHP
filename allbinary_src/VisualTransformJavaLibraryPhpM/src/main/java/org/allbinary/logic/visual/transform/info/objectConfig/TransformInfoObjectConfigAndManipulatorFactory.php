@@ -31,16 +31,16 @@ class TransformInfoObjectConfigAndManipulatorFactory extends \org\allbinary\logi
         try {
             $data = (new \org\allbinary\logic\control\crypt\file\CryptFileReader())->jinit_CryptFileReader_2(\org\allbinary\logic\visual\transform\info\objectConfig\TransformInfoObjectConfigData::getInstance_0()->UNCRYPTED_EXTENSION, \org\allbinary\logic\visual\transform\info\objectConfig\TransformInfoObjectConfigData::getInstance_0()->ENCRYPTED_EXTENSION)->get_1($objectConfigFileAbPath);
             return $this->getInstance_3($abeClientInformation, $transformInfoInterface, \org\allbinary\data\tree\dom\document\DomDocumentHelper::create_1($data));
-        } catch (\Throwable $jxN71330) {
-            $jcN71330 = \JR::caught($jxN71330);
-            if (($jcN71330 instanceof \java\lang\Exception)) {
-                $e = $jcN71330;
+        } catch (\Throwable $jxN72512) {
+            $jcN72512 = \JR::caught($jxN72512);
+            if (($jcN72512 instanceof \java\lang\Exception)) {
+                $e = $jcN72512;
             if (\JV::contains_1(\org\allbinary\logic\communication\log\config\type\LogConfigTypes::$LOGGING, \org\allbinary\logic\communication\log\config\type\LogConfigTypeFactory::getInstance_0()->VIEWERROR)) {
                 $this->logUtil->put_4('Could Not Load Object Config', $this->getInstance_0(), $this->commonStrings->GET_INSTANCE, $e);
             }
             throw \JR::t($e);
             } else {
-                throw $jxN71330;
+                throw $jxN72512;
             }
         }
     }
@@ -52,10 +52,10 @@ class TransformInfoObjectConfigAndManipulatorFactory extends \org\allbinary\logi
             } else {
                 return (new \org\allbinary\logic\visual\transform\info\objectConfig\TransformInfoObjectConfig())->jinit_TransformInfoObjectConfig_1($transformInfoInterface);
             }
-        } catch (\Throwable $jxN71798) {
-            $jcN71798 = \JR::caught($jxN71798);
-            if (($jcN71798 instanceof \java\lang\Exception)) {
-                $e = $jcN71798;
+        } catch (\Throwable $jxN72980) {
+            $jcN72980 = \JR::caught($jxN72980);
+            if (($jcN72980 instanceof \java\lang\Exception)) {
+                $e = $jcN72980;
             $error = 'Failed To Get Instance: ';
             if (($transformInfoInterface !== null)) {
                 $error = (\JR::s($error) . \JR::s($transformInfoInterface->getName_0()));
@@ -65,7 +65,7 @@ class TransformInfoObjectConfigAndManipulatorFactory extends \org\allbinary\logi
             }
             throw \JR::t($e);
             } else {
-                throw $jxN71798;
+                throw $jxN72980;
             }
         }
     }
@@ -77,10 +77,10 @@ class TransformInfoObjectConfigAndManipulatorFactory extends \org\allbinary\logi
             } else {
                 return (new \org\allbinary\logic\visual\transform\info\objectConfig\TransformInfoObjectConfig())->jinit_TransformInfoObjectConfig_2($transformInfoInterface, $document);
             }
-        } catch (\Throwable $jxN72394) {
-            $jcN72394 = \JR::caught($jxN72394);
-            if (($jcN72394 instanceof \java\lang\Exception)) {
-                $e = $jcN72394;
+        } catch (\Throwable $jxN73576) {
+            $jcN73576 = \JR::caught($jxN73576);
+            if (($jcN73576 instanceof \java\lang\Exception)) {
+                $e = $jcN73576;
             $error = 'Failed To Get Instance: ';
             if (($transformInfoInterface !== null)) {
                 $error = (\JR::s($error) . \JR::s($transformInfoInterface->getName_0()));
@@ -90,7 +90,7 @@ class TransformInfoObjectConfigAndManipulatorFactory extends \org\allbinary\logi
             }
             throw \JR::t($e);
             } else {
-                throw $jxN72394;
+                throw $jxN73576;
             }
         }
     }

@@ -60,64 +60,64 @@ class RuntimeEnvironmentVariables extends \java\lang\Object_ {
                 $environmentVariables->put_2($key, $value);
             }
             return $environmentVariables;
-        } catch (\Throwable $jxN69621) {
-            $jcN69621 = \JR::caught($jxN69621);
-            if (($jcN69621 instanceof \java\lang\Exception)) {
-                $e = $jcN69621;
+        } catch (\Throwable $jxN71188) {
+            $jcN71188 = \JR::caught($jxN71188);
+            if (($jcN71188 instanceof \java\lang\Exception)) {
+                $e = $jcN71188;
             if (\JV::contains_1(\org\allbinary\logic\communication\log\config\type\LogConfigTypes::$LOGGING, \org\allbinary\logic\communication\log\config\type\LogConfigTypeFactory::getInstance_0()->OSERROR)) {
                 $this->logUtil->put_4($this->commonStrings->EXCEPTION, $this, 'get()', $e);
             }
             return null;
             } else {
-                throw $jxN69621;
+                throw $jxN71188;
             }
         }
     }
     public function getTempDir_0() {
         try {
             return \java\lang\System::getProperty_1('java.io.tmpdir');
-        } catch (\Throwable $jxN70881) {
-            $jcN70881 = \JR::caught($jxN70881);
-            if (($jcN70881 instanceof \java\lang\Exception)) {
-                $e = $jcN70881;
+        } catch (\Throwable $jxN72448) {
+            $jcN72448 = \JR::caught($jxN72448);
+            if (($jcN72448 instanceof \java\lang\Exception)) {
+                $e = $jcN72448;
             if (\JV::contains_1(\org\allbinary\logic\communication\log\config\type\LogConfigTypes::$LOGGING, \org\allbinary\logic\communication\log\config\type\LogConfigTypeFactory::getInstance_0()->OSERROR)) {
                 $this->logUtil->put_4($this->commonStrings->EXCEPTION, $this, 'getTempDir()', $e);
             }
             return null;
             } else {
-                throw $jxN70881;
+                throw $jxN72448;
             }
         }
     }
     public function getLibraryPath_0() {
         try {
             return \java\lang\System::getProperty_1('java.library.path');
-        } catch (\Throwable $jxN71119) {
-            $jcN71119 = \JR::caught($jxN71119);
-            if (($jcN71119 instanceof \java\lang\Exception)) {
-                $e = $jcN71119;
+        } catch (\Throwable $jxN72686) {
+            $jcN72686 = \JR::caught($jxN72686);
+            if (($jcN72686 instanceof \java\lang\Exception)) {
+                $e = $jcN72686;
             if (\JV::contains_1(\org\allbinary\logic\communication\log\config\type\LogConfigTypes::$LOGGING, \org\allbinary\logic\communication\log\config\type\LogConfigTypeFactory::getInstance_0()->OSERROR)) {
                 $this->logUtil->put_4($this->commonStrings->EXCEPTION, $this, 'getLibraryPath()', $e);
             }
             return null;
             } else {
-                throw $jxN71119;
+                throw $jxN72686;
             }
         }
     }
     public function getClassPath_0() {
         try {
             return \java\lang\System::getProperty_1('java.class.path');
-        } catch (\Throwable $jxN71357) {
-            $jcN71357 = \JR::caught($jxN71357);
-            if (($jcN71357 instanceof \java\lang\Exception)) {
-                $e = $jcN71357;
+        } catch (\Throwable $jxN72924) {
+            $jcN72924 = \JR::caught($jxN72924);
+            if (($jcN72924 instanceof \java\lang\Exception)) {
+                $e = $jcN72924;
             if (\JV::contains_1(\org\allbinary\logic\communication\log\config\type\LogConfigTypes::$LOGGING, \org\allbinary\logic\communication\log\config\type\LogConfigTypeFactory::getInstance_0()->OSERROR)) {
                 $this->logUtil->put_4($this->commonStrings->EXCEPTION, $this, 'getClassPath()', $e);
             }
             return null;
             } else {
-                throw $jxN71357;
+                throw $jxN72924;
             }
         }
     }
@@ -125,61 +125,61 @@ class RuntimeEnvironmentVariables extends \java\lang\Object_ {
         try {
             $existingPath = $this->getLibraryPath_0();
             \java\lang\System::setProperty_2('java.library.path', ((\JR::s($libPath) . ':') . \JR::s($existingPath)));
-        } catch (\Throwable $jxN71595) {
-            $jcN71595 = \JR::caught($jxN71595);
-            if (($jcN71595 instanceof \java\lang\Exception)) {
-                $e = $jcN71595;
+        } catch (\Throwable $jxN73162) {
+            $jcN73162 = \JR::caught($jxN73162);
+            if (($jcN73162 instanceof \java\lang\Exception)) {
+                $e = $jcN73162;
             if (\JV::contains_1(\org\allbinary\logic\communication\log\config\type\LogConfigTypes::$LOGGING, \org\allbinary\logic\communication\log\config\type\LogConfigTypeFactory::getInstance_0()->OSERROR)) {
                 $this->logUtil->put_4($this->commonStrings->EXCEPTION, $this, 'updateLibraryPath()', $e);
             }
             } else {
-                throw $jxN71595;
+                throw $jxN73162;
             }
         }
     }
     public function getUserHome_0() {
         try {
             return \java\lang\System::getProperty_1('user.home');
-        } catch (\Throwable $jxN71914) {
-            $jcN71914 = \JR::caught($jxN71914);
-            if (($jcN71914 instanceof \java\lang\Exception)) {
-                $e = $jcN71914;
+        } catch (\Throwable $jxN73481) {
+            $jcN73481 = \JR::caught($jxN73481);
+            if (($jcN73481 instanceof \java\lang\Exception)) {
+                $e = $jcN73481;
             if (\JV::contains_1(\org\allbinary\logic\communication\log\config\type\LogConfigTypes::$LOGGING, \org\allbinary\logic\communication\log\config\type\LogConfigTypeFactory::getInstance_0()->OSERROR)) {
                 $this->logUtil->put_4($this->commonStrings->EXCEPTION, $this, 'getUserHome()', $e);
             }
             return null;
             } else {
-                throw $jxN71914;
+                throw $jxN73481;
             }
         }
     }
     public function getUserDir_0() {
         try {
             return \java\lang\System::getProperty_1('user.dir');
-        } catch (\Throwable $jxN72152) {
-            $jcN72152 = \JR::caught($jxN72152);
-            if (($jcN72152 instanceof \java\lang\Exception)) {
-                $e = $jcN72152;
+        } catch (\Throwable $jxN73719) {
+            $jcN73719 = \JR::caught($jxN73719);
+            if (($jcN73719 instanceof \java\lang\Exception)) {
+                $e = $jcN73719;
             if (\JV::contains_1(\org\allbinary\logic\communication\log\config\type\LogConfigTypes::$LOGGING, \org\allbinary\logic\communication\log\config\type\LogConfigTypeFactory::getInstance_0()->OSERROR)) {
                 $this->logUtil->put_4($this->commonStrings->EXCEPTION, $this, 'getUserDir()', $e);
             }
             return null;
             } else {
-                throw $jxN72152;
+                throw $jxN73719;
             }
         }
     }
     public function set_0() {
         try {
-        } catch (\Throwable $jxN72390) {
-            $jcN72390 = \JR::caught($jxN72390);
-            if (($jcN72390 instanceof \java\lang\Exception)) {
-                $e = $jcN72390;
+        } catch (\Throwable $jxN73957) {
+            $jcN73957 = \JR::caught($jxN73957);
+            if (($jcN73957 instanceof \java\lang\Exception)) {
+                $e = $jcN73957;
             if (\JV::contains_1(\org\allbinary\logic\communication\log\config\type\LogConfigTypes::$LOGGING, \org\allbinary\logic\communication\log\config\type\LogConfigTypeFactory::getInstance_0()->OSERROR)) {
                 $this->logUtil->put_4($this->commonStrings->EXCEPTION, $this, 'get()', $e);
             }
             } else {
-                throw $jxN72390;
+                throw $jxN73957;
             }
         }
     }
@@ -199,15 +199,15 @@ class RuntimeEnvironmentVariables extends \java\lang\Object_ {
             } else {
                 throw \JR::t((new \java\lang\Exception())->jinit_Exception_0());
             }
-        } catch (\Throwable $jxN72586) {
-            $jcN72586 = \JR::caught($jxN72586);
-            if (($jcN72586 instanceof \java\lang\Exception)) {
-                $e = $jcN72586;
+        } catch (\Throwable $jxN74153) {
+            $jcN74153 = \JR::caught($jxN74153);
+            if (($jcN74153 instanceof \java\lang\Exception)) {
+                $e = $jcN74153;
             if (\JV::contains_1(\org\allbinary\logic\communication\log\config\type\LogConfigTypes::$LOGGING, \org\allbinary\logic\communication\log\config\type\LogConfigTypeFactory::getInstance_0()->OSERROR)) {
                 $this->logUtil->put_4($this->commonStrings->EXCEPTION, $this, 'setVariable()', $e);
             }
             } else {
-                throw $jxN72586;
+                throw $jxN74153;
             }
         }
     }

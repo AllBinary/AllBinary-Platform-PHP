@@ -37,13 +37,13 @@ class EmulatorCustomRenderer extends \java\lang\Object_ {
                     \org\allbinary\logic\communication\log\PreLogUtil::put_3($WAIT_FOR_EMULATOR, $this, $this->renderStrings->ON_SURFACE_CREATED);
                     \java\lang\Thread::sleep_1(180);
                 }
-            } catch (\Throwable $jxN71319) {
-                $jcN71319 = \JR::caught($jxN71319);
-                if (($jcN71319 instanceof \java\lang\Exception)) {
-                    $e = $jcN71319;
+            } catch (\Throwable $jxN71350) {
+                $jcN71350 = \JR::caught($jxN71350);
+                if (($jcN71350 instanceof \java\lang\Exception)) {
+                    $e = $jcN71350;
                 $this->logUtil->put_4($this->commonStrings->EXCEPTION, $this, $this->renderStrings->ON_SURFACE_CREATED, $e);
                 } else {
-                    throw $jxN71319;
+                    throw $jxN71350;
                 }
             }
         }

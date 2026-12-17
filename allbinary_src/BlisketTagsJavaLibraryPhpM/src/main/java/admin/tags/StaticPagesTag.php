@@ -35,20 +35,20 @@ class StaticPagesTag extends \admin\tags\TableTag {
             $method = $helperClass->getMethod_2('generateStaticPages', null);
             $result = $method->invoke_2($anyType, null);
             return $result;
-        } catch (\Throwable $jxN70256) {
-            $jcN70256 = \JR::caught($jxN70256);
-            if (($jcN70256 instanceof \org\allbinary\logic\system\security\licensing\LicensingException)) {
-                $e = $jcN70256;
+        } catch (\Throwable $jxN70313) {
+            $jcN70313 = \JR::caught($jxN70313);
+            if (($jcN70313 instanceof \org\allbinary\logic\system\security\licensing\LicensingException)) {
+                $e = $jcN70313;
             throw \JR::t($e);
-            } else if (($jcN70256 instanceof \java\lang\Exception)) {
-                $e = $jcN70256;
+            } else if (($jcN70313 instanceof \java\lang\Exception)) {
+                $e = $jcN70313;
             $error = 'Failed to generate staticpages table';
             if (\JV::contains_1(\org\allbinary\logic\communication\log\config\type\LogConfigTypes::$LOGGING, \org\allbinary\logic\communication\log\config\type\LogConfigTypeFactory::getInstance_0()->SQLTAGSERROR)) {
                 $this->logUtil->put_4($this->commonStrings->EXCEPTION, $this, 'generateStaticPages()', $e);
             }
             return $error;
             } else {
-                throw $jxN70256;
+                throw $jxN70313;
             }
         }
     }
@@ -59,20 +59,20 @@ class StaticPagesTag extends \admin\tags\TableTag {
             $method = $helperClass->getMethod_2('makePublic', null);
             $result = $method->invoke_2($anyType, null);
             return $result;
-        } catch (\Throwable $jxN70798) {
-            $jcN70798 = \JR::caught($jxN70798);
-            if (($jcN70798 instanceof \org\allbinary\logic\system\security\licensing\LicensingException)) {
-                $e = $jcN70798;
+        } catch (\Throwable $jxN70855) {
+            $jcN70855 = \JR::caught($jxN70855);
+            if (($jcN70855 instanceof \org\allbinary\logic\system\security\licensing\LicensingException)) {
+                $e = $jcN70855;
             throw \JR::t($e);
-            } else if (($jcN70798 instanceof \java\lang\Exception)) {
-                $e = $jcN70798;
+            } else if (($jcN70855 instanceof \java\lang\Exception)) {
+                $e = $jcN70855;
             $error = 'Failed to makePublic';
             if (\JV::contains_1(\org\allbinary\logic\communication\log\config\type\LogConfigTypes::$LOGGING, \org\allbinary\logic\communication\log\config\type\LogConfigTypeFactory::getInstance_0()->SQLTAGSERROR)) {
                 $this->logUtil->put_4($this->commonStrings->EXCEPTION, $this, 'makePublic()', $e);
             }
             return $error;
             } else {
-                throw $jxN70798;
+                throw $jxN70855;
             }
         }
     }
@@ -97,18 +97,18 @@ class StaticPagesTag extends \admin\tags\TableTag {
                 }
             }
             return static::$SKIP_BODY;
-        } catch (\Throwable $jxN71336) {
-            $jcN71336 = \JR::caught($jxN71336);
-            if (($jcN71336 instanceof \org\allbinary\logic\system\security\licensing\LicensingException)) {
-                $e = $jcN71336;
+        } catch (\Throwable $jxN71393) {
+            $jcN71393 = \JR::caught($jxN71393);
+            if (($jcN71393 instanceof \org\allbinary\logic\system\security\licensing\LicensingException)) {
+                $e = $jcN71393;
             \org\allbinary\logic\communication\http\request\AbResponseHandler::sendJspTagLicensingRedirect_2($this->pageContext, $e);
             return static::$SKIP_BODY;
-            } else if (($jcN71336 instanceof \java\lang\Exception)) {
-                $e = $jcN71336;
+            } else if (($jcN71393 instanceof \java\lang\Exception)) {
+                $e = $jcN71393;
             \org\allbinary\logic\communication\http\request\AbResponseHandler::sendJspTagRedirect_2($this->pageContext, $e);
             return static::$SKIP_BODY;
             } else {
-                throw $jxN71336;
+                throw $jxN71393;
             }
         }
     }

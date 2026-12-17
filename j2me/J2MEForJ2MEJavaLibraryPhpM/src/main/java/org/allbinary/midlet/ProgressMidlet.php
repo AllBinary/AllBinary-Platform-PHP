@@ -31,24 +31,24 @@ class ProgressMidlet extends \org\allbinary\midlet\AllBinaryMidlet {
             $primaryThreadPool = \org\allbinary\thread\PrimaryThreadPool::getInstance_0();
             $runnable = (new \org\allbinary\midlet\ExitRunnable())->jinit_ExitRunnable_3($this, $processor, $isProgress);
             $primaryThreadPool->runTask_1($runnable);
-        } catch (\Throwable $jxN71893) {
-            $jcN71893 = \JR::caught($jxN71893);
-            if (($jcN71893 instanceof \java\lang\Exception)) {
-                $e = $jcN71893;
+        } catch (\Throwable $jxN71932) {
+            $jcN71932 = \JR::caught($jxN71932);
+            if (($jcN71932 instanceof \java\lang\Exception)) {
+                $e = $jcN71932;
             $this->logUtil->put_4($this->commonStrings->EXCEPTION, $this, 'exit', $e);
             try {
                 $processor->process_0();
-            } catch (\Throwable $jxN72108) {
-                $jcN72108 = \JR::caught($jxN72108);
-                if (($jcN72108 instanceof \java\lang\Exception)) {
-                    $e2 = $jcN72108;
+            } catch (\Throwable $jxN72147) {
+                $jcN72147 = \JR::caught($jxN72147);
+                if (($jcN72147 instanceof \java\lang\Exception)) {
+                    $e2 = $jcN72147;
                 $this->logUtil->put_4($this->commonStrings->EXCEPTION, $this, 'exit', $e);
                 } else {
-                    throw $jxN72108;
+                    throw $jxN72147;
                 }
             }
             } else {
-                throw $jxN71893;
+                throw $jxN71932;
             }
         }
     }

@@ -32,17 +32,17 @@ class TransformInfoObjectConfigNoManipulationFactory extends \java\lang\Object_ 
             $transformInfoObjectConfigData = \org\allbinary\logic\visual\transform\info\objectConfig\TransformInfoObjectConfigData::getInstance_0();
             $data = (new \org\allbinary\logic\control\crypt\file\CryptFileReader())->jinit_CryptFileReader_2($transformInfoObjectConfigData->UNCRYPTED_EXTENSION, $transformInfoObjectConfigData->getInstance_0()->ENCRYPTED_EXTENSION)->get_1($objectConfigFileAbPath);
             return (new \org\allbinary\logic\visual\transform\info\objectConfig\TransformInfoObjectConfig())->jinit_TransformInfoObjectConfig_2($transformInfoInterface, \org\allbinary\data\tree\dom\document\DomDocumentHelper::create_1($data));
-        } catch (\Throwable $jxN69957) {
-            $jcN69957 = \JR::caught($jxN69957);
-            if (($jcN69957 instanceof \java\lang\Exception)) {
-                $e = $jcN69957;
+        } catch (\Throwable $jxN70096) {
+            $jcN70096 = \JR::caught($jxN70096);
+            if (($jcN70096 instanceof \java\lang\Exception)) {
+                $e = $jcN70096;
             $commonStrings = \org\allbinary\string\CommonStrings::getInstance_0();
             if (\JV::contains_1(\org\allbinary\logic\communication\log\config\type\LogConfigTypes::$LOGGING, \org\allbinary\logic\communication\log\config\type\LogConfigTypeFactory::getInstance_0()->VIEWERROR)) {
                 $this->logUtil->put_4('Could Not Load Object Config', $this, $commonStrings->GET_INSTANCE, $e);
             }
             throw \JR::t($e);
             } else {
-                throw $jxN69957;
+                throw $jxN70096;
             }
         }
     }

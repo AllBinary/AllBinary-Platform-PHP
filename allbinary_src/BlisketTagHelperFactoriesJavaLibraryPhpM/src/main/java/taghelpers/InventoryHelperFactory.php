@@ -25,17 +25,17 @@ class InventoryHelperFactory extends \java\lang\Object_ {
     public function getInstance_2($hashMap, $pageContext) {
         try {
             return (new \taghelpers\InventoryHelper())->jinit_InventoryHelper_2($hashMap, $pageContext);
-        } catch (\Throwable $jxN69439) {
-            $jcN69439 = \JR::caught($jxN69439);
-            if (($jcN69439 instanceof \java\lang\Exception)) {
-                $e = $jcN69439;
+        } catch (\Throwable $jxN69472) {
+            $jcN69472 = \JR::caught($jxN69472);
+            if (($jcN69472 instanceof \java\lang\Exception)) {
+                $e = $jcN69472;
             if (\JV::contains_1(\org\allbinary\logic\communication\log\config\type\LogConfigTypes::$LOGGING, \org\allbinary\logic\communication\log\config\type\LogConfigTypeFactory::getInstance_0()->TAGHELPERFACTORYERROR)) {
                 $commonStrings = \org\allbinary\string\CommonStrings::getInstance_0();
                 $this->logUtil->put_4($commonStrings->EXCEPTION, $this, $commonStrings->GET_INSTANCE, $e);
             }
             return null;
             } else {
-                throw $jxN69439;
+                throw $jxN69472;
             }
         }
     }

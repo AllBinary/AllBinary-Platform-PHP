@@ -30,17 +30,17 @@ class StoreFrontsEntityFactory extends \java\lang\Object_ {
     public function getStoreFrontsEntityInstance_0() {
         try {
             return (new \org\allbinary\data\tables\context\module\storefronts\StoreFrontsEntity())->jinit_StoreFrontsEntity_0();
-        } catch (\Throwable $jxN72248) {
-            $jcN72248 = \JR::caught($jxN72248);
-            if (($jcN72248 instanceof \java\lang\Exception)) {
-                $e = $jcN72248;
+        } catch (\Throwable $jxN72300) {
+            $jcN72300 = \JR::caught($jxN72300);
+            if (($jcN72300 instanceof \java\lang\Exception)) {
+                $e = $jcN72300;
             $commonStrings = \org\allbinary\string\CommonStrings::getInstance_0();
             if (\JV::contains_1(\org\allbinary\logic\communication\log\config\type\LogConfigTypes::$LOGGING, \org\allbinary\logic\communication\log\config\type\LogConfigTypeFactory::getInstance_0()->ENTITYFACTORYERROR)) {
                 $this->logUtil->put_4($commonStrings->EXCEPTION, $this, $commonStrings->GET_INSTANCE, $e);
             }
             return null;
             } else {
-                throw $jxN72248;
+                throw $jxN72300;
             }
         }
     }

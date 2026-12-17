@@ -54,15 +54,15 @@ class VectorMirrorGenerator extends \java\lang\Object_ {
             }
             $newPoints = $this->vectorAnimationUtil->toAnimationArrayFromListOfPointList_1($pointsBasicArrayList);
             return $newPoints;
-        } catch (\Throwable $jxN68469) {
-            $jcN68469 = \JR::caught($jxN68469);
-            if (($jcN68469 instanceof \java\lang\Exception)) {
-                $e = $jcN68469;
+        } catch (\Throwable $jxN68496) {
+            $jcN68496 = \JR::caught($jxN68496);
+            if (($jcN68496 instanceof \java\lang\Exception)) {
+                $e = $jcN68496;
             $commonStrings = \org\allbinary\string\CommonStrings::getInstance_0();
             $this->logUtil->put_4($commonStrings->EXCEPTION, $this, $commonStrings->GET_INSTANCE, $e);
             return \org\allbinary\logic\NullUtil::getInstance_0()->NULL_INT_ARRAY_ARRAY_ARRAY;
             } else {
-                throw $jxN68469;
+                throw $jxN68496;
             }
         }
     }

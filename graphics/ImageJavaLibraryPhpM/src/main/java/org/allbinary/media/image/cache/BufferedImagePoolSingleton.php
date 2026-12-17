@@ -19,13 +19,13 @@ class BufferedImagePoolSingleton extends \java\lang\Object_ {
             $logUtil->putF_3($commonStrings->START, $instance, $STATIC_BLOCK);
             self::$poolInterface = \org\allbinary\logic\util\cache\PoolInterfaceFactory::getInstance_3((new \org\allbinary\media\image\cache\BufferedImageCacheableFactory())->jinit_BufferedImageCacheableFactory_0(), \org\allbinary\logic\util\cache\PoolTypeFactory::getInstance_0()->VECTOR_POOL, \org\allbinary\logic\util\cache\CachePolicyFactory::getInstance_0()->MAX_TIME_THOUSAND_MAX);
             $logUtil->putF_3($commonStrings->END, $instance, $STATIC_BLOCK);
-        } catch (\Throwable $jxN67867) {
-            $jcN67867 = \JR::caught($jxN67867);
-            if (($jcN67867 instanceof \java\lang\Exception)) {
-                $e = $jcN67867;
+        } catch (\Throwable $jxN67890) {
+            $jcN67890 = \JR::caught($jxN67890);
+            if (($jcN67890 instanceof \java\lang\Exception)) {
+                $e = $jcN67890;
             $logUtil->put_4($commonStrings->EXCEPTION, $instance, $STATIC_BLOCK, $e);
             } else {
-                throw $jxN67867;
+                throw $jxN67890;
             }
         }
     }

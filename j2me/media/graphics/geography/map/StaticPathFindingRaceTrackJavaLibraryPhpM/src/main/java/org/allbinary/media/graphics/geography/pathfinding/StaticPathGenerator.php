@@ -64,14 +64,14 @@ class StaticPathGenerator extends \java\lang\Object_ implements \org\allbinary\m
             }
             $this->logUtil->putF_3((new \org\allbinary\logic\string\StringMaker())->jinit_StringMaker_0()->append_1('Using Cached Path(s): ')->append_1(\org\allbinary\logic\string\StringUtil::getInstance_0()->toString_1($list))->toString_0(), $this, $commonStrings->GET_INSTANCE);
             return $list;
-        } catch (\Throwable $jxN71995) {
-            $jcN71995 = \JR::caught($jxN71995);
-            if (($jcN71995 instanceof \java\lang\Exception)) {
-                $e = $jcN71995;
+        } catch (\Throwable $jxN72058) {
+            $jcN72058 = \JR::caught($jxN72058);
+            if (($jcN72058 instanceof \java\lang\Exception)) {
+                $e = $jcN72058;
             $this->logUtil->put_4($commonStrings->EXCEPTION, $this, $commonStrings->GET_INSTANCE, $e);
             return (new \org\allbinary\util\BasicArrayListD())->jinit_BasicArrayListD_0();
             } else {
-                throw $jxN71995;
+                throw $jxN72058;
             }
         }
     }

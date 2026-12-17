@@ -169,13 +169,13 @@ class BasicProfileActionScriptCondition extends \org\allbinary\input\automation\
                 $this->addProcessor_1((new \org\allbinary\input\automation\module\actions\script\condition\processors\output\ImageActionScriptOutput())->jinit_ImageActionScriptOutput_0());
                 $this->updateTree_0();
             }
-        } catch (\Throwable $jxN76094) {
-            $jcN76094 = \JR::caught($jxN76094);
-            if (($jcN76094 instanceof \java\lang\Exception)) {
-                $e = $jcN76094;
+        } catch (\Throwable $jxN77294) {
+            $jcN77294 = \JR::caught($jxN77294);
+            if (($jcN77294 instanceof \java\lang\Exception)) {
+                $e = $jcN77294;
             $this->logUtil->put_4('Error', $this, 'actionPerformed', $e);
             } else {
-                throw $jxN76094;
+                throw $jxN77294;
             }
         }
     }

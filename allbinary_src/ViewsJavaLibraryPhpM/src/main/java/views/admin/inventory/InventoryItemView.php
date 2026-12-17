@@ -83,16 +83,16 @@ class InventoryItemView extends \views\business\context\modules\storefront\HttpS
         try {
             $this->addDomNodeInterfaces_0();
             return parent::view_0();
-        } catch (\Throwable $jxN76825) {
-            $jcN76825 = \JR::caught($jxN76825);
-            if (($jcN76825 instanceof \java\lang\Exception)) {
-                $e = $jcN76825;
+        } catch (\Throwable $jxN77003) {
+            $jcN77003 = \JR::caught($jxN77003);
+            if (($jcN77003 instanceof \java\lang\Exception)) {
+                $e = $jcN77003;
             if (\JV::contains_1(\org\allbinary\logic\communication\log\config\type\LogConfigTypes::$LOGGING, \org\allbinary\logic\communication\log\config\type\LogConfigTypeFactory::getInstance_0()->VIEWERROR)) {
                 $this->logUtil->put_4($this->commonStrings->EXCEPTION, $this, 'view()', $e);
             }
             throw \JR::t($e);
             } else {
-                throw $jxN76825;
+                throw $jxN77003;
             }
         }
     }

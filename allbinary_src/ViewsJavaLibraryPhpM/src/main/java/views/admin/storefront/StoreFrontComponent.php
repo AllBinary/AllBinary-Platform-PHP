@@ -30,16 +30,16 @@ class StoreFrontComponent extends \views\business\context\modules\storefront\Htt
     public function view_0() {
         try {
             return parent::view_0();
-        } catch (\Throwable $jxN71119) {
-            $jcN71119 = \JR::caught($jxN71119);
-            if (($jcN71119 instanceof \java\lang\Exception)) {
-                $e = $jcN71119;
+        } catch (\Throwable $jxN71263) {
+            $jcN71263 = \JR::caught($jxN71263);
+            if (($jcN71263 instanceof \java\lang\Exception)) {
+                $e = $jcN71263;
             if (\JV::contains_1(\org\allbinary\logic\communication\log\config\type\LogConfigTypes::$LOGGING, \org\allbinary\logic\communication\log\config\type\LogConfigTypeFactory::getInstance_0()->TAGHELPERERROR)) {
                 $this->logUtil->put_4($this->commonStrings->EXCEPTION, $this, 'view', $e);
             }
             throw \JR::t($e);
             } else {
-                throw $jxN71119;
+                throw $jxN71263;
             }
         }
     }

@@ -32,18 +32,18 @@ class MiniBasketTag extends \tags\StoreValidationTransformTag {
                 return parent::doStartTag_0();
             }
             throw \JR::t((new \java\lang\Exception())->jinit_Exception_1('Command Null'));
-        } catch (\Throwable $jxN67438) {
-            $jcN67438 = \JR::caught($jxN67438);
-            if (($jcN67438 instanceof \org\allbinary\logic\system\security\licensing\LicensingException)) {
-                $e = $jcN67438;
+        } catch (\Throwable $jxN67459) {
+            $jcN67459 = \JR::caught($jxN67459);
+            if (($jcN67459 instanceof \org\allbinary\logic\system\security\licensing\LicensingException)) {
+                $e = $jcN67459;
             \org\allbinary\logic\communication\http\request\AbResponseHandler::sendJspTagLicensingRedirect_2($this->pageContext, $e);
             return static::$SKIP_BODY;
-            } else if (($jcN67438 instanceof \java\lang\Exception)) {
-                $e = $jcN67438;
+            } else if (($jcN67459 instanceof \java\lang\Exception)) {
+                $e = $jcN67459;
             \org\allbinary\logic\communication\http\request\AbResponseHandler::sendJspTagRedirect_2($this->pageContext, $e);
             return static::$SKIP_BODY;
             } else {
-                throw $jxN67438;
+                throw $jxN67459;
             }
         }
     }

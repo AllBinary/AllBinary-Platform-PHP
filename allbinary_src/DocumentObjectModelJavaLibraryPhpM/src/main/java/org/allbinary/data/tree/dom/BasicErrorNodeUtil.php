@@ -25,13 +25,13 @@ class BasicErrorNodeUtil extends \java\lang\Object_ {
             $node = $document->createElement_1(\org\allbinary\business\error\ErrorData::getInstance_0()->NAME);
             $node->appendChild_1(\org\allbinary\data\tree\dom\ModDomHelper::createNameValueNodes_3($document, \org\allbinary\business\error\ErrorData::getInstance_0()->TEXT, $errorText));
             return $node;
-        } catch (\Throwable $jxN66903) {
-            $jcN66903 = \JR::caught($jxN66903);
-            if (($jcN66903 instanceof \java\lang\Exception)) {
-                $e = $jcN66903;
+        } catch (\Throwable $jxN68047) {
+            $jcN68047 = \JR::caught($jxN68047);
+            if (($jcN68047 instanceof \java\lang\Exception)) {
+                $e = $jcN68047;
             throw \JR::t((new \java\lang\Exception())->jinit_Exception_1('Error Node Creation Failure'));
             } else {
-                throw $jxN66903;
+                throw $jxN68047;
             }
         }
     }

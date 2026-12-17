@@ -47,17 +47,17 @@ class QuoteRequestHelper extends \admin\taghelpers\ModifyTable {
                 $this->logUtil->putF_3($success, $this, 'add()');
             }
             return $success;
-        } catch (\Throwable $jxN72188) {
-            $jcN72188 = \JR::caught($jxN72188);
-            if (($jcN72188 instanceof \java\lang\Exception)) {
-                $e = $jcN72188;
+        } catch (\Throwable $jxN72235) {
+            $jcN72235 = \JR::caught($jxN72235);
+            if (($jcN72235 instanceof \java\lang\Exception)) {
+                $e = $jcN72235;
             $error = 'Failed to add QuoteRequest';
             if (\JV::contains_1(\org\allbinary\logic\communication\log\config\type\LogConfigTypes::$LOGGING, \org\allbinary\logic\communication\log\config\type\LogConfigTypeFactory::getInstance_0()->SQLTAGSERROR)) {
                 $this->logUtil->put_4($this->commonStrings->EXCEPTION, $this, 'add()', $e);
             }
             return $error;
             } else {
-                throw $jxN72188;
+                throw $jxN72235;
             }
         }
     }
@@ -70,17 +70,17 @@ class QuoteRequestHelper extends \admin\taghelpers\ModifyTable {
                 $this->logUtil->putF_3($success, $this, 'update()');
             }
             return $success;
-        } catch (\Throwable $jxN72665) {
-            $jcN72665 = \JR::caught($jxN72665);
-            if (($jcN72665 instanceof \java\lang\Exception)) {
-                $e = $jcN72665;
+        } catch (\Throwable $jxN72712) {
+            $jcN72712 = \JR::caught($jxN72712);
+            if (($jcN72712 instanceof \java\lang\Exception)) {
+                $e = $jcN72712;
             $error = 'Failed to update QuoteRequest';
             if (\JV::contains_1(\org\allbinary\logic\communication\log\config\type\LogConfigTypes::$LOGGING, \org\allbinary\logic\communication\log\config\type\LogConfigTypeFactory::getInstance_0()->SQLTAGSERROR)) {
                 $this->logUtil->put_4($this->commonStrings->EXCEPTION, $this, 'update()', $e);
             }
             return $error;
             } else {
-                throw $jxN72665;
+                throw $jxN72712;
             }
         }
     }

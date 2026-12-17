@@ -33,14 +33,14 @@ class GameCanvasPauseRunnable extends \org\allbinary\game\displayable\canvas\Gam
             if ($isOpenGL) {
                 $this->allBinaryGameCanvas->processSleep_0();
             }
-        } catch (\Throwable $jxN81823) {
-            $jcN81823 = \JR::caught($jxN81823);
-            if (($jcN81823 instanceof \java\lang\Exception)) {
-                $e = $jcN81823;
+        } catch (\Throwable $jxN82047) {
+            $jcN82047 = \JR::caught($jxN82047);
+            if (($jcN82047 instanceof \java\lang\Exception)) {
+                $e = $jcN82047;
             $commonStrings = \org\allbinary\string\CommonStrings::getInstance_0();
             $this->logUtil->put_4($commonStrings->EXCEPTION, $this, $commonStrings->RUN, $e);
             } else {
-                throw $jxN81823;
+                throw $jxN82047;
             }
         }
     }

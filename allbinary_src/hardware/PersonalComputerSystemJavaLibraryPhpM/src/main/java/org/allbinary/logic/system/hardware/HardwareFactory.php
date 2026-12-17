@@ -34,13 +34,13 @@ class HardwareFactory extends \java\lang\Object_ {
                 return (new \org\allbinary\logic\system\hardware\windows\WindowsHardware())->jinit_WindowsHardware_0();
             }
             throw \JR::t((new \java\lang\Exception())->jinit_Exception_1(('No Hardware Imp for: ' . \JR::s($os->getName_0()))));
-        } catch (\Throwable $jxN68201) {
-            $jcN68201 = \JR::caught($jxN68201);
-            if (($jcN68201 instanceof \java\lang\Exception)) {
-                $e = $jcN68201;
+        } catch (\Throwable $jxN68233) {
+            $jcN68233 = \JR::caught($jxN68233);
+            if (($jcN68233 instanceof \java\lang\Exception)) {
+                $e = $jcN68233;
             throw \JR::t($e);
             } else {
-                throw $jxN68201;
+                throw $jxN68233;
             }
         }
     }

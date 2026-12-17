@@ -44,16 +44,16 @@ class ScrollSelectionForm extends \org\allbinary\graphics\form\PaintableForm {
                 $logUtil->putF_3($commonStrings->EXCEPTION, $logUtil, $commonStrings->EXCEPTION);
                 return \org\allbinary\graphics\form\PaintableForm::getNullPaintableForm_0();
             }
-        } catch (\Throwable $jxN80205) {
-            $jcN80205 = \JR::caught($jxN80205);
-            if (($jcN80205 instanceof \java\lang\Exception)) {
-                $e = $jcN80205;
+        } catch (\Throwable $jxN80395) {
+            $jcN80395 = \JR::caught($jxN80395);
+            if (($jcN80395 instanceof \java\lang\Exception)) {
+                $e = $jcN80395;
             $commonStrings = \org\allbinary\string\CommonStrings::getInstance_0();
             $logUtil = \org\allbinary\logic\communication\log\LogUtil::getInstance_0();
             $logUtil->put_4($commonStrings->EXCEPTION, $logUtil, $commonStrings->EXCEPTION, $e);
             return \org\allbinary\graphics\form\PaintableForm::getNullPaintableForm_0();
             } else {
-                throw $jxN80205;
+                throw $jxN80395;
             }
         }
     }

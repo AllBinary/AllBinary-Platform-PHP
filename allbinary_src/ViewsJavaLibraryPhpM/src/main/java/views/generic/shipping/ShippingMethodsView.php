@@ -60,16 +60,16 @@ class ShippingMethodsView extends \views\business\context\modules\storefront\Htt
                 $shippingMethodsNode->appendChild_1($shippingMethodNode);
             }
             return $shippingMethodsNode;
-        } catch (\Throwable $jxN73374) {
-            $jcN73374 = \JR::caught($jxN73374);
-            if (($jcN73374 instanceof \java\lang\Exception)) {
-                $e = $jcN73374;
+        } catch (\Throwable $jxN74568) {
+            $jcN74568 = \JR::caught($jxN74568);
+            if (($jcN74568 instanceof \java\lang\Exception)) {
+                $e = $jcN74568;
             if (\JV::contains_1(\org\allbinary\logic\communication\log\config\type\LogConfigTypes::$LOGGING, \org\allbinary\logic\communication\log\config\type\LogConfigTypeFactory::getInstance_0()->XSLLOGGINGERROR)) {
                 $this->logUtil->put_4($this->commonStrings->FAILURE, $this, 'toXmlNode', $e);
             }
             throw \JR::t($e);
             } else {
-                throw $jxN73374;
+                throw $jxN74568;
             }
         }
     }
@@ -80,17 +80,17 @@ class ShippingMethodsView extends \views\business\context\modules\storefront\Htt
         try {
             $this->addDomNodeInterfaces_0();
             return parent::view_0();
-        } catch (\Throwable $jxN75356) {
-            $jcN75356 = \JR::caught($jxN75356);
-            if (($jcN75356 instanceof \java\lang\Exception)) {
-                $e = $jcN75356;
+        } catch (\Throwable $jxN76550) {
+            $jcN76550 = \JR::caught($jxN76550);
+            if (($jcN76550 instanceof \java\lang\Exception)) {
+                $e = $jcN76550;
             $error = 'Failed to view ShippingMethods';
             if (\JV::contains_1(\org\allbinary\logic\communication\log\config\type\LogConfigTypes::$LOGGING, \org\allbinary\logic\communication\log\config\type\LogConfigTypeFactory::getInstance_0()->TAGHELPERERROR)) {
                 $this->logUtil->put_4($this->commonStrings->EXCEPTION, $this, 'view()', $e);
             }
             return $error;
             } else {
-                throw $jxN75356;
+                throw $jxN76550;
             }
         }
     }

@@ -32,14 +32,14 @@ class EndLevelTouchButtonsBuilder extends \org\allbinary\input\motion\button\Tou
             $list->addAllList_1((new \org\allbinary\input\motion\button\UpgradeDowngradeTouchButtonsBuilder())->jinit_UpgradeDowngradeTouchButtonsBuilder_0()->getList_0());
             $this->addList_1($list);
             return $list;
-        } catch (\Throwable $jxN67972) {
-            $jcN67972 = \JR::caught($jxN67972);
-            if (($jcN67972 instanceof \java\lang\Exception)) {
-                $e = $jcN67972;
+        } catch (\Throwable $jxN67996) {
+            $jcN67996 = \JR::caught($jxN67996);
+            if (($jcN67996 instanceof \java\lang\Exception)) {
+                $e = $jcN67996;
             $this->logUtil->put_4($this->commonStrings->EXCEPTION, $this, $this->commonStrings->CONSTRUCTOR, $e);
             return \org\allbinary\util\BasicArrayListUtil::getInstance_0()->getImmutableInstance_0();
             } else {
-                throw $jxN67972;
+                throw $jxN67996;
             }
         }
     }

@@ -164,13 +164,13 @@ class ResizeImageJPanel_ResizeImageJPanel_Anon_process_1 extends \java\lang\Thre
                     $imagePersistanceUtil->saveWithBatik_2(\org\allbinary\logic\io\file\FileWrapperUtil::wrapFile_1($files[$index]), $generatedBufferedImageArray[$index]);
                 }
                 \JS::repaint_0($this->jouter->getParent_0());
-            } catch (\Throwable $jxN76933) {
-                $jcN76933 = \JR::caught($jxN76933);
-                if (($jcN76933 instanceof \java\lang\Exception)) {
-                    $e = $jcN76933;
+            } catch (\Throwable $jxN76979) {
+                $jcN76979 = \JR::caught($jxN76979);
+                if (($jcN76979 instanceof \java\lang\Exception)) {
+                    $e = $jcN76979;
                 $logUtil->put_4($this->jouter->commonStrings->EXCEPTION, $this, $this->jouter->commonStrings->RUN, $e);
                 } else {
-                    throw $jxN76933;
+                    throw $jxN76979;
                 }
             }
         }
@@ -210,13 +210,13 @@ class ResizeImageJPanel_ResizeImageJPanel_Anon_update_1 extends \java\lang\Threa
                     $this->jouter->jTextField2->setText_1(\java\lang\Integer::toString_1($bufferedImage->getHeight_0()));
                 }
                 \JS::repaint_0($this->jouter->getParent_0());
-            } catch (\Throwable $jxN78461) {
-                $jcN78461 = \JR::caught($jxN78461);
-                if (($jcN78461 instanceof \java\lang\Exception)) {
-                    $e = $jcN78461;
+            } catch (\Throwable $jxN78507) {
+                $jcN78507 = \JR::caught($jxN78507);
+                if (($jcN78507 instanceof \java\lang\Exception)) {
+                    $e = $jcN78507;
                 $logUtil->put_4($this->jouter->commonStrings->EXCEPTION, $this, $this->jouter->commonStrings->RUN, $e);
                 } else {
-                    throw $jxN78461;
+                    throw $jxN78507;
                 }
             }
         }
@@ -256,13 +256,13 @@ class ResizeImageJPanel_ResizeImageJPanel_Anon_updateFor16Above_1 extends \java\
                     $this->jouter->jTextField2->setText_1(\java\lang\Integer::toString_1(\JR::i32(\JR::idiv($bufferedImage->getHeight_0(), 16) * 16)));
                 }
                 \JS::repaint_0($this->jouter->getParent_0());
-            } catch (\Throwable $jxN79219) {
-                $jcN79219 = \JR::caught($jxN79219);
-                if (($jcN79219 instanceof \java\lang\Exception)) {
-                    $e = $jcN79219;
+            } catch (\Throwable $jxN79265) {
+                $jcN79265 = \JR::caught($jxN79265);
+                if (($jcN79265 instanceof \java\lang\Exception)) {
+                    $e = $jcN79265;
                 $logUtil->put_4($this->jouter->commonStrings->EXCEPTION, $this, $this->jouter->commonStrings->RUN, $e);
                 } else {
-                    throw $jxN79219;
+                    throw $jxN79265;
                 }
             }
         }
@@ -302,13 +302,13 @@ class ResizeImageJPanel_ResizeImageJPanel_Anon_updateFor16Below_1 extends \java\
                     $this->jouter->jTextField2->setText_1(\java\lang\Integer::toString_1(\JR::i32((\JR::i32((\JR::idiv($bufferedImage->getHeight_0(), 16)) + 1)) * 16)));
                 }
                 \JS::repaint_0($this->jouter->getParent_0());
-            } catch (\Throwable $jxN80013) {
-                $jcN80013 = \JR::caught($jxN80013);
-                if (($jcN80013 instanceof \java\lang\Exception)) {
-                    $e = $jcN80013;
+            } catch (\Throwable $jxN80059) {
+                $jcN80059 = \JR::caught($jxN80059);
+                if (($jcN80059 instanceof \java\lang\Exception)) {
+                    $e = $jcN80059;
                 $logUtil->put_4($this->jouter->commonStrings->EXCEPTION, $this, $this->jouter->commonStrings->RUN, $e);
                 } else {
-                    throw $jxN80013;
+                    throw $jxN80059;
                 }
             }
         }

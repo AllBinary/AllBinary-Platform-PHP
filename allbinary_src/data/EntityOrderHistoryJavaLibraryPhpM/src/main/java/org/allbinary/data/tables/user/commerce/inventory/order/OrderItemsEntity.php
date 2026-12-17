@@ -90,15 +90,15 @@ class OrderItemsEntity extends \org\allbinary\logic\communication\sql\AbSqlBean 
             if (\JV::contains_1(\org\allbinary\logic\communication\log\config\type\LogConfigTypes::$LOGGING, \org\allbinary\logic\communication\log\config\type\LogConfigTypeFactory::getInstance_0()->SQLLOGGING)) {
                 $this->logUtil->putF_3(('Command Success Added: ' . ($items->size_0())), $this, $this->INSERT);
             }
-        } catch (\Throwable $jxN79104) {
-            $jcN79104 = \JR::caught($jxN79104);
-            if (($jcN79104 instanceof \java\lang\Exception)) {
-                $e = $jcN79104;
+        } catch (\Throwable $jxN79316) {
+            $jcN79316 = \JR::caught($jxN79316);
+            if (($jcN79316 instanceof \java\lang\Exception)) {
+                $e = $jcN79316;
             if (\JV::contains_1(\org\allbinary\logic\communication\log\config\type\LogConfigTypes::$LOGGING, \org\allbinary\logic\communication\log\config\type\LogConfigTypeFactory::getInstance_0()->SQLLOGGING)) {
                 $this->logUtil->put_4(('Command Failed: ' . \JR::s($vector->toString_0())), $this, $this->INSERT, $e);
             }
             } else {
-                throw $jxN79104;
+                throw $jxN79316;
             }
         }
     }
@@ -110,15 +110,15 @@ class OrderItemsEntity extends \org\allbinary\logic\communication\sql\AbSqlBean 
             $whereHashMap->put_2(\org\allbinary\business\user\commerce\shipping\ShippingMethodData::$GROUP, $groupId);
             $updateHashMap->put_2(\org\allbinary\business\user\commerce\inventory\order\OrderHistoryData::$STATUS, $status);
             parent::updateWhere_2($whereHashMap, $updateHashMap);
-        } catch (\Throwable $jxN81631) {
-            $jcN81631 = \JR::caught($jxN81631);
-            if (($jcN81631 instanceof \java\lang\Exception)) {
-                $e = $jcN81631;
+        } catch (\Throwable $jxN81843) {
+            $jcN81843 = \JR::caught($jxN81843);
+            if (($jcN81843 instanceof \java\lang\Exception)) {
+                $e = $jcN81843;
             if (\JV::contains_1(\org\allbinary\logic\communication\log\config\type\LogConfigTypes::$LOGGING, \org\allbinary\logic\communication\log\config\type\LogConfigTypeFactory::getInstance_0()->SQLLOGGING)) {
                 $this->logUtil->put_4($this->commonStrings->FAILURE, $this, 'setStatus', $e);
             }
             } else {
-                throw $jxN81631;
+                throw $jxN81843;
             }
         }
     }
@@ -134,16 +134,16 @@ class OrderItemsEntity extends \org\allbinary\logic\communication\sql\AbSqlBean 
                 }
             }
             return true;
-        } catch (\Throwable $jxN82156) {
-            $jcN82156 = \JR::caught($jxN82156);
-            if (($jcN82156 instanceof \java\lang\Exception)) {
-                $e = $jcN82156;
+        } catch (\Throwable $jxN82368) {
+            $jcN82368 = \JR::caught($jxN82368);
+            if (($jcN82368 instanceof \java\lang\Exception)) {
+                $e = $jcN82368;
             if (\JV::contains_1(\org\allbinary\logic\communication\log\config\type\LogConfigTypes::$LOGGING, \org\allbinary\logic\communication\log\config\type\LogConfigTypeFactory::getInstance_0()->SQLLOGGING)) {
                 $this->logUtil->put_4($this->commonStrings->FAILURE, $this, 'isEverythingShipped', $e);
             }
             return false;
             } else {
-                throw $jxN82156;
+                throw $jxN82368;
             }
         }
     }
@@ -176,16 +176,16 @@ class OrderItemsEntity extends \org\allbinary\logic\communication\sql\AbSqlBean 
             } else {
                 return null;
             }
-        } catch (\Throwable $jxN82720) {
-            $jcN82720 = \JR::caught($jxN82720);
-            if (($jcN82720 instanceof \java\lang\Exception)) {
-                $e = $jcN82720;
+        } catch (\Throwable $jxN82932) {
+            $jcN82932 = \JR::caught($jxN82932);
+            if (($jcN82932 instanceof \java\lang\Exception)) {
+                $e = $jcN82932;
             if (\JV::contains_1(\org\allbinary\logic\communication\log\config\type\LogConfigTypes::$LOGGING, \org\allbinary\logic\communication\log\config\type\LogConfigTypeFactory::getInstance_0()->SQLLOGGING)) {
                 $this->logUtil->put_4($this->commonStrings->FAILURE, $this, 'getBasketReview', $e);
             }
             return null;
             } else {
-                throw $jxN82720;
+                throw $jxN82932;
             }
         }
     }

@@ -29,16 +29,16 @@ class PaymentGatewayInterfaceFactory extends \java\lang\Object_ implements \org\
                 $this->logUtil->putF_3('Getting', $this, $commonStrings->GET_INSTANCE);
             }
             return $this->getInstance_1((new \org\allbinary\logic\communication\http\request\RequestParams())->jinit_RequestParams_1($httpServletRequest)->toHashMap_0());
-        } catch (\Throwable $jxN70577) {
-            $jcN70577 = \JR::caught($jxN70577);
-            if (($jcN70577 instanceof \java\lang\Exception)) {
-                $e = $jcN70577;
+        } catch (\Throwable $jxN70719) {
+            $jcN70719 = \JR::caught($jxN70719);
+            if (($jcN70719 instanceof \java\lang\Exception)) {
+                $e = $jcN70719;
             if (\JV::contains_1(\org\allbinary\logic\communication\log\config\type\LogConfigTypes::$LOGGING, \org\allbinary\logic\communication\log\config\type\LogConfigTypeFactory::getInstance_0()->PAYMENTERROR)) {
                 $this->logUtil->put_4($commonStrings->EXCEPTION, $this, 'getInstance(HttpServletRequest)', $e);
             }
             throw \JR::t($e);
             } else {
-                throw $jxN70577;
+                throw $jxN70719;
             }
         }
     }
@@ -57,16 +57,16 @@ class PaymentGatewayInterfaceFactory extends \java\lang\Object_ implements \org\
             }
             $paymentGatewayInterfaceFactoryInterface = $paymentType->getPaymentGatewayInterfaceFactoryInterface_0();
             return $paymentGatewayInterfaceFactoryInterface->getInstance_1($hashMap);
-        } catch (\Throwable $jxN71224) {
-            $jcN71224 = \JR::caught($jxN71224);
-            if (($jcN71224 instanceof \java\lang\Exception)) {
-                $e = $jcN71224;
+        } catch (\Throwable $jxN71366) {
+            $jcN71366 = \JR::caught($jxN71366);
+            if (($jcN71366 instanceof \java\lang\Exception)) {
+                $e = $jcN71366;
             if (\JV::contains_1(\org\allbinary\logic\communication\log\config\type\LogConfigTypes::$LOGGING, \org\allbinary\logic\communication\log\config\type\LogConfigTypeFactory::getInstance_0()->PAYMENTERROR)) {
                 $this->logUtil->put_4($commonStrings->EXCEPTION, $this, $commonStrings->GET_INSTANCE, $e);
             }
             throw \JR::t($e);
             } else {
-                throw $jxN71224;
+                throw $jxN71366;
             }
         }
     }

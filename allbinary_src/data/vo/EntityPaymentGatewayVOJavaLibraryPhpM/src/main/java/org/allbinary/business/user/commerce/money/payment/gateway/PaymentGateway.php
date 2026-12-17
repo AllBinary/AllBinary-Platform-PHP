@@ -58,7 +58,7 @@ class PaymentGateway extends \java\lang\Object_ implements \org\allbinary\busine
     public function getFormData_1($hashMap) {
         $stringUtil = \org\allbinary\logic\string\StringUtil::getInstance_0();
         $empty = $stringUtil->EMPTY_STRING;
-        $this->storeName = $hashMap->get_1(\JV::toString_0(\org\allbinary\business\context\modules\storefront\StoreFrontData::getInstance_0()->NAME));
+        $this->storeName = $hashMap->get_1(\JS::toString_0(\org\allbinary\business\context\modules\storefront\StoreFrontData::getInstance_0()->NAME));
         $this->name = $hashMap->get_1(\JV::toString_0(\org\allbinary\business\user\commerce\money\payment\gateway\PaymentGatewayData::$NAME));
         $this->enable = $stringUtil->getNonNull_1($hashMap->get_1(\JS::toString_0(\org\allbinary\business\entry\EntryData::getInstance_0()->ENABLE)));
         $this->paymentMethod = $stringUtil->getNonNull_1($hashMap->get_1(\JS::toString_0(\org\allbinary\business\user\commerce\money\payment\PaymentData::$METHOD)));
@@ -381,7 +381,7 @@ class PaymentGateway extends \java\lang\Object_ implements \org\allbinary\busine
     public function toHashMap_1($isEncrypted) {
         $paymentGatewayHashMap = \org\allbinary\logic\StdUtil::getInstance_0()->createHashMap_0();
         $paymentGatewayHashMap->put_2(\org\allbinary\business\entry\EntryData::getInstance_0()->ENABLE, $this->enable);
-        $paymentGatewayHashMap->put_2(\JV::toString_0(\org\allbinary\business\context\modules\storefront\StoreFrontData::getInstance_0()->NAME), $this->storeName);
+        $paymentGatewayHashMap->put_2(\JS::toString_0(\org\allbinary\business\context\modules\storefront\StoreFrontData::getInstance_0()->NAME), $this->storeName);
         $paymentGatewayHashMap->put_2(\JV::toString_0(\org\allbinary\business\user\commerce\money\payment\gateway\PaymentGatewayData::$NAME), $this->getName_0());
         $paymentGatewayHashMap->put_2(\JS::toString_0(\org\allbinary\business\user\commerce\money\payment\PaymentData::$METHOD), $this->paymentMethod);
         $paymentGatewayHashMap->put_2(\JV::toString_0(\org\allbinary\business\user\commerce\money\payment\gateway\PaymentGatewayData::$MODE), $this->mode);

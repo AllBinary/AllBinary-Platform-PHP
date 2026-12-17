@@ -24,13 +24,13 @@ class AndroidMediaPlayerWrapper extends \org\allbinary\media\audio\BasicPlayer {
     public static function createPlayerWrapper_0() {
         try {
             return (new \org\allbinary\media\audio\AndroidMediaPlayerWrapper())->jinit_AndroidMediaPlayerWrapper_1(\org\allbinary\logic\string\StringUtil::getInstance_0()->EMPTY_STRING);
-        } catch (\Throwable $jxN73202) {
-            $jcN73202 = \JR::caught($jxN73202);
-            if (($jcN73202 instanceof \java\lang\Exception)) {
-                $e = $jcN73202;
+        } catch (\Throwable $jxN73366) {
+            $jcN73366 = \JR::caught($jxN73366);
+            if (($jcN73366 instanceof \java\lang\Exception)) {
+                $e = $jcN73366;
             throw \JR::t((new \java\lang\RuntimeException())->jinit_RuntimeException_0());
             } else {
-                throw $jxN73202;
+                throw $jxN73366;
             }
         }
     }
@@ -48,14 +48,14 @@ class AndroidMediaPlayerWrapper extends \org\allbinary\media\audio\BasicPlayer {
                 $this->setMediaPlayer_1($mediaPlayer);
                 $this->mediaPlayer->setLooping_1(false);
             }
-        } catch (\Throwable $jxN73492) {
-            $jcN73492 = \JR::caught($jxN73492);
-            if (($jcN73492 instanceof \java\lang\Exception)) {
-                $e = $jcN73492;
+        } catch (\Throwable $jxN73656) {
+            $jcN73656 = \JR::caught($jxN73656);
+            if (($jcN73656 instanceof \java\lang\Exception)) {
+                $e = $jcN73656;
             $this->logUtil->put_4((\JR::s($this->commonStrings->EXCEPTION_LABEL) . \JR::s($resource)), $this, $this->commonStrings->CONSTRUCTOR, $e);
             throw \JR::t($e);
             } else {
-                throw $jxN73492;
+                throw $jxN73656;
             }
         }
         return $this;
@@ -86,13 +86,13 @@ class AndroidMediaPlayerWrapper extends \org\allbinary\media\audio\BasicPlayer {
         try {
             $this->mediaPlayer->release_0();
             $this->mediaPlayer = \org\allbinary\android\NullAndroidCanvas::$NULL_MEDIA_PLAYER;
-        } catch (\Throwable $jxN74614) {
-            $jcN74614 = \JR::caught($jxN74614);
-            if (($jcN74614 instanceof \java\lang\Exception)) {
-                $e = $jcN74614;
+        } catch (\Throwable $jxN74778) {
+            $jcN74778 = \JR::caught($jxN74778);
+            if (($jcN74778 instanceof \java\lang\Exception)) {
+                $e = $jcN74778;
             $this->logUtil->put_4($this->commonStrings->EXCEPTION, $this, $this->commonStrings->CLOSE, $e);
             } else {
-                throw $jxN74614;
+                throw $jxN74778;
             }
         }
     }
@@ -104,13 +104,13 @@ class AndroidMediaPlayerWrapper extends \org\allbinary\media\audio\BasicPlayer {
             }
             $this->mediaPlayer->start_0();
             parent::start_0();
-        } catch (\Throwable $jxN74827) {
-            $jcN74827 = \JR::caught($jxN74827);
-            if (($jcN74827 instanceof \java\lang\Exception)) {
-                $e = $jcN74827;
+        } catch (\Throwable $jxN74991) {
+            $jcN74991 = \JR::caught($jxN74991);
+            if (($jcN74991 instanceof \java\lang\Exception)) {
+                $e = $jcN74991;
             $this->logUtil->put_4($this->commonStrings->EXCEPTION, $this, $this->commonStrings->START_METHOD_NAME, $e);
             } else {
-                throw $jxN74827;
+                throw $jxN74991;
             }
         }
     }
@@ -119,13 +119,13 @@ class AndroidMediaPlayerWrapper extends \org\allbinary\media\audio\BasicPlayer {
             $this->mediaPlayer->stop_0();
             $this->mediaPlayer->prepare_0();
             parent::stop_0();
-        } catch (\Throwable $jxN75125) {
-            $jcN75125 = \JR::caught($jxN75125);
-            if (($jcN75125 instanceof \java\lang\Exception)) {
-                $e = $jcN75125;
+        } catch (\Throwable $jxN75289) {
+            $jcN75289 = \JR::caught($jxN75289);
+            if (($jcN75289 instanceof \java\lang\Exception)) {
+                $e = $jcN75289;
             $this->logUtil->put_4($this->commonStrings->EXCEPTION, $this, 'stop', $e);
             } else {
-                throw $jxN75125;
+                throw $jxN75289;
             }
         }
     }

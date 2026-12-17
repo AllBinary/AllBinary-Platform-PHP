@@ -33,16 +33,16 @@ class PaymentProcessorComponent extends \views\business\context\modules\storefro
         try {
             $this->addDomNodeInterfaces_0();
             return parent::view_0();
-        } catch (\Throwable $jxN69977) {
-            $jcN69977 = \JR::caught($jxN69977);
-            if (($jcN69977 instanceof \java\lang\Exception)) {
-                $e = $jcN69977;
+        } catch (\Throwable $jxN70117) {
+            $jcN70117 = \JR::caught($jxN70117);
+            if (($jcN70117 instanceof \java\lang\Exception)) {
+                $e = $jcN70117;
             if (\JV::contains_1(\org\allbinary\logic\communication\log\config\type\LogConfigTypes::$LOGGING, \org\allbinary\logic\communication\log\config\type\LogConfigTypeFactory::getInstance_0()->VIEWERROR)) {
                 $this->logUtil->put_4($this->commonStrings->EXCEPTION, $this, 'view()', $e);
             }
             throw \JR::t($e);
             } else {
-                throw $jxN69977;
+                throw $jxN70117;
             }
         }
     }

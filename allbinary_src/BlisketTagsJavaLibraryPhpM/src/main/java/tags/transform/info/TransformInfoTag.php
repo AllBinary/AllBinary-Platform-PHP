@@ -94,14 +94,14 @@ class TransformInfoTag extends \tags\ModifyTag {
     public function doStartTag_0() {
         try {
             return parent::doStartTag_0();
-        } catch (\Throwable $jxN71306) {
-            $jcN71306 = \JR::caught($jxN71306);
-            if (($jcN71306 instanceof \java\lang\Exception)) {
-                $e = $jcN71306;
+        } catch (\Throwable $jxN71337) {
+            $jcN71337 = \JR::caught($jxN71337);
+            if (($jcN71337 instanceof \java\lang\Exception)) {
+                $e = $jcN71337;
             \org\allbinary\logic\communication\http\request\AbResponseHandler::sendJspTagRedirect_2($this->pageContext, $e);
             return static::$SKIP_BODY;
             } else {
-                throw $jxN71306;
+                throw $jxN71337;
             }
         }
     }

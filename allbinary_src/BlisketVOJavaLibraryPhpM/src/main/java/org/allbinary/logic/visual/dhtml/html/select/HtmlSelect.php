@@ -61,13 +61,13 @@ class HtmlSelect extends \org\allbinary\logic\visual\dhtml\html\HtmlTag {
                 $option = $lineReader->next_0();
                 $this->addOption_1($option);
             }
-        } catch (\Throwable $jxN69732) {
-            $jcN69732 = \JR::caught($jxN69732);
-            if (($jcN69732 instanceof \java\lang\Exception)) {
-                $e = $jcN69732;
+        } catch (\Throwable $jxN69765) {
+            $jcN69765 = \JR::caught($jxN69765);
+            if (($jcN69765 instanceof \java\lang\Exception)) {
+                $e = $jcN69765;
             $this->addOption_1('Error');
             } else {
-                throw $jxN69732;
+                throw $jxN69765;
             }
         }
     }

@@ -29,28 +29,28 @@ class FileWrapperUtil extends \java\lang\Object_ {
                 $abFileArray[$index] = (new \org\allbinary\logic\io\file\AbFile())->jinit_AbFile_1($files[$index]);
             }
             return $abFileArray;
-        } catch (\Throwable $jxN67238) {
-            $jcN67238 = \JR::caught($jxN67238);
-            if (($jcN67238 instanceof \java\lang\Exception)) {
-                $e = $jcN67238;
+        } catch (\Throwable $jxN67252) {
+            $jcN67252 = \JR::caught($jxN67252);
+            if (($jcN67252 instanceof \java\lang\Exception)) {
+                $e = $jcN67252;
             \org\allbinary\logic\communication\log\PreLogUtil::putSE_4('Exception Wrapping Files', 'FileWrapperUtil', 'wrapFiles', $e);
             return \JR::newArray(0, null);
             } else {
-                throw $jxN67238;
+                throw $jxN67252;
             }
         }
     }
     public static function wrapFile_1($file) {
         try {
             return (new \org\allbinary\logic\io\file\AbFile())->jinit_AbFile_1($file);
-        } catch (\Throwable $jxN67672) {
-            $jcN67672 = \JR::caught($jxN67672);
-            if (($jcN67672 instanceof \java\lang\Exception)) {
-                $e = $jcN67672;
+        } catch (\Throwable $jxN67686) {
+            $jcN67686 = \JR::caught($jxN67686);
+            if (($jcN67686 instanceof \java\lang\Exception)) {
+                $e = $jcN67686;
             \org\allbinary\logic\communication\log\PreLogUtil::putSE_4('Exception Wrapping File', 'FileWrapperUtil', 'wrapFile', $e);
             return \org\allbinary\logic\io\file\AbFile::$NULL_FILE;
             } else {
-                throw $jxN67672;
+                throw $jxN67686;
             }
         }
     }

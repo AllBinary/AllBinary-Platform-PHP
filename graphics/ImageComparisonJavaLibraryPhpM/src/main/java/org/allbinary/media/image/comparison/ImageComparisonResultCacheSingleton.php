@@ -20,13 +20,13 @@ class ImageComparisonResultCacheSingleton extends \java\lang\Object_ {
             $logUtil->putF_3($commonStrings->START, $instance, $STATIC_BLOCK);
             self::$cacheInterface = \org\allbinary\logic\util\cache\CacheInterfaceFactory::getInstance_2(\org\allbinary\logic\util\cache\CacheTypeFactory::getInstance_0()->CACHE, \org\allbinary\logic\util\cache\CachePolicyFactory::getInstance_0()->ONE_MINUTE_FIVE_MAX);
             $logUtil->putF_3($commonStrings->END, $instance, $STATIC_BLOCK);
-        } catch (\Throwable $jxN67905) {
-            $jcN67905 = \JR::caught($jxN67905);
-            if (($jcN67905 instanceof \java\lang\Exception)) {
-                $e = $jcN67905;
+        } catch (\Throwable $jxN67924) {
+            $jcN67924 = \JR::caught($jxN67924);
+            if (($jcN67924 instanceof \java\lang\Exception)) {
+                $e = $jcN67924;
             $logUtil->put_4($commonStrings->EXCEPTION, $instance, $STATIC_BLOCK, $e);
             } else {
-                throw $jxN67905;
+                throw $jxN67924;
             }
         }
     }

@@ -41,14 +41,14 @@ class AndroidHardware extends \java\lang\Object_ implements \org\allbinary\logic
         $lineNumberReader = \org\allbinary\logic\io\NullCloseable::$NULL_CLOSEABLE;
         try {
             $lineNumberReader = $this->get_1($filePath);
-        } catch (\Throwable $jxN69941) {
-            $jcN69941 = \JR::caught($jxN69941);
-            if (($jcN69941 instanceof \java\lang\Exception)) {
-                $e = $jcN69941;
+        } catch (\Throwable $jxN70023) {
+            $jcN70023 = \JR::caught($jxN70023);
+            if (($jcN70023 instanceof \java\lang\Exception)) {
+                $e = $jcN70023;
             $this->logUtil->put_4(('Hardware Data: ' . \JR::s($this->toString_0())), $this, $this->commonStrings->INIT, $e);
             throw \JR::t($e);
             } else {
-                throw $jxN69941;
+                throw $jxN70023;
             }
         } finally {
             if (($lineNumberReader !== null)) {

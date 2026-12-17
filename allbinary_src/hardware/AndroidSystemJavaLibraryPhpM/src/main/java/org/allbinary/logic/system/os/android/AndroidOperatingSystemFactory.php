@@ -44,15 +44,15 @@ class AndroidOperatingSystemFactory extends \java\lang\Object_ {
                 }
             }
             return $GenericOperatingSystem;
-        } catch (\Throwable $jxN68450) {
-            $jcN68450 = \JR::caught($jxN68450);
-            if (($jcN68450 instanceof \java\lang\Exception)) {
-                $e = $jcN68450;
+        } catch (\Throwable $jxN68475) {
+            $jcN68475 = \JR::caught($jxN68475);
+            if (($jcN68475 instanceof \java\lang\Exception)) {
+                $e = $jcN68475;
             $commonStrings = \org\allbinary\string\CommonStrings::getInstance_0();
             $this->logUtil->put_4('Failed to get OperatingSystem returning NoOperatingSystem', $this, $commonStrings->GET_INSTANCE, $e);
             return \org\allbinary\logic\system\os\NoOperatingSystem::$NO_OPERATING_SYSTEM;
             } else {
-                throw $jxN68450;
+                throw $jxN68475;
             }
         }
     }

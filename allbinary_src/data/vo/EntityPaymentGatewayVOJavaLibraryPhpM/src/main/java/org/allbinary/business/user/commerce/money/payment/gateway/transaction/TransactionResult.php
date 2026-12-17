@@ -31,14 +31,14 @@ class TransactionResult extends \java\lang\Object_ implements \org\allbinary\bus
             $tokenizer2 = (new \org\allbinary\logic\string\tokens\Tokenizer())->jinit_Tokenizer_1(\org\allbinary\string\CommonSeps::getInstance_0()->EQUALS);
             $hashtable = $tokenizer2->getTokens_1($tokens);
             $this->keyValuePairs->putAll_1($hashtable);
-        } catch (\Throwable $jxN69574) {
-            $jcN69574 = \JR::caught($jxN69574);
-            if (($jcN69574 instanceof \java\lang\Exception)) {
-                $e = $jcN69574;
+        } catch (\Throwable $jxN70837) {
+            $jcN70837 = \JR::caught($jxN70837);
+            if (($jcN70837 instanceof \java\lang\Exception)) {
+                $e = $jcN70837;
             $exceptionMessage = 'TransactionResult Constructor Failed';
             $this->logUtil->putF_3($exceptionMessage, $this, $this->commonStrings->CONSTRUCTOR);
             } else {
-                throw $jxN69574;
+                throw $jxN70837;
             }
         }
         return $this;

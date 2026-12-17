@@ -215,13 +215,13 @@ class KeyboardActionScriptInputJPanel extends \javax\swing\JPanel {
         try {
             $this->update_0();
             $this->getKeyActionJDialog_0()->setVisible_1(false);
-        } catch (\Throwable $jxN78995) {
-            $jcN78995 = \JR::caught($jxN78995);
-            if (($jcN78995 instanceof \java\lang\Exception)) {
-                $e = $jcN78995;
+        } catch (\Throwable $jxN79140) {
+            $jcN79140 = \JR::caught($jxN79140);
+            if (($jcN79140 instanceof \java\lang\Exception)) {
+                $e = $jcN79140;
             $this->logUtil->put_4($this->commonStrings->EXCEPTION, $this, 'okButtonActionPerformed', $e);
             } else {
-                throw $jxN78995;
+                throw $jxN79140;
             }
         }
     }

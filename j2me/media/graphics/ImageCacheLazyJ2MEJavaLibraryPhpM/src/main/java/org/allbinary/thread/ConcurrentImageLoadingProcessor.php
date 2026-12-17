@@ -21,7 +21,7 @@ class ConcurrentImageLoadingProcessor extends \org\allbinary\thread\BaseImageLoa
     public function jinit_ConcurrentImageLoadingProcessor_1($imageCache) {
         $this->jinit_BaseImageLoadingProcessor_0();
         $this->initFields_ConcurrentImageLoadingProcessor();
-        $this->runnable = (new \org\allbinary\thread\ConcurrentImageLoadingProcessor_ImageCacheRunnable())->jinit_ConcurrentImageLoadingProcessor_ImageCacheRunnable_1($imageCache);
+        $this->runnable = (new \org\allbinary\thread\ConcurrentImageLoadingProcessor_ImageCacheRunnable())->jinit_ConcurrentImageLoadingProcessor_ImageCacheRunnable_1($this, $imageCache);
         return $this;
     }
     public function runTask_0() {
@@ -32,6 +32,7 @@ class ConcurrentImageLoadingProcessor extends \org\allbinary\thread\BaseImageLoa
 }
 
 class ConcurrentImageLoadingProcessor_ImageCacheRunnable extends \org\allbinary\thread\ABRunnable {
+    public $jouter = null;
     public $imageCache = null;
     public static $jci_ConcurrentImageLoadingProcessor_ImageCacheRunnable = false;
 
@@ -45,7 +46,8 @@ class ConcurrentImageLoadingProcessor_ImageCacheRunnable extends \org\allbinary\
     public function initFields_ConcurrentImageLoadingProcessor_ImageCacheRunnable() {
         return $this;
     }
-        public function jinit_ConcurrentImageLoadingProcessor_ImageCacheRunnable_1($imageCache) {
+        public function jinit_ConcurrentImageLoadingProcessor_ImageCacheRunnable_1($jouter, $imageCache) {
+            $this->jouter = $jouter;
             $this->jinit_ABRunnable_0();
             $this->initFields_ConcurrentImageLoadingProcessor_ImageCacheRunnable();
             $this->imageCache = $imageCache;
@@ -63,15 +65,15 @@ class ConcurrentImageLoadingProcessor_ImageCacheRunnable extends \org\allbinary\
                 if ((!$progressCanvas->inProgress)) {
                     $progressCanvas->endFromInitialLazyLoadingComplete_0();
                 }
-            } catch (\Throwable $jxN81485) {
-                $jcN81485 = \JR::caught($jxN81485);
-                if (($jcN81485 instanceof \java\lang\Exception)) {
-                    $e = $jcN81485;
+            } catch (\Throwable $jxN81672) {
+                $jcN81672 = \JR::caught($jxN81672);
+                if (($jcN81672 instanceof \java\lang\Exception)) {
+                    $e = $jcN81672;
                 $this->setRunning_1(false);
                 $commonStrings = \org\allbinary\string\CommonStrings::getInstance_0();
                 $logUtil->put_4($commonStrings->EXCEPTION, $this, $commonStrings->RUN, $e);
                 } else {
-                    throw $jxN81485;
+                    throw $jxN81672;
                 }
             }
         }

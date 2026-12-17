@@ -38,13 +38,13 @@ class DemoRunnable extends \java\lang\Object_ implements \java\lang\Runnable {
             $this->demoGameMidlet->startGameCanvasRunnableInterface_0();
             $this->demoGameMidlet->postDemoSetup_0();
             $this->logUtil->putF_3($this->commonStrings->END_RUNNABLE, $this, $this->commonStrings->RUN);
-        } catch (\Throwable $jxN77248) {
-            $jcN77248 = \JR::caught($jxN77248);
-            if (($jcN77248 instanceof \java\lang\Exception)) {
-                $e = $jcN77248;
+        } catch (\Throwable $jxN77367) {
+            $jcN77367 = \JR::caught($jxN77367);
+            if (($jcN77367 instanceof \java\lang\Exception)) {
+                $e = $jcN77367;
             $this->logUtil->put_4($this->commonStrings->EXCEPTION, $this, $this->commonStrings->RUN, $e);
             } else {
-                throw $jxN77248;
+                throw $jxN77367;
             }
         }
     }

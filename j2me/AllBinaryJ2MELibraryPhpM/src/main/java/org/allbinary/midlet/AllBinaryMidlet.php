@@ -79,13 +79,13 @@ class AllBinaryMidlet extends \javax\microedition\midlet\MIDlet implements \java
             $this->logUtil->putF_3($this->commonStrings->START, $this, $METHOD_NAME);
             \org\allbinary\logic\communication\log\PreLogUtil::put_3(\org\allbinary\system\Memory::getInfo_0(), $this, $METHOD_NAME);
             $this->setDestroyed_1(true);
-        } catch (\Throwable $jxN88059) {
-            $jcN88059 = \JR::caught($jxN88059);
-            if (($jcN88059 instanceof \java\lang\Exception)) {
-                $e = $jcN88059;
+        } catch (\Throwable $jxN88386) {
+            $jcN88386 = \JR::caught($jxN88386);
+            if (($jcN88386 instanceof \java\lang\Exception)) {
+                $e = $jcN88386;
             $this->logUtil->put_4($this->commonStrings->EXCEPTION, $this, $METHOD_NAME, $e);
             } else {
-                throw $jxN88059;
+                throw $jxN88386;
             }
         }
     }

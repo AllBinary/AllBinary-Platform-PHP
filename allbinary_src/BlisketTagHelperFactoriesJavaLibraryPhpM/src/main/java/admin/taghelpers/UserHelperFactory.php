@@ -25,16 +25,16 @@ class UserHelperFactory extends \admin\taghelpers\TagHelperFactory {
     public function getInstance_2($hashMap, $pageContext) {
         try {
             return (new \admin\taghelpers\UserHelper())->jinit_UserHelper_2($hashMap, $pageContext);
-        } catch (\Throwable $jxN85219) {
-            $jcN85219 = \JR::caught($jxN85219);
-            if (($jcN85219 instanceof \java\lang\Exception)) {
-                $e = $jcN85219;
+        } catch (\Throwable $jxN86199) {
+            $jcN86199 = \JR::caught($jxN86199);
+            if (($jcN86199 instanceof \java\lang\Exception)) {
+                $e = $jcN86199;
             if (\JV::contains_1(\org\allbinary\logic\communication\log\config\type\LogConfigTypes::$LOGGING, \org\allbinary\logic\communication\log\config\type\LogConfigTypeFactory::getInstance_0()->TAGHELPERFACTORYERROR)) {
                 $this->logUtil->put_4($this->commonStrings->EXCEPTION, $this, $this->commonStrings->GET_INSTANCE, $e);
             }
             return null;
             } else {
-                throw $jxN85219;
+                throw $jxN86199;
             }
         }
     }

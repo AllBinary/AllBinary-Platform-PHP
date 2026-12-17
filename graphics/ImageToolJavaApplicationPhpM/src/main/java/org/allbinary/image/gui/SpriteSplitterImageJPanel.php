@@ -196,13 +196,13 @@ class SpriteSplitterImageJPanel_SpriteSplitterImageJPanel_Anon_process_1 extends
                 $increaseWidth = \java\lang\Integer::valueOf_1($this->jouter->increaseWidthTextField->getText_0());
                 $increaseHeight = \java\lang\Integer::valueOf_1($this->jouter->increaseHeightTextField->getText_0());
                 $spriteSplitterUtil->process_9($this->jouter->getImageProcessorInput_0(), $totalFrames, $totalAnimations, $widthReduction, $heightReduction, $increaseWidth, $increaseHeight, $spriteType, $this->jouter);
-            } catch (\Throwable $jxN79903) {
-                $jcN79903 = \JR::caught($jxN79903);
-                if (($jcN79903 instanceof \java\lang\Exception)) {
-                    $e = $jcN79903;
+            } catch (\Throwable $jxN79944) {
+                $jcN79944 = \JR::caught($jxN79944);
+                if (($jcN79944 instanceof \java\lang\Exception)) {
+                    $e = $jcN79944;
                 $logUtil->put_4($this->jouter->commonStrings->EXCEPTION, $this, $this->jouter->commonStrings->RUN, $e);
                 } else {
-                    throw $jxN79903;
+                    throw $jxN79944;
                 }
             }
         }

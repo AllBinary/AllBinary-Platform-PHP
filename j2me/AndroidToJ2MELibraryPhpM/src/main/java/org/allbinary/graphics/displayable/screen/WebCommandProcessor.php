@@ -41,14 +41,14 @@ class WebCommandProcessor extends \java\lang\Object_ {
             $intent->putExtra_2($this->aboutCommandProcessor->URL, $this->list->removeAt_1(0));
             $intent->setFlags_1(\android\content\Intent::$FLAG_ACTIVITY_NEW_TASK);
             $context->startActivity_1($intent);
-        } catch (\Throwable $jxN76998) {
-            $jcN76998 = \JR::caught($jxN76998);
-            if (($jcN76998 instanceof \java\lang\ClassNotFoundException)) {
-                $e = $jcN76998;
+        } catch (\Throwable $jxN78276) {
+            $jcN78276 = \JR::caught($jxN78276);
+            if (($jcN78276 instanceof \java\lang\ClassNotFoundException)) {
+                $e = $jcN78276;
             $commonStrings = \org\allbinary\string\CommonStrings::getInstance_0();
             $this->logUtil->put_4($commonStrings->EXCEPTION, $this, 'process', $e);
             } else {
-                throw $jxN76998;
+                throw $jxN78276;
             }
         }
     }

@@ -32,18 +32,18 @@ class StoreFrontStatisticsTag extends \tags\StoreValidationTransformTag {
                 return parent::doStartTag_0();
             }
             throw \JR::t((new \java\lang\Exception())->jinit_Exception_1('Command Null'));
-        } catch (\Throwable $jxN67443) {
-            $jcN67443 = \JR::caught($jxN67443);
-            if (($jcN67443 instanceof \org\allbinary\logic\system\security\licensing\LicensingException)) {
-                $e = $jcN67443;
+        } catch (\Throwable $jxN67464) {
+            $jcN67464 = \JR::caught($jxN67464);
+            if (($jcN67464 instanceof \org\allbinary\logic\system\security\licensing\LicensingException)) {
+                $e = $jcN67464;
             \org\allbinary\logic\communication\http\request\AbResponseHandler::sendJspTagLicensingRedirect_2($this->pageContext, $e);
             return static::$SKIP_BODY;
-            } else if (($jcN67443 instanceof \java\lang\Exception)) {
-                $e = $jcN67443;
+            } else if (($jcN67464 instanceof \java\lang\Exception)) {
+                $e = $jcN67464;
             \org\allbinary\logic\communication\http\request\AbResponseHandler::sendJspTagRedirect_2($this->pageContext, $e);
             return static::$SKIP_BODY;
             } else {
-                throw $jxN67443;
+                throw $jxN67464;
             }
         }
     }

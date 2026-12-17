@@ -66,14 +66,14 @@ class RawKeyEventHandler extends \java\lang\Object_ {
             try {
                 $eventListenerInterface = $this->eventListenerInterfaceList->get_1($index);
                 $this->process_4($keyCode, $deviceId, $repeated, $eventListenerInterface);
-            } catch (\Throwable $jxN68950) {
-                $jcN68950 = \JR::caught($jxN68950);
-                if (($jcN68950 instanceof \java\lang\Exception)) {
-                    $e = $jcN68950;
+            } catch (\Throwable $jxN68970) {
+                $jcN68970 = \JR::caught($jxN68970);
+                if (($jcN68970 instanceof \java\lang\Exception)) {
+                    $e = $jcN68970;
                 $commonStrings = \org\allbinary\string\CommonStrings::getInstance_0();
                 $this->logUtil->put_4($commonStrings->EXCEPTION, $this, \org\allbinary\logic\util\event\EventStrings::getInstance_0()->FIRE_EVENT, $e);
                 } else {
-                    throw $jxN68950;
+                    throw $jxN68970;
                 }
             }
             $index = \JR::i32($index + 1);
@@ -96,14 +96,14 @@ class RawKeyEventHandler extends \java\lang\Object_ {
                 $eventListenerInterface = $this->eventListenerInterfaceList->get_1($index);
                 $stringBuffer->append_1(self::$LISTENER_LABEL);
                 $stringBuffer->append_1($eventListenerInterface->toString_0());
-            } catch (\Throwable $jxN69870) {
-                $jcN69870 = \JR::caught($jxN69870);
-                if (($jcN69870 instanceof \java\lang\Exception)) {
-                    $e = $jcN69870;
+            } catch (\Throwable $jxN69890) {
+                $jcN69890 = \JR::caught($jxN69890);
+                if (($jcN69890 instanceof \java\lang\Exception)) {
+                    $e = $jcN69890;
                 $commonStrings = \org\allbinary\string\CommonStrings::getInstance_0();
                 $this->logUtil->put_4($commonStrings->EXCEPTION, $this, $commonStrings->TOSTRING, $e);
                 } else {
-                    throw $jxN69870;
+                    throw $jxN69890;
                 }
             }
             $index = \JR::i32($index + 1);

@@ -66,16 +66,16 @@ class CustomUriTransformView extends \java\lang\Object_ implements \org\allbinar
             $success = \org\allbinary\data\tree\dom\document\XmlDocumentHelper::toString_1($this->getDoc_0());
             $result = (new \org\allbinary\logic\visual\transform\TransformInfoCustomUriTransformer())->jinit_TransformInfoCustomUriTransformer_2($this->abeClientInformation, $this->getTransformInfoInterface_0())->translate_1($success);
             return $result;
-        } catch (\Throwable $jxN72056) {
-            $jcN72056 = \JR::caught($jxN72056);
-            if (($jcN72056 instanceof \java\lang\Exception)) {
-                $e = $jcN72056;
+        } catch (\Throwable $jxN73239) {
+            $jcN73239 = \JR::caught($jxN73239);
+            if (($jcN73239 instanceof \java\lang\Exception)) {
+                $e = $jcN73239;
             if (\JV::contains_1(\org\allbinary\logic\communication\log\config\type\LogConfigTypes::$LOGGING, \org\allbinary\logic\communication\log\config\type\LogConfigTypeFactory::getInstance_0()->VIEWERROR)) {
                 $this->logUtil->put_4($this->commonStrings->EXCEPTION, $this, 'view()', $e);
             }
             throw \JR::t($e);
             } else {
-                throw $jxN72056;
+                throw $jxN73239;
             }
         }
     }

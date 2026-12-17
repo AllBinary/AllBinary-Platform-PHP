@@ -36,17 +36,17 @@ class WeblisketFinder extends \java\lang\Object_ {
         try {
             $this->logUtil->putF_3($this->commonStrings->START, $this, 'findAll');
             return $this->subDirectory->search_2(self::$KEY, \org\allbinary\logic\io\file\AbFile::createAbFile_1($path));
-        } catch (\Throwable $jxN70408) {
-            $jcN70408 = \JR::caught($jxN70408);
-            if (($jcN70408 instanceof \java\lang\Exception)) {
-                $e = $jcN70408;
+        } catch (\Throwable $jxN70443) {
+            $jcN70443 = \JR::caught($jxN70443);
+            if (($jcN70443 instanceof \java\lang\Exception)) {
+                $e = $jcN70443;
             $this->logUtil->put_4($this->commonStrings->EXCEPTION, $this, 'findAll', $e);
             if (\JV::contains_1(\org\allbinary\logic\communication\log\config\type\LogConfigTypes::$LOGGING, \org\allbinary\logic\communication\log\config\type\LogConfigTypeFactory::getInstance_0()->PRELOADERERROR)) {
                 $this->logUtil->put_4($this->commonStrings->EXCEPTION, $this, 'findAll', $e);
             }
             return null;
             } else {
-                throw $jxN70408;
+                throw $jxN70443;
             }
         }
     }
@@ -58,16 +58,16 @@ class WeblisketFinder extends \java\lang\Object_ {
                 return null;
             }
             return \JS::substring_2($filePath, 0, $end);
-        } catch (\Throwable $jxN70819) {
-            $jcN70819 = \JR::caught($jxN70819);
-            if (($jcN70819 instanceof \java\lang\Exception)) {
-                $e = $jcN70819;
+        } catch (\Throwable $jxN70854) {
+            $jcN70854 = \JR::caught($jxN70854);
+            if (($jcN70854 instanceof \java\lang\Exception)) {
+                $e = $jcN70854;
             if (\JV::contains_1(\org\allbinary\logic\communication\log\config\type\LogConfigTypes::$LOGGING, \org\allbinary\logic\communication\log\config\type\LogConfigTypeFactory::getInstance_0()->PRELOADERERROR)) {
                 $this->logUtil->put_4($this->commonStrings->EXCEPTION, $this, 'getInstallationPath', $e);
             }
             return null;
             } else {
-                throw $jxN70819;
+                throw $jxN70854;
             }
         }
     }

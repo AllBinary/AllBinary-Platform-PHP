@@ -47,12 +47,12 @@ class LogUtil extends \java\lang\Object_ {
                 $message = $this->logFormatUtil->get_4($className, $functionName, $specialMessage, $exception);
                 $this->logger->log_2(\java\util\logging\Level::$INFO, $message);
             }
-        } catch (\Throwable $jxN69583) {
-            $jcN69583 = \JR::caught($jxN69583);
-            if (($jcN69583 instanceof \java\lang\Exception)) {
-                $e = $jcN69583;
+        } catch (\Throwable $jxN69610) {
+            $jcN69610 = \JR::caught($jxN69610);
+            if (($jcN69610 instanceof \java\lang\Exception)) {
+                $e = $jcN69610;
             } else {
-                throw $jxN69583;
+                throw $jxN69610;
             }
         }
     }
@@ -69,12 +69,12 @@ class LogUtil extends \java\lang\Object_ {
             } else {
                 $this->logger->log_2(\java\util\logging\Level::$INFO, $message);
             }
-        } catch (\Throwable $jxN70131) {
-            $jcN70131 = \JR::caught($jxN70131);
-            if (($jcN70131 instanceof \java\lang\Exception)) {
-                $e = $jcN70131;
+        } catch (\Throwable $jxN70158) {
+            $jcN70158 = \JR::caught($jxN70158);
+            if (($jcN70158 instanceof \java\lang\Exception)) {
+                $e = $jcN70158;
             } else {
-                throw $jxN70131;
+                throw $jxN70158;
             }
         }
     }

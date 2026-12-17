@@ -73,13 +73,13 @@ class DrawVerticalStringUtil extends \java\lang\Object_ {
         $width = (\JR::shr($graphics->getFont_0()->substringWidth_3($string, $offset, $length), 1));
         try {
             $graphics->drawSubstring_6($string, $offset, $length, \JR::i32($x - $width), $y, $this->anchor);
-        } catch (\Throwable $jxN70066) {
-            $jcN70066 = \JR::caught($jxN70066);
-            if (($jcN70066 instanceof \java\lang\Exception)) {
-                $e = $jcN70066;
+        } catch (\Throwable $jxN70091) {
+            $jcN70091 = \JR::caught($jxN70091);
+            if (($jcN70091 instanceof \java\lang\Exception)) {
+                $e = $jcN70091;
             \org\allbinary\logic\communication\log\PreLogUtil::put_3((new \org\allbinary\logic\string\StringMaker())->jinit_StringMaker_0()->append_1('Exception: stringLength: ')->appendint_1(\JS::length_0($string))->append_1(' offset: ')->appendint_1($offset)->append_1(' currentLength: ')->appendint_1($length)->toString_0(), $this, 'drawCenterString');
             } else {
-                throw $jxN70066;
+                throw $jxN70091;
             }
         }
     }

@@ -66,16 +66,16 @@ class OperatingSystemFactory extends \java\lang\Object_ {
                 $this->logUtil->putL_1($log);
             }
             return $this->genericOperatingSystem;
-        } catch (\Throwable $jxN69965) {
-            $jcN69965 = \JR::caught($jxN69965);
-            if (($jcN69965 instanceof \java\lang\Exception)) {
-                $e = $jcN69965;
+        } catch (\Throwable $jxN70002) {
+            $jcN70002 = \JR::caught($jxN70002);
+            if (($jcN70002 instanceof \java\lang\Exception)) {
+                $e = $jcN70002;
             if (\JV::contains_1(\org\allbinary\logic\communication\log\config\type\LogConfigTypes::$LOGGING, \org\allbinary\logic\communication\log\config\type\LogConfigTypeFactory::getInstance_0()->FACTORYERROR)) {
                 $this->logUtil->put_4($this->commonStrings->EXCEPTION, $this, $this->commonStrings->GET_INSTANCE, $e);
             }
             return \org\allbinary\logic\system\os\NoOperatingSystem::$NO_OPERATING_SYSTEM;
             } else {
-                throw $jxN69965;
+                throw $jxN70002;
             }
         }
     }

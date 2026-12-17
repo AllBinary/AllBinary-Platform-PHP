@@ -66,16 +66,16 @@ class GameMotionGestureListener extends \java\lang\Object_ implements \org\allbi
             $this->touchGestureCollection->add_1($ev->getMotionGesture_0());
             $this->signed->onMotionGestureCompleted_1($this->touchGestureCollection);
             $this->touchGestureCollection->clear_0();
-        } catch (\Throwable $jxN69850) {
-            $jcN69850 = \JR::caught($jxN69850);
-            if (($jcN69850 instanceof \java\lang\Exception)) {
-                $e = $jcN69850;
+        } catch (\Throwable $jxN69881) {
+            $jcN69881 = \JR::caught($jxN69881);
+            if (($jcN69881 instanceof \java\lang\Exception)) {
+                $e = $jcN69881;
             $stringBuffer = (new \org\allbinary\logic\string\StringMaker())->jinit_StringMaker_0();
             $stringBuffer->append_1($this->commonStrings->EXCEPTION_LABEL);
             $stringBuffer->append_1(\org\allbinary\logic\string\StringUtil::getInstance_0()->toString_1($ev->getMotionGesture_0()));
             $this->logUtil->put_4($stringBuffer->toString_0(), $this, 'release', $e);
             } else {
-                throw $jxN69850;
+                throw $jxN69881;
             }
         }
     }
@@ -94,16 +94,16 @@ class GameMotionGestureListener extends \java\lang\Object_ implements \org\allbi
                 $this->motionGestureCollection->clear_0();
                 $this->touchGestureCollection->clear_0();
             }
-        } catch (\Throwable $jxN70319) {
-            $jcN70319 = \JR::caught($jxN70319);
-            if (($jcN70319 instanceof \java\lang\Exception)) {
-                $e = $jcN70319;
+        } catch (\Throwable $jxN70350) {
+            $jcN70350 = \JR::caught($jxN70350);
+            if (($jcN70350 instanceof \java\lang\Exception)) {
+                $e = $jcN70350;
             $stringBuffer = (new \org\allbinary\logic\string\StringMaker())->jinit_StringMaker_0();
             $stringBuffer->append_1($this->commonStrings->EXCEPTION_LABEL);
             $stringBuffer->append_1(\org\allbinary\logic\string\StringUtil::getInstance_0()->toString_1($ev->getMotionGesture_0()));
             $this->logUtil->put_4($stringBuffer->toString_0(), $this, 'onMotionGestureEvent', $e);
             } else {
-                throw $jxN70319;
+                throw $jxN70350;
             }
         }
     }

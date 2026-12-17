@@ -155,13 +155,13 @@ class InputAutomationNewBundleRunnable extends \java\lang\Object_ implements \or
                 break;
             }
             $this->logUtil->putF_3($this->commonStrings->END, $this, $this->commonStrings->RUN);
-        } catch (\Throwable $jxN77107) {
-            $jcN77107 = \JR::caught($jxN77107);
-            if (($jcN77107 instanceof \java\lang\Exception)) {
-                $e = $jcN77107;
+        } catch (\Throwable $jxN77170) {
+            $jcN77170 = \JR::caught($jxN77170);
+            if (($jcN77170 instanceof \java\lang\Exception)) {
+                $e = $jcN77170;
             $this->logUtil->put_4($this->commonStrings->EXCEPTION, $this, $this->commonStrings->RUN, $e);
             } else {
-                throw $jxN77107;
+                throw $jxN77170;
             }
         }
     }

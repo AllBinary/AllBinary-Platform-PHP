@@ -54,13 +54,13 @@ class AndroidBasicTitleProgressBar extends \org\allbinary\graphics\canvas\transi
                 \org\allbinary\image\GameFeatureImageCacheFactory::init_0();
                 $this->image = \org\allbinary\image\ImageCacheFactory::getInstance_0()->getWithKey_1(self::$RESOURCE);
             }
-        } catch (\Throwable $jxN86632) {
-            $jcN86632 = \JR::caught($jxN86632);
-            if (($jcN86632 instanceof \java\lang\Exception)) {
-                $e = $jcN86632;
+        } catch (\Throwable $jxN87014) {
+            $jcN87014 = \JR::caught($jxN87014);
+            if (($jcN87014 instanceof \java\lang\Exception)) {
+                $e = $jcN87014;
             $this->logUtil->put_4($this->commonStrings->EXCEPTION, $this, $this->commonStrings->INIT, $e);
             } else {
-                throw $jxN86632;
+                throw $jxN87014;
             }
         }
     }
@@ -75,13 +75,13 @@ class AndroidBasicTitleProgressBar extends \org\allbinary\graphics\canvas\transi
                 $this->loadProgressImages_0();
             }
             $this->updateCurrent_0();
-        } catch (\Throwable $jxN86972) {
-            $jcN86972 = \JR::caught($jxN86972);
-            if (($jcN86972 instanceof \java\lang\Exception)) {
-                $e = $jcN86972;
+        } catch (\Throwable $jxN87354) {
+            $jcN87354 = \JR::caught($jxN87354);
+            if (($jcN87354 instanceof \java\lang\Exception)) {
+                $e = $jcN87354;
             $this->logUtil->put_4($this->commonStrings->EXCEPTION, $this, $this->commonStrings->INIT, $e);
             } else {
-                throw $jxN86972;
+                throw $jxN87354;
             }
         }
     }
@@ -103,13 +103,13 @@ class AndroidBasicTitleProgressBar extends \org\allbinary\graphics\canvas\transi
                     $this->animation = (new \org\allbinary\animation\image\ImageAnimation())->jinit_ImageAnimation_2($currentImage, \org\allbinary\animation\AnimationBehavior::getInstance_0());
                 }
             }
-        } catch (\Throwable $jxN87424) {
-            $jcN87424 = \JR::caught($jxN87424);
-            if (($jcN87424 instanceof \java\lang\Exception)) {
-                $e = $jcN87424;
+        } catch (\Throwable $jxN87806) {
+            $jcN87806 = \JR::caught($jxN87806);
+            if (($jcN87806 instanceof \java\lang\Exception)) {
+                $e = $jcN87806;
             $this->logUtil->put_4($this->commonStrings->EXCEPTION, $this, $this->commonStrings->UPDATE, $e);
             } else {
-                throw $jxN87424;
+                throw $jxN87806;
             }
         }
     }
@@ -120,14 +120,14 @@ class AndroidBasicTitleProgressBar extends \org\allbinary\graphics\canvas\transi
         try {
             $this->loadProgressImages_0();
             $this->updateCurrent_0();
-        } catch (\Throwable $jxN88106) {
-            $jcN88106 = \JR::caught($jxN88106);
-            if (($jcN88106 instanceof \java\lang\Exception)) {
-                $e = $jcN88106;
+        } catch (\Throwable $jxN88488) {
+            $jcN88488 = \JR::caught($jxN88488);
+            if (($jcN88488 instanceof \java\lang\Exception)) {
+                $e = $jcN88488;
             $this->logUtil->putF_3((\JR::s($this->commonStrings->EXCEPTION_LABEL) . \JR::s(\org\allbinary\logic\java\exception\ExceptionUtil::getInstance_0()->getStackTrace_1($e))), $this, $this->canvasStrings->ON_DISPLAY_CHANGE_EVENT);
             $this->animation = \org\allbinary\animation\NullAnimationFactory::getFactoryInstance_0()->getInstance_1(0);
             } else {
-                throw $jxN88106;
+                throw $jxN88488;
             }
         }
     }
@@ -141,18 +141,18 @@ class AndroidBasicTitleProgressBar extends \org\allbinary\graphics\canvas\transi
             } else {
                 $this->setImages_3(2, $lastWidth, $lastHeight);
             }
-        } catch (\Throwable $jxN88393) {
-            $jcN88393 = \JR::caught($jxN88393);
-            if (($jcN88393 instanceof \java\lang\IllegalArgumentException)) {
-                $e = $jcN88393;
+        } catch (\Throwable $jxN88775) {
+            $jcN88775 = \JR::caught($jxN88775);
+            if (($jcN88775 instanceof \java\lang\IllegalArgumentException)) {
+                $e = $jcN88775;
             $this->logUtil->putF_3(('IllegalArgumentException ' . \JR::s(\org\allbinary\logic\java\exception\ExceptionUtil::getInstance_0()->getStackTrace_1($e))), $this, 'loadProgressImages');
             $this->animation = \org\allbinary\animation\NullAnimationFactory::getFactoryInstance_0()->getInstance_1(0);
-            } else if (($jcN88393 instanceof \java\lang\Exception)) {
-                $e = $jcN88393;
+            } else if (($jcN88775 instanceof \java\lang\Exception)) {
+                $e = $jcN88775;
             $this->logUtil->putF_3((\JR::s($this->commonStrings->EXCEPTION_LABEL) . \JR::s(\org\allbinary\logic\java\exception\ExceptionUtil::getInstance_0()->getStackTrace_1($e))), $this, 'loadProgressImages');
             $this->animation = \org\allbinary\animation\NullAnimationFactory::getFactoryInstance_0()->getInstance_1(0);
             } else {
-                throw $jxN88393;
+                throw $jxN88775;
             }
         }
     }
@@ -168,13 +168,13 @@ class AndroidBasicTitleProgressBar extends \org\allbinary\graphics\canvas\transi
             $this->logUtil->putF_3($this->commonStrings->START, $this, $this->commonStrings->START_METHOD_NAME);
             parent::start_0();
             $this->midletActivity->runOnUiThread_1($this->showTitleProgressBarRunnable);
-        } catch (\Throwable $jxN89107) {
-            $jcN89107 = \JR::caught($jxN89107);
-            if (($jcN89107 instanceof \java\lang\Exception)) {
-                $e = $jcN89107;
+        } catch (\Throwable $jxN89489) {
+            $jcN89489 = \JR::caught($jxN89489);
+            if (($jcN89489 instanceof \java\lang\Exception)) {
+                $e = $jcN89489;
             $this->logUtil->put_4($this->commonStrings->EXCEPTION, $this, $this->commonStrings->START_METHOD_NAME, $e);
             } else {
-                throw $jxN89107;
+                throw $jxN89489;
             }
         }
     }
@@ -183,13 +183,13 @@ class AndroidBasicTitleProgressBar extends \org\allbinary\graphics\canvas\transi
             $this->logUtil->putF_3($this->commonStrings->START, $this, $this->commonStrings->END_METHOD_NAME);
             $this->midletActivity->runOnUiThread_1($this->dismissTitleProgressBarRunnable);
             parent::end_0();
-        } catch (\Throwable $jxN89380) {
-            $jcN89380 = \JR::caught($jxN89380);
-            if (($jcN89380 instanceof \java\lang\Exception)) {
-                $e = $jcN89380;
+        } catch (\Throwable $jxN89762) {
+            $jcN89762 = \JR::caught($jxN89762);
+            if (($jcN89762 instanceof \java\lang\Exception)) {
+                $e = $jcN89762;
             $this->logUtil->put_4($this->commonStrings->EXCEPTION, $this, $this->commonStrings->END_METHOD_NAME, $e);
             } else {
-                throw $jxN89380;
+                throw $jxN89762;
             }
         }
     }
@@ -200,13 +200,13 @@ class AndroidBasicTitleProgressBar extends \org\allbinary\graphics\canvas\transi
             if ((!\JR::same($this->midletActivity, \org\allbinary\AndroidUtil::$NULL_ACTIVITY))) {
                 $this->midletActivity->runOnUiThread_1($this->titleProgressDialogPortionSetProgressRunnable);
             }
-        } catch (\Throwable $jxN89653) {
-            $jcN89653 = \JR::caught($jxN89653);
-            if (($jcN89653 instanceof \java\lang\Exception)) {
-                $e = $jcN89653;
+        } catch (\Throwable $jxN90035) {
+            $jcN90035 = \JR::caught($jxN90035);
+            if (($jcN90035 instanceof \java\lang\Exception)) {
+                $e = $jcN90035;
             $this->logUtil->put_4($this->commonStrings->EXCEPTION, $this, $this->ADD_PORTION, $e);
             } else {
-                throw $jxN89653;
+                throw $jxN90035;
             }
         }
     }
@@ -215,13 +215,13 @@ class AndroidBasicTitleProgressBar extends \org\allbinary\graphics\canvas\transi
             $this->portion = $value;
             parent::addPortion_3($value, $text, $index);
             $this->midletActivity->runOnUiThread_1($this->titleProgressDialogPortionSetProgressRunnable);
-        } catch (\Throwable $jxN89999) {
-            $jcN89999 = \JR::caught($jxN89999);
-            if (($jcN89999 instanceof \java\lang\Exception)) {
-                $e = $jcN89999;
+        } catch (\Throwable $jxN90381) {
+            $jcN90381 = \JR::caught($jxN90381);
+            if (($jcN90381 instanceof \java\lang\Exception)) {
+                $e = $jcN90381;
             $this->logUtil->put_4($this->commonStrings->EXCEPTION, $this, $this->ADD_PORTION, $e);
             } else {
-                throw $jxN89999;
+                throw $jxN90381;
             }
         }
     }
@@ -230,13 +230,13 @@ class AndroidBasicTitleProgressBar extends \org\allbinary\graphics\canvas\transi
             $this->portion = $value;
             parent::addNormalPortion_2($value, $text);
             $this->midletActivity->runOnUiThread_1($this->titleProgressDialogPortionSetProgressRunnable);
-        } catch (\Throwable $jxN90302) {
-            $jcN90302 = \JR::caught($jxN90302);
-            if (($jcN90302 instanceof \java\lang\Exception)) {
-                $e = $jcN90302;
+        } catch (\Throwable $jxN90684) {
+            $jcN90684 = \JR::caught($jxN90684);
+            if (($jcN90684 instanceof \java\lang\Exception)) {
+                $e = $jcN90684;
             $this->logUtil->put_4($this->commonStrings->EXCEPTION, $this, $this->ADD_PORTION, $e);
             } else {
-                throw $jxN90302;
+                throw $jxN90684;
             }
         }
     }
@@ -244,13 +244,13 @@ class AndroidBasicTitleProgressBar extends \org\allbinary\graphics\canvas\transi
         try {
             parent::setValue_1($value);
             $this->midletActivity->runOnUiThread_1($this->titleProgressDialogSetProgressRunnable);
-        } catch (\Throwable $jxN90584) {
-            $jcN90584 = \JR::caught($jxN90584);
-            if (($jcN90584 instanceof \java\lang\Exception)) {
-                $e = $jcN90584;
+        } catch (\Throwable $jxN90966) {
+            $jcN90966 = \JR::caught($jxN90966);
+            if (($jcN90966 instanceof \java\lang\Exception)) {
+                $e = $jcN90966;
             $this->logUtil->put_4($this->commonStrings->EXCEPTION, $this, 'setValue', $e);
             } else {
-                throw $jxN90584;
+                throw $jxN90966;
             }
         }
     }
@@ -310,13 +310,13 @@ class AndroidBasicTitleProgressBar extends \org\allbinary\graphics\canvas\transi
         try {
             $this->animation->paintXY_3($graphics, 0, 20);
             parent::paint2_1($graphics);
-        } catch (\Throwable $jxN92816) {
-            $jcN92816 = \JR::caught($jxN92816);
-            if (($jcN92816 instanceof \java\lang\Exception)) {
-                $e = $jcN92816;
+        } catch (\Throwable $jxN93198) {
+            $jcN93198 = \JR::caught($jxN93198);
+            if (($jcN93198 instanceof \java\lang\Exception)) {
+                $e = $jcN93198;
             $this->logUtil->put_4($this->commonStrings->EXCEPTION, $this, $this->canvasStrings->PAINT, $e);
             } else {
-                throw $jxN92816;
+                throw $jxN93198;
             }
         }
     }

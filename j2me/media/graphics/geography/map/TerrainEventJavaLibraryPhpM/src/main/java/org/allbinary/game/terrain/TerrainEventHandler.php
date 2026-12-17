@@ -54,13 +54,13 @@ class TerrainEventHandler extends \org\allbinary\logic\util\event\handler\BasicE
             try {
                 $terrainEventListener = $this->list->get_1($index);
                 $terrainEventListener->onTerrainEvent_1($eventObject);
-            } catch (\Throwable $jxN69435) {
-                $jcN69435 = \JR::caught($jxN69435);
-                if (($jcN69435 instanceof \java\lang\Exception)) {
-                    $e = $jcN69435;
+            } catch (\Throwable $jxN69514) {
+                $jcN69514 = \JR::caught($jxN69514);
+                if (($jcN69514 instanceof \java\lang\Exception)) {
+                    $e = $jcN69514;
                 $this->logUtil->put_4($this->commonStrings->EXCEPTION, $this, \org\allbinary\logic\util\event\EventStrings::getInstance_0()->FIRE_EVENT, $e);
                 } else {
-                    throw $jxN69435;
+                    throw $jxN69514;
                 }
             }
         }

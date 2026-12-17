@@ -35,13 +35,13 @@ class DomDocumentHelper extends \java\lang\Object_ {
             $builder = $factory->newDocumentBuilder_0();
             $document = $builder->newDocument_0();
             return $document;
-        } catch (\Throwable $jxN68837) {
-            $jcN68837 = \JR::caught($jxN68837);
-            if (($jcN68837 instanceof \java\lang\Exception)) {
-                $e = $jcN68837;
+        } catch (\Throwable $jxN69988) {
+            $jcN69988 = \JR::caught($jxN69988);
+            if (($jcN69988 instanceof \java\lang\Exception)) {
+                $e = $jcN69988;
             return null;
             } else {
-                throw $jxN68837;
+                throw $jxN69988;
             }
         }
     }
@@ -51,13 +51,13 @@ class DomDocumentHelper extends \java\lang\Object_ {
             $builder = $factory->newDocumentBuilder_0();
             $document = $builder->parse_1($inputStream);
             return $document;
-        } catch (\Throwable $jxN69062) {
-            $jcN69062 = \JR::caught($jxN69062);
-            if (($jcN69062 instanceof \java\lang\Exception)) {
-                $e = $jcN69062;
+        } catch (\Throwable $jxN70213) {
+            $jcN70213 = \JR::caught($jxN70213);
+            if (($jcN70213 instanceof \java\lang\Exception)) {
+                $e = $jcN70213;
             throw \JR::t($e);
             } else {
-                throw $jxN69062;
+                throw $jxN70213;
             }
         }
     }
@@ -67,13 +67,13 @@ class DomDocumentHelper extends \java\lang\Object_ {
             $builder = $factory->newDocumentBuilder_0();
             $document = $builder->parse_1((new \java\io\StringBufferInputStream())->jinit_StringBufferInputStream_1($xmlString));
             return $document;
-        } catch (\Throwable $jxN69338) {
-            $jcN69338 = \JR::caught($jxN69338);
-            if (($jcN69338 instanceof \java\lang\Exception)) {
-                $e = $jcN69338;
+        } catch (\Throwable $jxN70489) {
+            $jcN70489 = \JR::caught($jxN70489);
+            if (($jcN70489 instanceof \java\lang\Exception)) {
+                $e = $jcN70489;
             throw \JR::t($e);
             } else {
-                throw $jxN69338;
+                throw $jxN70489;
             }
         }
     }

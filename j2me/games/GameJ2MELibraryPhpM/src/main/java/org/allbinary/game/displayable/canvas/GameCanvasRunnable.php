@@ -33,14 +33,14 @@ class GameCanvasRunnable extends \org\allbinary\game\displayable\canvas\GameRunn
             $this->allBinaryGameCanvas->getLoopTimeHelperP_0()->setStartTime_1($this->gameTickTimeDelayHelper->setStartTime_0());
             $this->gameTickDisplayInfoSingleton->update_0();
             $this->allBinaryGameCanvas->processGame_0();
-        } catch (\Throwable $jxN81666) {
-            $jcN81666 = \JR::caught($jxN81666);
-            if (($jcN81666 instanceof \java\lang\Exception)) {
-                $e = $jcN81666;
+        } catch (\Throwable $jxN81886) {
+            $jcN81886 = \JR::caught($jxN81886);
+            if (($jcN81886 instanceof \java\lang\Exception)) {
+                $e = $jcN81886;
             $commonStrings = \org\allbinary\string\CommonStrings::getInstance_0();
             $this->logUtil->put_4($commonStrings->EXCEPTION, $this, $commonStrings->RUN, $e);
             } else {
-                throw $jxN81666;
+                throw $jxN81886;
             }
         }
     }

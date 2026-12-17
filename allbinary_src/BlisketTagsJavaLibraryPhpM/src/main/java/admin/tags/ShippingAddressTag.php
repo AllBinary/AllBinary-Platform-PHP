@@ -35,20 +35,20 @@ class ShippingAddressTag extends \admin\tags\TableTag {
             $method = $addressHelperClass->getMethod_2('set', null);
             $result = $method->invoke_2($anyType, null);
             return $result;
-        } catch (\Throwable $jxN70022) {
-            $jcN70022 = \JR::caught($jxN70022);
-            if (($jcN70022 instanceof \org\allbinary\logic\system\security\licensing\LicensingException)) {
-                $e = $jcN70022;
+        } catch (\Throwable $jxN70077) {
+            $jcN70077 = \JR::caught($jxN70077);
+            if (($jcN70077 instanceof \org\allbinary\logic\system\security\licensing\LicensingException)) {
+                $e = $jcN70077;
             throw \JR::t($e);
-            } else if (($jcN70022 instanceof \java\lang\Exception)) {
-                $e = $jcN70022;
+            } else if (($jcN70077 instanceof \java\lang\Exception)) {
+                $e = $jcN70077;
             $error = 'Failed to set Shipping Address';
             if (\JV::contains_1(\org\allbinary\logic\communication\log\config\type\LogConfigTypes::$LOGGING, \org\allbinary\logic\communication\log\config\type\LogConfigTypeFactory::getInstance_0()->SQLTAGSERROR)) {
                 $this->logUtil->put_4($this->commonStrings->EXCEPTION, $this, 'set()', $e);
             }
             return $error;
             } else {
-                throw $jxN70022;
+                throw $jxN70077;
             }
         }
     }
@@ -59,20 +59,20 @@ class ShippingAddressTag extends \admin\tags\TableTag {
             $method = $addressHelperClass->getMethod_2('setToBillingAddress', null);
             $result = $method->invoke_2($anyType, null);
             return $result;
-        } catch (\Throwable $jxN70560) {
-            $jcN70560 = \JR::caught($jxN70560);
-            if (($jcN70560 instanceof \org\allbinary\logic\system\security\licensing\LicensingException)) {
-                $e = $jcN70560;
+        } catch (\Throwable $jxN70615) {
+            $jcN70615 = \JR::caught($jxN70615);
+            if (($jcN70615 instanceof \org\allbinary\logic\system\security\licensing\LicensingException)) {
+                $e = $jcN70615;
             throw \JR::t($e);
-            } else if (($jcN70560 instanceof \java\lang\Exception)) {
-                $e = $jcN70560;
+            } else if (($jcN70615 instanceof \java\lang\Exception)) {
+                $e = $jcN70615;
             $error = 'Failed Setting Shipping address to Billing Address';
             if (\JV::contains_1(\org\allbinary\logic\communication\log\config\type\LogConfigTypes::$LOGGING, \org\allbinary\logic\communication\log\config\type\LogConfigTypeFactory::getInstance_0()->SQLTAGSERROR)) {
                 $this->logUtil->put_4($this->commonStrings->EXCEPTION, $this, 'setShippingAddressToBillingAddress()', $e);
             }
             return $error;
             } else {
-                throw $jxN70560;
+                throw $jxN70615;
             }
         }
     }
@@ -91,18 +91,18 @@ class ShippingAddressTag extends \admin\tags\TableTag {
                 }
             }
             return static::$SKIP_BODY;
-        } catch (\Throwable $jxN71098) {
-            $jcN71098 = \JR::caught($jxN71098);
-            if (($jcN71098 instanceof \org\allbinary\logic\system\security\licensing\LicensingException)) {
-                $e = $jcN71098;
+        } catch (\Throwable $jxN71153) {
+            $jcN71153 = \JR::caught($jxN71153);
+            if (($jcN71153 instanceof \org\allbinary\logic\system\security\licensing\LicensingException)) {
+                $e = $jcN71153;
             \org\allbinary\logic\communication\http\request\AbResponseHandler::sendJspTagLicensingRedirect_2($this->pageContext, $e);
             return static::$SKIP_BODY;
-            } else if (($jcN71098 instanceof \java\lang\Exception)) {
-                $e = $jcN71098;
+            } else if (($jcN71153 instanceof \java\lang\Exception)) {
+                $e = $jcN71153;
             \org\allbinary\logic\communication\http\request\AbResponseHandler::sendJspTagRedirect_2($this->pageContext, $e);
             return static::$SKIP_BODY;
             } else {
-                throw $jxN71098;
+                throw $jxN71153;
             }
         }
     }

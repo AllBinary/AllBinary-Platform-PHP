@@ -215,14 +215,14 @@ class GeographicMapCellHistory extends \java\lang\Object_ implements \org\allbin
                     $this->paintNotVisitedRelativeToPoint_3($graphics, $geographicMapInterface->getAllBinaryTiledLayer_0(), $geographicMapCellPosition->getPoint_0());
                 }
             }
-        } catch (\Throwable $jxN78098) {
-            $jcN78098 = \JR::caught($jxN78098);
-            if (($jcN78098 instanceof \java\lang\Exception)) {
-                $e = $jcN78098;
+        } catch (\Throwable $jxN78166) {
+            $jcN78166 = \JR::caught($jxN78166);
+            if (($jcN78166 instanceof \java\lang\Exception)) {
+                $e = $jcN78166;
             $commonStrings = \org\allbinary\string\CommonStrings::getInstance_0();
             $this->logUtil->put_4($commonStrings->EXCEPTION, $this, 'paintNotVisited', $e);
             } else {
-                throw $jxN78098;
+                throw $jxN78166;
             }
         }
     }

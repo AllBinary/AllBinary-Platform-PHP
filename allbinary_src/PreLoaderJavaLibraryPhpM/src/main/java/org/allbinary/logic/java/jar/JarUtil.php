@@ -49,14 +49,14 @@ class JarUtil extends \java\lang\Object_ {
                     break;
                 }
             }
-        } catch (\Throwable $jxN67099) {
-            $jcN67099 = \JR::caught($jxN67099);
-            if (($jcN67099 instanceof \java\io\IOException)) {
-                $ex = $jcN67099;
+        } catch (\Throwable $jxN67112) {
+            $jcN67112 = \JR::caught($jxN67112);
+            if (($jcN67112 instanceof \java\io\IOException)) {
+                $ex = $jcN67112;
             \java\lang\System::$err->println_1($ex);
             $ex->printStackTrace_0();
             } else {
-                throw $jxN67099;
+                throw $jxN67112;
             }
         }
     }

@@ -44,17 +44,17 @@ class OrderItemsRequestHelper extends \admin\taghelpers\TagHelper {
                 $this->logUtil->putF_3($success, $this, 'setOrderStatus(newStatus)');
             }
             return $success;
-        } catch (\Throwable $jxN69831) {
-            $jcN69831 = \JR::caught($jxN69831);
-            if (($jcN69831 instanceof \java\lang\Exception)) {
-                $e = $jcN69831;
+        } catch (\Throwable $jxN69863) {
+            $jcN69863 = \JR::caught($jxN69863);
+            if (($jcN69863 instanceof \java\lang\Exception)) {
+                $e = $jcN69863;
             $error = 'Failed to view order table';
             if (\JV::contains_1(\org\allbinary\logic\communication\log\config\type\LogConfigTypes::$LOGGING, \org\allbinary\logic\communication\log\config\type\LogConfigTypeFactory::getInstance_0()->SQLTAGSERROR)) {
                 $this->logUtil->put_4($this->commonStrings->EXCEPTION, $this, 'setOrderStatus(newStatus)', $e);
             }
             return $error;
             } else {
-                throw $jxN69831;
+                throw $jxN69863;
             }
         }
     }
@@ -66,17 +66,17 @@ class OrderItemsRequestHelper extends \admin\taghelpers\TagHelper {
                 $this->logUtil->putF_3($success, $this, 'setOrderStatus(newStatus)');
             }
             return $success;
-        } catch (\Throwable $jxN70357) {
-            $jcN70357 = \JR::caught($jxN70357);
-            if (($jcN70357 instanceof \java\lang\Exception)) {
-                $e = $jcN70357;
+        } catch (\Throwable $jxN70389) {
+            $jcN70389 = \JR::caught($jxN70389);
+            if (($jcN70389 instanceof \java\lang\Exception)) {
+                $e = $jcN70389;
             $error = 'Failed to view order table';
             if (\JV::contains_1(\org\allbinary\logic\communication\log\config\type\LogConfigTypes::$LOGGING, \org\allbinary\logic\communication\log\config\type\LogConfigTypeFactory::getInstance_0()->SQLTAGSERROR)) {
                 $this->logUtil->put_4($this->commonStrings->EXCEPTION, $this, 'setOrderStatus(newStatus)', $e);
             }
             return $error;
             } else {
-                throw $jxN70357;
+                throw $jxN70389;
             }
         }
     }

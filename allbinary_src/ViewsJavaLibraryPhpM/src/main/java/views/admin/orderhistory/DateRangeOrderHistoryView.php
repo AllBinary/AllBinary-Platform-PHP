@@ -80,16 +80,16 @@ class DateRangeOrderHistoryView extends \views\business\context\modules\storefro
         try {
             $this->addDomNodeInterfaces_0();
             return parent::view_0();
-        } catch (\Throwable $jxN76482) {
-            $jcN76482 = \JR::caught($jxN76482);
-            if (($jcN76482 instanceof \java\lang\Exception)) {
-                $e = $jcN76482;
+        } catch (\Throwable $jxN77689) {
+            $jcN77689 = \JR::caught($jxN77689);
+            if (($jcN77689 instanceof \java\lang\Exception)) {
+                $e = $jcN77689;
             if (\JV::contains_1(\org\allbinary\logic\communication\log\config\type\LogConfigTypes::$LOGGING, \org\allbinary\logic\communication\log\config\type\LogConfigTypeFactory::getInstance_0()->TAGHELPERERROR)) {
                 $this->logUtil->put_4($this->commonStrings->EXCEPTION, $this, 'view()', $e);
             }
             throw \JR::t($e);
             } else {
-                throw $jxN76482;
+                throw $jxN77689;
             }
         }
     }
@@ -172,16 +172,16 @@ class DateRangeOrderHistoryView extends \views\business\context\modules\storefro
             $node->appendChild_1(\org\allbinary\data\tree\dom\ModDomHelper::createNameValueNodes_3($document, \org\allbinary\business\user\commerce\inventory\order\OrderHistoryData::$SHIPPEDNAME, \org\allbinary\business\user\commerce\inventory\order\OrderHistoryData::$SHIPPED));
             $node->appendChild_1(\org\allbinary\data\tree\dom\ModDomHelper::createNameValueNodes_3($document, \org\allbinary\globals\GLOBALS2::$VIEWNAME, \org\allbinary\globals\GLOBALS2::$VIEW));
             return $node;
-        } catch (\Throwable $jxN76730) {
-            $jcN76730 = \JR::caught($jxN76730);
-            if (($jcN76730 instanceof \java\lang\Exception)) {
-                $e = $jcN76730;
+        } catch (\Throwable $jxN77937) {
+            $jcN77937 = \JR::caught($jxN77937);
+            if (($jcN77937 instanceof \java\lang\Exception)) {
+                $e = $jcN77937;
             if (\JV::contains_1(\org\allbinary\logic\communication\log\config\type\LogConfigTypes::$LOGGING, \org\allbinary\logic\communication\log\config\type\LogConfigTypeFactory::getInstance_0()->XSLLOGGINGERROR)) {
                 $this->logUtil->put_4($this->commonStrings->FAILURE, $this, 'toXmlNode', $e);
             }
             return null;
             } else {
-                throw $jxN76730;
+                throw $jxN77937;
             }
         }
     }
@@ -239,16 +239,16 @@ class DateRangeOrderHistoryView extends \views\business\context\modules\storefro
                 $this->logUtil->putF_3($stringBuffer->toString_0(), $this, $this->commonStrings->IS_VALID);
             }
             return $isValid;
-        } catch (\Throwable $jxN80311) {
-            $jcN80311 = \JR::caught($jxN80311);
-            if (($jcN80311 instanceof \java\lang\Exception)) {
-                $e = $jcN80311;
+        } catch (\Throwable $jxN81518) {
+            $jcN81518 = \JR::caught($jxN81518);
+            if (($jcN81518 instanceof \java\lang\Exception)) {
+                $e = $jcN81518;
             if (\JV::contains_1(\org\allbinary\logic\communication\log\config\type\LogConfigTypes::$LOGGING, \org\allbinary\logic\communication\log\config\type\LogConfigTypeFactory::getInstance_0()->VIEW)) {
                 $this->logUtil->put_4('Exception in validation', $this, $this->commonStrings->IS_VALID, $e);
             }
             return false;
             } else {
-                throw $jxN80311;
+                throw $jxN81518;
             }
         }
     }
@@ -271,16 +271,16 @@ class DateRangeOrderHistoryView extends \views\business\context\modules\storefro
                 $result->append_1('Invalid From Date');
             }
             return $result->toString_0();
-        } catch (\Throwable $jxN82997) {
-            $jcN82997 = \JR::caught($jxN82997);
-            if (($jcN82997 instanceof \java\lang\Exception)) {
-                $e = $jcN82997;
+        } catch (\Throwable $jxN84204) {
+            $jcN84204 = \JR::caught($jxN84204);
+            if (($jcN84204 instanceof \java\lang\Exception)) {
+                $e = $jcN84204;
             if (\JV::contains_1(\org\allbinary\logic\communication\log\config\type\LogConfigTypes::$LOGGING, \org\allbinary\logic\communication\log\config\type\LogConfigTypeFactory::getInstance_0()->VIEWERROR)) {
                 $this->logUtil->put_4('Failed to generate validation error info', $this, 'validationInfo()', $e);
             }
             return 'Error Getting Validation Info';
             } else {
-                throw $jxN82997;
+                throw $jxN84204;
             }
         }
     }

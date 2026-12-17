@@ -57,14 +57,14 @@ class GuiLog extends \java\lang\Object_ {
             $this->showDialog_1($data);
             \java\lang\System::$out->println_1($data);
             return $data;
-        } catch (\Throwable $jxN68887) {
-            $jcN68887 = \JR::caught($jxN68887);
-            if (($jcN68887 instanceof \java\lang\Exception)) {
-                $e = $jcN68887;
+        } catch (\Throwable $jxN68912) {
+            $jcN68912 = \JR::caught($jxN68912);
+            if (($jcN68912 instanceof \java\lang\Exception)) {
+                $e = $jcN68912;
             \org\allbinary\logic\communication\log\PreLogUtil::putOE_4($this->commonStrings->EXCEPTION, $this, 'put', $e);
             return 'Logging Error';
             } else {
-                throw $jxN68887;
+                throw $jxN68912;
             }
         }
     }
@@ -77,14 +77,14 @@ class GuiLog extends \java\lang\Object_ {
             $this->showDialog_1($data);
             \java\lang\System::$out->println_1($data);
             return $data;
-        } catch (\Throwable $jxN69408) {
-            $jcN69408 = \JR::caught($jxN69408);
-            if (($jcN69408 instanceof \java\lang\Exception)) {
-                $e = $jcN69408;
+        } catch (\Throwable $jxN69433) {
+            $jcN69433 = \JR::caught($jxN69433);
+            if (($jcN69433 instanceof \java\lang\Exception)) {
+                $e = $jcN69433;
             \org\allbinary\logic\communication\log\PreLogUtil::putOE_4($this->commonStrings->EXCEPTION, $this, 'put', $e);
             return 'Logging Error';
             } else {
-                throw $jxN69408;
+                throw $jxN69433;
             }
         }
     }

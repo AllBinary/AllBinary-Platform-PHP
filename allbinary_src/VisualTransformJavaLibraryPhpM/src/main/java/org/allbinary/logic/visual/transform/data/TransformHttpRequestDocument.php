@@ -39,16 +39,16 @@ class TransformHttpRequestDocument extends \java\lang\Object_ implements \org\al
             if (\JV::contains_1(\org\allbinary\logic\communication\log\config\type\LogConfigTypes::$LOGGING, \org\allbinary\logic\communication\log\config\type\LogConfigTypeFactory::getInstance_0()->SQLTAGSERROR)) {
                 $this->logUtil->putF_3($this->log_0(), $this, $this->commonStrings->CONSTRUCTOR);
             }
-        } catch (\Throwable $jxN70886) {
-            $jcN70886 = \JR::caught($jxN70886);
-            if (($jcN70886 instanceof \java\lang\Exception)) {
-                $e = $jcN70886;
+        } catch (\Throwable $jxN72056) {
+            $jcN72056 = \JR::caught($jxN72056);
+            if (($jcN72056 instanceof \java\lang\Exception)) {
+                $e = $jcN72056;
             if (\JV::contains_1(\org\allbinary\logic\communication\log\config\type\LogConfigTypes::$LOGGING, \org\allbinary\logic\communication\log\config\type\LogConfigTypeFactory::getInstance_0()->SQLTAGSERROR)) {
                 $this->logUtil->put_4($this->commonStrings->EXCEPTION, $this, $this->commonStrings->CONSTRUCTOR, $e);
             }
             throw \JR::t($e);
             } else {
-                throw $jxN70886;
+                throw $jxN72056;
             }
         }
         return $this;
@@ -66,16 +66,16 @@ class TransformHttpRequestDocument extends \java\lang\Object_ implements \org\al
             $languageTypeNode->appendChild_1($localTypeNode);
             $contentTypeNode->appendChild_1($languageTypeNode);
             $this->document->appendChild_1($contentTypeNode);
-        } catch (\Throwable $jxN71682) {
-            $jcN71682 = \JR::caught($jxN71682);
-            if (($jcN71682 instanceof \java\lang\Exception)) {
-                $e = $jcN71682;
+        } catch (\Throwable $jxN72852) {
+            $jcN72852 = \JR::caught($jxN72852);
+            if (($jcN72852 instanceof \java\lang\Exception)) {
+                $e = $jcN72852;
             if (\JV::contains_1(\org\allbinary\logic\communication\log\config\type\LogConfigTypes::$LOGGING, \org\allbinary\logic\communication\log\config\type\LogConfigTypeFactory::getInstance_0()->SQLTAGSERROR)) {
                 $this->logUtil->put_4($this->commonStrings->EXCEPTION, $this, $this->commonStrings->CONSTRUCTOR, $e);
             }
             throw \JR::t($e);
             } else {
-                throw $jxN71682;
+                throw $jxN72852;
             }
         }
         return $this;

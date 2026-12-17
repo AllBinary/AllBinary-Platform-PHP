@@ -43,7 +43,7 @@ class UnitWaypointBehavior2 extends \org\allbinary\game\layer\unit\UnitWaypointB
         $this->nextUnvisitedPathGeographicMapCellPosition = \org\allbinary\media\graphics\geography\map\SimpleGeographicMapCellPositionFactory::$NULL_GEOGRAPHIC_MAP_CELL_POSITION;
         $this->afterNextUnvisitedPathGeographicMapCellPosition = \org\allbinary\media\graphics\geography\map\SimpleGeographicMapCellPositionFactory::$NULL_GEOGRAPHIC_MAP_CELL_POSITION;
         $this->targetWithoutCachedPathLayerInterface = \org\allbinary\game\layer\special\CollidableDestroyableDamageableLayer::getNullInstance_0();
-        $this->buildingSteeringVisitor = (new \org\allbinary\game\layer\unit\UnitWaypointBehavior2_BuildingSteeringVisitor())->jinit_UnitWaypointBehavior2_BuildingSteeringVisitor_0();
+        $this->buildingSteeringVisitor = (new \org\allbinary\game\layer\unit\UnitWaypointBehavior2_BuildingSteeringVisitor())->jinit_UnitWaypointBehavior2_BuildingSteeringVisitor_0($this);
         return $this;
     }
     public function jinit_UnitWaypointBehavior2_2($ownerAdvancedRTSGameLayer, $fakeWaypoint) {
@@ -410,6 +410,7 @@ class UnitWaypointBehavior2 extends \org\allbinary\game\layer\unit\UnitWaypointB
 }
 
 class UnitWaypointBehavior2_BuildingSteeringVisitor extends \org\allbinary\game\layer\SteeringVisitor {
+    public $jouter = null;
     public $positionList = null;
     public static $jci_UnitWaypointBehavior2_BuildingSteeringVisitor = false;
 
@@ -425,7 +426,8 @@ class UnitWaypointBehavior2_BuildingSteeringVisitor extends \org\allbinary\game\
         return $this;
     }
 
-    public function jinit_UnitWaypointBehavior2_BuildingSteeringVisitor_0() {
+    public function jinit_UnitWaypointBehavior2_BuildingSteeringVisitor_0($jouter) {
+        $this->jouter = $jouter;
         $this->jinit_SteeringVisitor_0();
         $this->initFields_UnitWaypointBehavior2_BuildingSteeringVisitor();
         return $this;
@@ -445,15 +447,15 @@ class UnitWaypointBehavior2_BuildingSteeringVisitor extends \org\allbinary\game\
                     return \org\allbinary\logic\java\bool\BooleanFactory::getInstance_0()->FALSE;
                 }
                 return \org\allbinary\logic\NullUtil::getInstance_0()->NULL_OBJECT;
-            } catch (\Throwable $jxN93354) {
-                $jcN93354 = \JR::caught($jxN93354);
-                if (($jcN93354 instanceof \java\lang\Exception)) {
-                    $e = $jcN93354;
+            } catch (\Throwable $jxN93559) {
+                $jcN93559 = \JR::caught($jxN93559);
+                if (($jcN93559 instanceof \java\lang\Exception)) {
+                    $e = $jcN93559;
                 $commonStrings = \org\allbinary\string\CommonStrings::getInstance_0();
                 $logUtil->put_4($commonStrings->EXCEPTION, $this, 'visit', $e);
                 return \org\allbinary\logic\NullUtil::getInstance_0()->NULL_OBJECT;
                 } else {
-                    throw $jxN93354;
+                    throw $jxN93559;
                 }
             }
         }

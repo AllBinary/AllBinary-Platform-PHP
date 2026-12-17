@@ -37,13 +37,13 @@ class SystemHardwareFactory extends \java\lang\Object_ {
                 $this->hardwareInterface = \org\allbinary\logic\system\hardware\HardwareFactory::getInstance_0()->getInstance_1($operatingSystemInterface);
             }
             $this->logUtil->putF_3('Found Hardware', $this, $this->commonStrings->CONSTRUCTOR);
-        } catch (\Throwable $jxN68503) {
-            $jcN68503 = \JR::caught($jxN68503);
-            if (($jcN68503 instanceof \java\lang\Exception)) {
-                $e = $jcN68503;
+        } catch (\Throwable $jxN68529) {
+            $jcN68529 = \JR::caught($jxN68529);
+            if (($jcN68529 instanceof \java\lang\Exception)) {
+                $e = $jcN68529;
             $this->logUtil->put_4($this->commonStrings->EXCEPTION, $this, $this->commonStrings->CONSTRUCTOR, $e);
             } else {
-                throw $jxN68503;
+                throw $jxN68529;
             }
         }
         return $this->hardwareInterface;

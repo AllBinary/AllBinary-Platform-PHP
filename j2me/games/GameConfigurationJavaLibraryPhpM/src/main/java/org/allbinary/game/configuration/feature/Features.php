@@ -87,13 +87,13 @@ class Features extends \java\lang\Object_ {
             $this->addDefault_1($touchFeatureFactory->TOUCH_ENABLED);
             $this->addDefault_1(\org\allbinary\game\configuration\feature\MainFeatureFactory::getInstance_0()->FULL_SCREEN);
             $this->addDefault_1(\org\allbinary\game\configuration\feature\MainFeatureFactory::getInstance_0()->LOAD_ONDEMAND);
-        } catch (\Throwable $jxN71028) {
-            $jcN71028 = \JR::caught($jxN71028);
-            if (($jcN71028 instanceof \java\lang\Exception)) {
-                $e = $jcN71028;
+        } catch (\Throwable $jxN71074) {
+            $jcN71074 = \JR::caught($jxN71074);
+            if (($jcN71074 instanceof \java\lang\Exception)) {
+                $e = $jcN71074;
             \org\allbinary\logic\communication\log\PreLogUtil::putOE_4($this->commonStrings->EXCEPTION, $this, $this->commonStrings->INIT, $e);
             } else {
-                throw $jxN71028;
+                throw $jxN71074;
             }
         }
     }

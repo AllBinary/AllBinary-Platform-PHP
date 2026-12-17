@@ -37,14 +37,14 @@ class BasicEventHandler extends \java\lang\Object_ implements \org\allbinary\log
                 $eventListenerInterface = $this->eventListenerInterfaceList->objectArray[$index];
                 $stringBuffer->append_1($LISTENER);
                 $stringBuffer->append_1(\org\allbinary\logic\string\StringUtil::getInstance_0()->toString_1($eventListenerInterface));
-            } catch (\Throwable $jxN68507) {
-                $jcN68507 = \JR::caught($jxN68507);
-                if (($jcN68507 instanceof \java\lang\Exception)) {
-                    $e = $jcN68507;
+            } catch (\Throwable $jxN68530) {
+                $jcN68530 = \JR::caught($jxN68530);
+                if (($jcN68530 instanceof \java\lang\Exception)) {
+                    $e = $jcN68530;
                 $commonStrings = \org\allbinary\string\CommonStrings::getInstance_0();
                 $this->logUtil->put_4($commonStrings->EXCEPTION, $this, $commonStrings->TOSTRING, $e);
                 } else {
-                    throw $jxN68507;
+                    throw $jxN68530;
                 }
             }
             $index = \JR::i32($index + 1);
@@ -77,14 +77,14 @@ class BasicEventHandler extends \java\lang\Object_ implements \org\allbinary\log
             try {
                 $eventListenerInterface = $this->eventListenerInterfaceList->objectArray[$index];
                 $this->process_2($eventObject, $eventListenerInterface);
-            } catch (\Throwable $jxN69492) {
-                $jcN69492 = \JR::caught($jxN69492);
-                if (($jcN69492 instanceof \java\lang\Exception)) {
-                    $e = $jcN69492;
+            } catch (\Throwable $jxN69515) {
+                $jcN69515 = \JR::caught($jxN69515);
+                if (($jcN69515 instanceof \java\lang\Exception)) {
+                    $e = $jcN69515;
                 $commonStrings = \org\allbinary\string\CommonStrings::getInstance_0();
                 $this->logUtil->put_4($commonStrings->EXCEPTION, $this, \org\allbinary\logic\util\event\EventStrings::getInstance_0()->FIRE_EVENT, $e);
                 } else {
-                    throw $jxN69492;
+                    throw $jxN69515;
                 }
             }
             $index = \JR::i32($index + 1);

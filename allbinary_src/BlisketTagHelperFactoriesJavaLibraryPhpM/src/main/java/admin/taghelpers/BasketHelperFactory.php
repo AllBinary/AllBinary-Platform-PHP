@@ -25,16 +25,16 @@ class BasketHelperFactory extends \admin\taghelpers\TagHelperFactory {
     public function getInstance_2($hashMap, $pageContext) {
         try {
             return (new \admin\taghelpers\BasketHelper())->jinit_BasketHelper_2($hashMap, $pageContext);
-        } catch (\Throwable $jxN69242) {
-            $jcN69242 = \JR::caught($jxN69242);
-            if (($jcN69242 instanceof \java\lang\Exception)) {
-                $e = $jcN69242;
+        } catch (\Throwable $jxN69272) {
+            $jcN69272 = \JR::caught($jxN69272);
+            if (($jcN69272 instanceof \java\lang\Exception)) {
+                $e = $jcN69272;
             if (\JV::contains_1(\org\allbinary\logic\communication\log\config\type\LogConfigTypes::$LOGGING, \org\allbinary\logic\communication\log\config\type\LogConfigTypeFactory::getInstance_0()->TAGHELPERFACTORYERROR)) {
                 $this->logUtil->put_4($this->commonStrings->EXCEPTION, $this, $this->commonStrings->GET_INSTANCE, $e);
             }
             return null;
             } else {
-                throw $jxN69242;
+                throw $jxN69272;
             }
         }
     }

@@ -75,16 +75,16 @@ class InitSql extends \java\lang\Object_ {
             \org\allbinary\logic\communication\log\PreLogUtil::put_3($stringBuffer->toString_0(), $this->INIT_SQL, 'createTable()');
             $this->executeSQLStatement_1($tableData);
             return true;
-        } catch (\Throwable $jxN75525) {
-            $jcN75525 = \JR::caught($jxN75525);
-            if (($jcN75525 instanceof \java\lang\Exception)) {
-                $e = $jcN75525;
+        } catch (\Throwable $jxN75634) {
+            $jcN75634 = \JR::caught($jxN75634);
+            if (($jcN75634 instanceof \java\lang\Exception)) {
+                $e = $jcN75634;
             if (\JV::contains_1(\org\allbinary\logic\communication\log\config\type\LogConfigTypes::$LOGGING, \org\allbinary\logic\communication\log\config\type\LogConfigTypeFactory::getInstance_0()->SQLLOGGINGERROR)) {
                 \org\allbinary\logic\communication\log\PreLogUtil::putOE_4($this->commonStrings->EXCEPTION, $this->INIT_SQL, 'createTable()', $e);
             }
             return false;
             } else {
-                throw $jxN75525;
+                throw $jxN75634;
             }
         }
     }
@@ -93,16 +93,16 @@ class InitSql extends \java\lang\Object_ {
         try {
             $this->executeSQLStatement_1($sqlStatement);
             return true;
-        } catch (\Throwable $jxN75997) {
-            $jcN75997 = \JR::caught($jxN75997);
-            if (($jcN75997 instanceof \java\lang\Exception)) {
-                $e = $jcN75997;
+        } catch (\Throwable $jxN76106) {
+            $jcN76106 = \JR::caught($jxN76106);
+            if (($jcN76106 instanceof \java\lang\Exception)) {
+                $e = $jcN76106;
             if (\JV::contains_1(\org\allbinary\logic\communication\log\config\type\LogConfigTypes::$LOGGING, \org\allbinary\logic\communication\log\config\type\LogConfigTypeFactory::getInstance_0()->SQLLOGGINGERROR)) {
                 \org\allbinary\logic\communication\log\PreLogUtil::putOE_4($this->commonStrings->EXCEPTION, $this->INIT_SQL, 'dropTables()', $e);
             }
             return false;
             } else {
-                throw $jxN75997;
+                throw $jxN76106;
             }
         }
     }
@@ -152,16 +152,16 @@ class InitSql extends \java\lang\Object_ {
                 \org\allbinary\logic\communication\log\PreLogUtil::put_3($this->NO_RESULTS_IN_RESULT_SET, $this->INIT_SQL, $this->METHOD_GET_ROW);
             }
             return null;
-        } catch (\Throwable $jxN76389) {
-            $jcN76389 = \JR::caught($jxN76389);
-            if (($jcN76389 instanceof \java\lang\Exception)) {
-                $e = $jcN76389;
+        } catch (\Throwable $jxN76498) {
+            $jcN76498 = \JR::caught($jxN76498);
+            if (($jcN76498 instanceof \java\lang\Exception)) {
+                $e = $jcN76498;
             if (\JV::contains_1(\org\allbinary\logic\communication\log\config\type\LogConfigTypes::$LOGGING, \org\allbinary\logic\communication\log\config\type\LogConfigTypeFactory::getInstance_0()->SQLLOGGINGERROR)) {
                 \org\allbinary\logic\communication\log\PreLogUtil::putOE_4((\JR::s($this->FAILED_SQL_STATEMENT) . \JR::str($stringBuffer)), $this->INIT_SQL, $this->METHOD_GET_ROW, $e);
             }
             return null;
             } else {
-                throw $jxN76389;
+                throw $jxN76498;
             }
         }
     }
@@ -200,15 +200,15 @@ class InitSql extends \java\lang\Object_ {
             if (\JV::contains_1(\org\allbinary\logic\communication\log\config\type\LogConfigTypes::$LOGGING, \org\allbinary\logic\communication\log\config\type\LogConfigTypeFactory::getInstance_0()->SQLLOGGING)) {
                 \org\allbinary\logic\communication\log\PreLogUtil::put_3((\JR::s($this->SUCCESS_SQL_STATEMENT) . \JR::s($sqlStatement)), $this->INIT_SQL, $this->METHOD_UPDATE_WHERE);
             }
-        } catch (\Throwable $jxN78276) {
-            $jcN78276 = \JR::caught($jxN78276);
-            if (($jcN78276 instanceof \java\lang\Exception)) {
-                $e = $jcN78276;
+        } catch (\Throwable $jxN78385) {
+            $jcN78385 = \JR::caught($jxN78385);
+            if (($jcN78385 instanceof \java\lang\Exception)) {
+                $e = $jcN78385;
             if (\JV::contains_1(\org\allbinary\logic\communication\log\config\type\LogConfigTypes::$LOGGING, \org\allbinary\logic\communication\log\config\type\LogConfigTypeFactory::getInstance_0()->SQLLOGGINGERROR)) {
                 \org\allbinary\logic\communication\log\PreLogUtil::putOE_4((\JR::s($this->FAILED_SQL_STATEMENT) . \JR::str($stringBuffer)), $this->INIT_SQL, $this->METHOD_UPDATE_WHERE, $e);
             }
             } else {
-                throw $jxN78276;
+                throw $jxN78385;
             }
         }
     }
@@ -233,15 +233,15 @@ class InitSql extends \java\lang\Object_ {
             if (\JV::contains_1(\org\allbinary\logic\communication\log\config\type\LogConfigTypes::$LOGGING, \org\allbinary\logic\communication\log\config\type\LogConfigTypeFactory::getInstance_0()->SQLLOGGING)) {
                 \org\allbinary\logic\communication\log\PreLogUtil::put_3((\JR::s($this->SUCCESS_SQL_STATEMENT) . \JR::s($sqlStatement)), $this->INIT_SQL, $this->INSERT);
             }
-        } catch (\Throwable $jxN79734) {
-            $jcN79734 = \JR::caught($jxN79734);
-            if (($jcN79734 instanceof \java\lang\Exception)) {
-                $e = $jcN79734;
+        } catch (\Throwable $jxN79843) {
+            $jcN79843 = \JR::caught($jxN79843);
+            if (($jcN79843 instanceof \java\lang\Exception)) {
+                $e = $jcN79843;
             if (\JV::contains_1(\org\allbinary\logic\communication\log\config\type\LogConfigTypes::$LOGGING, \org\allbinary\logic\communication\log\config\type\LogConfigTypeFactory::getInstance_0()->SQLLOGGINGERROR)) {
                 \org\allbinary\logic\communication\log\PreLogUtil::putOE_4((\JR::s($this->FAILED_SQL_STATEMENT) . \JR::s($stringBuffer->toString_0())), $this->INIT_SQL, $this->INSERT, $e);
             }
             } else {
-                throw $jxN79734;
+                throw $jxN79843;
             }
         }
     }
@@ -262,22 +262,22 @@ class InitSql extends \java\lang\Object_ {
             $rset = $stmt->getResultSet_0();
             $stmt->close_0();
             return $rset;
-        } catch (\Throwable $jxN80772) {
-            $jcN80772 = \JR::caught($jxN80772);
-            if (($jcN80772 instanceof \java\sql\SQLException)) {
-                $e = $jcN80772;
+        } catch (\Throwable $jxN80881) {
+            $jcN80881 = \JR::caught($jxN80881);
+            if (($jcN80881 instanceof \java\sql\SQLException)) {
+                $e = $jcN80881;
             if (\JV::contains_1(\org\allbinary\logic\communication\log\config\type\LogConfigTypes::$LOGGING, \org\allbinary\logic\communication\log\config\type\LogConfigTypeFactory::getInstance_0()->SQLLOGGINGERROR)) {
                 \org\allbinary\logic\communication\log\PreLogUtil::putOE_4($this->commonStrings->EXCEPTION, $this->INIT_SQL, 'executeSQLStatement()', $e);
             }
             throw \JR::t($e);
-            } else if (($jcN80772 instanceof \java\lang\Exception)) {
-                $e = $jcN80772;
+            } else if (($jcN80881 instanceof \java\lang\Exception)) {
+                $e = $jcN80881;
             if (\JV::contains_1(\org\allbinary\logic\communication\log\config\type\LogConfigTypes::$LOGGING, \org\allbinary\logic\communication\log\config\type\LogConfigTypeFactory::getInstance_0()->SQLLOGGINGERROR)) {
                 \org\allbinary\logic\communication\log\PreLogUtil::putOE_4($this->commonStrings->EXCEPTION, $this->INIT_SQL, 'executeSQLStatement()', $e);
             }
             throw \JR::t($e);
             } else {
-                throw $jxN80772;
+                throw $jxN80881;
             }
         }
     }
@@ -288,14 +288,14 @@ class InitSql extends \java\lang\Object_ {
             } else {
                 $this->conn = \java\sql\DriverManager::getConnection_1($this->databaseConnectionInfoInterface->getUrl_0());
             }
-        } catch (\Throwable $jxN81385) {
-            $jcN81385 = \JR::caught($jxN81385);
-            if (($jcN81385 instanceof \java\sql\SQLException)) {
-                $se = $jcN81385;
+        } catch (\Throwable $jxN81494) {
+            $jcN81494 = \JR::caught($jxN81494);
+            if (($jcN81494 instanceof \java\sql\SQLException)) {
+                $se = $jcN81494;
             \org\allbinary\logic\communication\log\PreLogUtil::putOE_4($this->commonStrings->EXCEPTION, $this->INIT_SQL, 'createConnection()', $se);
             throw \JR::t($se);
             } else {
-                throw $jxN81385;
+                throw $jxN81494;
             }
         }
     }
@@ -305,32 +305,32 @@ class InitSql extends \java\lang\Object_ {
                 $jdbcDriver = $this->databaseConnectionInfoInterface->getJdbcDriver_0();
                 \org\allbinary\logic\communication\log\PreLogUtil::put_3((new \org\allbinary\logic\string\StringMaker())->jinit_StringMaker_0()->append_1('Loading DbConnnectionInfo: ')->append_1(\JR::getClass($this->databaseConnectionInfoInterface)->getName_0())->append_1(' Driver: ')->append_1($jdbcDriver)->toString_0(), $this->INIT_SQL, 'initialize()');
                 \java\lang\Class_::forName_1($jdbcDriver)->newInstance_0();
-            } catch (\Throwable $jxN81722) {
-                $jcN81722 = \JR::caught($jxN81722);
-                if (($jcN81722 instanceof \java\lang\Exception)) {
-                    $e = $jcN81722;
+            } catch (\Throwable $jxN81831) {
+                $jcN81831 = \JR::caught($jxN81831);
+                if (($jcN81831 instanceof \java\lang\Exception)) {
+                    $e = $jcN81831;
                 if (\JV::contains_1(\org\allbinary\logic\communication\log\config\type\LogConfigTypes::$LOGGING, \org\allbinary\logic\communication\log\config\type\LogConfigTypeFactory::getInstance_0()->SQLLOGGINGERROR)) {
                     \org\allbinary\logic\communication\log\PreLogUtil::putOE_4(('LoadDriver Failed: ' . \JR::s($this->databaseConnectionInfoInterface->getJdbcDriver_0())), $this->INIT_SQL, 'initialize()', $e);
                 }
                 throw \JR::t($e);
                 } else {
-                    throw $jxN81722;
+                    throw $jxN81831;
                 }
             }
             if ((($this->userid === null) && ($this->password === null))) {
                 $this->useridAndPassword = true;
             }
             $this->createConnection_0();
-        } catch (\Throwable $jxN81714) {
-            $jcN81714 = \JR::caught($jxN81714);
-            if (($jcN81714 instanceof \java\lang\Exception)) {
-                $se = $jcN81714;
+        } catch (\Throwable $jxN81823) {
+            $jcN81823 = \JR::caught($jxN81823);
+            if (($jcN81823 instanceof \java\lang\Exception)) {
+                $se = $jcN81823;
             if (\JV::contains_1(\org\allbinary\logic\communication\log\config\type\LogConfigTypes::$LOGGING, \org\allbinary\logic\communication\log\config\type\LogConfigTypeFactory::getInstance_0()->SQLLOGGINGERROR)) {
                 \org\allbinary\logic\communication\log\PreLogUtil::putOE_4($this->commonStrings->EXCEPTION, $this->INIT_SQL, 'initialize()', $se);
             }
             throw \JR::t($se);
             } else {
-                throw $jxN81714;
+                throw $jxN81823;
             }
         }
     }

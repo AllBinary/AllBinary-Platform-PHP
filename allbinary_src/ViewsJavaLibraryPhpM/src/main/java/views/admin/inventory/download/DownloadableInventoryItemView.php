@@ -56,16 +56,16 @@ class DownloadableInventoryItemView extends \views\business\context\modules\stor
         try {
             $this->addDomNodeInterfaces_0();
             return parent::view_0();
-        } catch (\Throwable $jxN77160) {
-            $jcN77160 = \JR::caught($jxN77160);
-            if (($jcN77160 instanceof \java\lang\Exception)) {
-                $e = $jcN77160;
+        } catch (\Throwable $jxN77344) {
+            $jcN77344 = \JR::caught($jxN77344);
+            if (($jcN77344 instanceof \java\lang\Exception)) {
+                $e = $jcN77344;
             if (\JV::contains_1(\org\allbinary\logic\communication\log\config\type\LogConfigTypes::$LOGGING, \org\allbinary\logic\communication\log\config\type\LogConfigTypeFactory::getInstance_0()->VIEWERROR)) {
                 $this->logUtil->put_4($this->commonStrings->EXCEPTION, $this, 'view()', $e);
             }
             throw \JR::t($e);
             } else {
-                throw $jxN77160;
+                throw $jxN77344;
             }
         }
     }

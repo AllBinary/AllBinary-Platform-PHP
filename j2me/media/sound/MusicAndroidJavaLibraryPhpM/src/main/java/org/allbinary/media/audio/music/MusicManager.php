@@ -108,17 +108,17 @@ class MusicManager extends \java\lang\Object_ {
             $this->currentIntent->putExtra_2($this->musicStrings->LEFT_VOLUME, $this->leftVolume);
             $this->currentIntent->putExtra_2($this->musicStrings->RIGHT_VOLUME, $this->rightVolume);
             $this->resourceUtil->getContext_0()->startService_1($this->currentIntent);
-        } catch (\Throwable $jxN71697) {
-            $jcN71697 = \JR::caught($jxN71697);
-            if (($jcN71697 instanceof \java\lang\Exception)) {
-                $e = $jcN71697;
+        } catch (\Throwable $jxN73247) {
+            $jcN73247 = \JR::caught($jxN73247);
+            if (($jcN73247 instanceof \java\lang\Exception)) {
+                $e = $jcN73247;
             $resource = \org\allbinary\logic\string\StringUtil::getInstance_0()->EMPTY_STRING;
             if (($this->currentSongSound !== null)) {
                 $resource = $this->currentSongSound->getResource_0();
             }
             \org\allbinary\logic\communication\log\PreLogUtil::putOE_4((\JR::s($this->commonStrings->EXCEPTION_LABEL) . \JR::s($resource)), $this, $this->commonStrings->PROCESS, $e);
             } else {
-                throw $jxN71697;
+                throw $jxN73247;
             }
         }
     }

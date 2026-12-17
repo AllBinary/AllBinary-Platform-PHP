@@ -40,16 +40,16 @@ class EditThemeValidationView extends \views\business\context\modules\storefront
             }
             $this->getTransformInfoInterface_0()->setData_1($documentString);
             return $isValid;
-        } catch (\Throwable $jxN71125) {
-            $jcN71125 = \JR::caught($jxN71125);
-            if (($jcN71125 instanceof \java\lang\Exception)) {
-                $e = $jcN71125;
+        } catch (\Throwable $jxN72313) {
+            $jcN72313 = \JR::caught($jxN72313);
+            if (($jcN72313 instanceof \java\lang\Exception)) {
+                $e = $jcN72313;
             if (\JV::contains_1(\org\allbinary\logic\communication\log\config\type\LogConfigTypes::$LOGGING, \org\allbinary\logic\communication\log\config\type\LogConfigTypeFactory::getInstance_0()->VIEWERROR)) {
                 $this->logUtil->put_4('Failed to validate', $this, $this->commonStrings->IS_VALID, $e);
             }
             return false;
             } else {
-                throw $jxN71125;
+                throw $jxN72313;
             }
         }
     }
@@ -58,16 +58,16 @@ class EditThemeValidationView extends \views\business\context\modules\storefront
             $stringBuffer = (new \org\allbinary\logic\string\StringMaker())->jinit_StringMaker_0();
             $stringBuffer->append_1($this->validationInterface->validationInfo_0());
             return $stringBuffer->toString_0();
-        } catch (\Throwable $jxN72092) {
-            $jcN72092 = \JR::caught($jxN72092);
-            if (($jcN72092 instanceof \java\lang\Exception)) {
-                $e = $jcN72092;
+        } catch (\Throwable $jxN73280) {
+            $jcN73280 = \JR::caught($jxN73280);
+            if (($jcN73280 instanceof \java\lang\Exception)) {
+                $e = $jcN73280;
             if (\JV::contains_1(\org\allbinary\logic\communication\log\config\type\LogConfigTypes::$LOGGING, \org\allbinary\logic\communication\log\config\type\LogConfigTypeFactory::getInstance_0()->VIEWERROR)) {
                 $this->logUtil->put_4('Failed to generate validation error info', $this, 'validationInfo()', $e);
             }
             return 'Error Getting Validation Info';
             } else {
-                throw $jxN72092;
+                throw $jxN73280;
             }
         }
     }

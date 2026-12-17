@@ -40,28 +40,28 @@ class JavaHelpUtil extends \java\lang\Object_ {
             $helpSetURI = (new \java\io\File())->jinit_File_1($filePath)->toURI_0();
             $helpSetURL = $helpSetURI->toURL_0();
             return $this->getHelpSet_1($helpSetURL);
-        } catch (\Throwable $jxN69024) {
-            $jcN69024 = \JR::caught($jxN69024);
-            if (($jcN69024 instanceof \java\lang\Exception)) {
-                $e = $jcN69024;
+        } catch (\Throwable $jxN69049) {
+            $jcN69049 = \JR::caught($jxN69049);
+            if (($jcN69049 instanceof \java\lang\Exception)) {
+                $e = $jcN69049;
             $this->logUtil->put_4($this->commonStrings->EXCEPTION, $this->getInstance_0(), 'set', $e);
             return null;
             } else {
-                throw $jxN69024;
+                throw $jxN69049;
             }
         }
     }
     public function getHelpSet_1_URL($url) {
         try {
             return (new \javax\help\HelpSet())->jinit_HelpSet_2(null, $url);
-        } catch (\Throwable $jxN69316) {
-            $jcN69316 = \JR::caught($jxN69316);
-            if (($jcN69316 instanceof \java\lang\Exception)) {
-                $e = $jcN69316;
+        } catch (\Throwable $jxN69341) {
+            $jcN69341 = \JR::caught($jxN69341);
+            if (($jcN69341 instanceof \java\lang\Exception)) {
+                $e = $jcN69341;
             $this->logUtil->put_4($this->commonStrings->EXCEPTION, $this->getInstance_0(), 'set', $e);
             return null;
             } else {
-                throw $jxN69316;
+                throw $jxN69341;
             }
         }
     }
@@ -70,15 +70,15 @@ class JavaHelpUtil extends \java\lang\Object_ {
             $helpBroker = $helpSet->createHelpBroker_0();
             $helpBroker->setLocation_1($this->point);
             $helpBroker->setSize_1($this->dimension);
-            (new \org\allbinary\logic\java\help\CSH_DisplayHelpFromSource())->jinit_CSH_DisplayHelpFromSource_1($helpBroker)->actionPerformed_1($this->contextSensitiveHelpActionEvent);
+            (new \javax\help\CSH_DisplayHelpFromSource())->jinit_CSH_DisplayHelpFromSource_1($helpBroker)->actionPerformed_1($this->contextSensitiveHelpActionEvent);
             $this->logUtil->putF_3('CSH Action', $this->getInstance_0(), 'show');
-        } catch (\Throwable $jxN69511) {
-            $jcN69511 = \JR::caught($jxN69511);
-            if (($jcN69511 instanceof \java\lang\Exception)) {
-                $e = $jcN69511;
+        } catch (\Throwable $jxN69536) {
+            $jcN69536 = \JR::caught($jxN69536);
+            if (($jcN69536 instanceof \java\lang\Exception)) {
+                $e = $jcN69536;
             $this->logUtil->put_4($this->commonStrings->EXCEPTION, $this->getInstance_0(), 'show', $e);
             } else {
-                throw $jxN69511;
+                throw $jxN69536;
             }
         }
     }
@@ -86,12 +86,12 @@ class JavaHelpUtil extends \java\lang\Object_ {
         try {
             $javaHelpUtil = \org\allbinary\logic\java\help\JavaHelpUtil::getInstance_0();
             $javaHelpUtil->show_1($javaHelpUtil->getHelpSet_1('G:/mnt/bc/mydev/working/automation/InputAutomationJavaApplication/AllBinaryInputAutomationHelp/AllBinaryInputAutomation.hs'));
-        } catch (\Throwable $jxN69866) {
-            $jcN69866 = \JR::caught($jxN69866);
-            if (($jcN69866 instanceof \java\lang\Exception)) {
-                $e = $jcN69866;
+        } catch (\Throwable $jxN69891) {
+            $jcN69891 = \JR::caught($jxN69891);
+            if (($jcN69891 instanceof \java\lang\Exception)) {
+                $e = $jcN69891;
             } else {
-                throw $jxN69866;
+                throw $jxN69891;
             }
         }
     }

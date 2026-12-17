@@ -56,26 +56,26 @@ class DeleteCloud extends \java\lang\Object_ {
                         if ((\JS::indexOf_1($nextFile->getPath_0(), \org\allbinary\logic\communication\http\file\upload\FileUploadData::getInstance_0()->FILE) < 0)) {
                             $nextFile->delete_0();
                         }
-                    } catch (\Throwable $jxN70351) {
-                        $jcN70351 = \JR::caught($jxN70351);
-                        if (($jcN70351 instanceof \java\lang\Exception)) {
-                            $e = $jcN70351;
+                    } catch (\Throwable $jxN70382) {
+                        $jcN70382 = \JR::caught($jxN70382);
+                        if (($jcN70382 instanceof \java\lang\Exception)) {
+                            $e = $jcN70382;
                         } else {
-                            throw $jxN70351;
+                            throw $jxN70382;
                         }
                     }
                 }
                 $this->logUtil->putF_3('Deleted Files From Cloud', $this, 'initialize()');
             }
             return true;
-        } catch (\Throwable $jxN69301) {
-            $jcN69301 = \JR::caught($jxN69301);
-            if (($jcN69301 instanceof \java\lang\Exception)) {
-                $e = $jcN69301;
+        } catch (\Throwable $jxN69332) {
+            $jcN69332 = \JR::caught($jxN69332);
+            if (($jcN69332 instanceof \java\lang\Exception)) {
+                $e = $jcN69332;
             $this->logUtil->put_4('Unable to copy installer files into cloud', $this, 'initialize()', $e);
             return false;
             } else {
-                throw $jxN69301;
+                throw $jxN69332;
             }
         }
     }

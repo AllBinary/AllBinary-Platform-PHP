@@ -60,22 +60,22 @@ class MultipartRequestParams extends \org\allbinary\logic\communication\http\req
                 $this->setSpecial_0();
                 $this->setMap_1($specialRequest);
             }
-        } catch (\Throwable $jxN78773) {
-            $jcN78773 = \JR::caught($jxN78773);
-            if (($jcN78773 instanceof \org\apache\commons\fileupload\FileUploadBase_InvalidContentTypeException)) {
-                $e = $jcN78773;
+        } catch (\Throwable $jxN78954) {
+            $jcN78954 = \JR::caught($jxN78954);
+            if (($jcN78954 instanceof \org\apache\commons\fileupload\FileUploadBase_InvalidContentTypeException)) {
+                $e = $jcN78954;
             if (\JV::contains_1(\org\allbinary\logic\communication\log\config\type\LogConfigTypes::$LOGGING, \org\allbinary\logic\communication\log\config\type\LogConfigTypeFactory::getInstance_0()->HTTPREQUEST)) {
                 $this->logUtil->putF_3('Using Normal RequestParams', $this, 'processMultipartRequest()');
             }
             parent::setMap_1($request->getParameterMap_0());
-            } else if (($jcN78773 instanceof \java\lang\Exception)) {
-                $e = $jcN78773;
+            } else if (($jcN78954 instanceof \java\lang\Exception)) {
+                $e = $jcN78954;
             if (\JV::contains_1(\org\allbinary\logic\communication\log\config\type\LogConfigTypes::$LOGGING, \org\allbinary\logic\communication\log\config\type\LogConfigTypeFactory::getInstance_0()->HTTPREQUESTERROR)) {
                 $this->logUtil->putF_3('Should Not Occur', $this, 'processMultipartRequest()');
             }
             parent::setMap_1($request->getParameterMap_0());
             } else {
-                throw $jxN78773;
+                throw $jxN78954;
             }
         }
     }

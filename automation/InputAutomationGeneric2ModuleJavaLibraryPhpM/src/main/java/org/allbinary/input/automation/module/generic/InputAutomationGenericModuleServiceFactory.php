@@ -26,13 +26,13 @@ class InputAutomationGenericModuleServiceFactory extends \org\allbinary\input\au
             $inputAutomationModuleInterfaceArray = \JR::newArray(1, null);
             $inputAutomationModuleInterfaceArray[0] = (new \org\allbinary\input\automation\module\generic\GenericModuleFactory())->jinit_GenericModuleFactory_0();
             $this->setInputAutomationModuleInterfaceArray_1($inputAutomationModuleInterfaceArray);
-        } catch (\Throwable $jxN67649) {
-            $jcN67649 = \JR::caught($jxN67649);
-            if (($jcN67649 instanceof \java\lang\Exception)) {
-                $e = $jcN67649;
+        } catch (\Throwable $jxN67669) {
+            $jcN67669 = \JR::caught($jxN67669);
+            if (($jcN67669 instanceof \java\lang\Exception)) {
+                $e = $jcN67669;
             $this->logUtil->put_4($this->commonStrings->EXCEPTION, $this, $this->commonStrings->CONSTRUCTOR, $e);
             } else {
-                throw $jxN67649;
+                throw $jxN67669;
             }
         }
         return $this;

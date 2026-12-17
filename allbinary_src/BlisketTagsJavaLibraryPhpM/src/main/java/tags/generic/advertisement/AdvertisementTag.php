@@ -32,14 +32,14 @@ class AdvertisementTag extends \tags\StoreValidationTransformTag {
                 return parent::doStartTag_0();
             }
             throw \JR::t((new \java\lang\Exception())->jinit_Exception_1('Command Null'));
-        } catch (\Throwable $jxN67379) {
-            $jcN67379 = \JR::caught($jxN67379);
-            if (($jcN67379 instanceof \java\lang\Exception)) {
-                $e = $jcN67379;
+        } catch (\Throwable $jxN67399) {
+            $jcN67399 = \JR::caught($jxN67399);
+            if (($jcN67399 instanceof \java\lang\Exception)) {
+                $e = $jcN67399;
             \org\allbinary\logic\communication\http\request\AbResponseHandler::sendJspTagRedirect_2($this->pageContext, $e);
             return static::$SKIP_BODY;
             } else {
-                throw $jxN67379;
+                throw $jxN67399;
             }
         }
     }

@@ -38,24 +38,24 @@ class ExitRunnable extends \java\lang\Object_ implements \java\lang\Runnable {
             $this->midlet->notifyDestroyed_0();
             $this->logUtil->putF_3($this->commonStrings->END_RUNNABLE, $this, $this->commonStrings->RUN);
             $this->processor->process_0();
-        } catch (\Throwable $jxN75483) {
-            $jcN75483 = \JR::caught($jxN75483);
-            if (($jcN75483 instanceof \java\lang\Exception)) {
-                $e = $jcN75483;
+        } catch (\Throwable $jxN75535) {
+            $jcN75535 = \JR::caught($jxN75535);
+            if (($jcN75535 instanceof \java\lang\Exception)) {
+                $e = $jcN75535;
             $this->logUtil->put_4($this->commonStrings->EXCEPTION, $this, $this->commonStrings->RUN, $e);
             try {
                 $this->processor->process_0();
-            } catch (\Throwable $jxN75849) {
-                $jcN75849 = \JR::caught($jxN75849);
-                if (($jcN75849 instanceof \java\lang\Exception)) {
-                    $e2 = $jcN75849;
+            } catch (\Throwable $jxN75901) {
+                $jcN75901 = \JR::caught($jxN75901);
+                if (($jcN75901 instanceof \java\lang\Exception)) {
+                    $e2 = $jcN75901;
                 $this->logUtil->put_4($this->commonStrings->EXCEPTION, $this, $this->commonStrings->RUN, $e);
                 } else {
-                    throw $jxN75849;
+                    throw $jxN75901;
                 }
             }
             } else {
-                throw $jxN75483;
+                throw $jxN75535;
             }
         }
     }

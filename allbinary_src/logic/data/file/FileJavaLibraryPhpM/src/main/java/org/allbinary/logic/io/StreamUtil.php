@@ -44,13 +44,13 @@ class StreamUtil extends \java\lang\Object_ {
         try {
             $this->get_3($inputStream, $outputStream, $byteArray);
             return $outputStream->toByteArray_0();
-        } catch (\Throwable $jxN69237) {
-            $jcN69237 = \JR::caught($jxN69237);
-            if (($jcN69237 instanceof \java\lang\Exception)) {
-                $e = $jcN69237;
+        } catch (\Throwable $jxN69257) {
+            $jcN69257 = \JR::caught($jxN69257);
+            if (($jcN69257 instanceof \java\lang\Exception)) {
+                $e = $jcN69257;
             throw \JR::t($e);
             } else {
-                throw $jxN69237;
+                throw $jxN69257;
             }
         } finally {
             $this->close_1($outputStream);
@@ -62,15 +62,15 @@ class StreamUtil extends \java\lang\Object_ {
                 $closeable->close_0();
             }
             return true;
-        } catch (\Throwable $jxN69509) {
-            $jcN69509 = \JR::caught($jxN69509);
-            if (($jcN69509 instanceof \java\lang\Exception)) {
-                $e = $jcN69509;
+        } catch (\Throwable $jxN69529) {
+            $jcN69529 = \JR::caught($jxN69529);
+            if (($jcN69529 instanceof \java\lang\Exception)) {
+                $e = $jcN69529;
             $commonStrings = \org\allbinary\string\CommonStrings::getInstance_0();
             $this->logUtil->put_4($commonStrings->EXCEPTION, $this, $commonStrings->CLOSE, $e);
             return false;
             } else {
-                throw $jxN69509;
+                throw $jxN69529;
             }
         }
     }

@@ -45,17 +45,17 @@ class RootStoreThemeCategoryPropertiesFactory extends \java\lang\Object_ impleme
     public function getInstance_0() {
         try {
             return $this->categoryPropertiesInterface;
-        } catch (\Throwable $jxN70500) {
-            $jcN70500 = \JR::caught($jxN70500);
-            if (($jcN70500 instanceof \java\lang\Exception)) {
-                $e = $jcN70500;
+        } catch (\Throwable $jxN71669) {
+            $jcN71669 = \JR::caught($jxN71669);
+            if (($jcN71669 instanceof \java\lang\Exception)) {
+                $e = $jcN71669;
             $commonStrings = \org\allbinary\string\CommonStrings::getInstance_0();
             if (\JV::contains_1(\org\allbinary\logic\communication\log\config\type\LogConfigTypes::$LOGGING, \org\allbinary\logic\communication\log\config\type\LogConfigTypeFactory::getInstance_0()->ENTITYFACTORYERROR)) {
                 $this->logUtil->put_4($commonStrings->EXCEPTION, $this, $commonStrings->GET_INSTANCE, $e);
             }
             return null;
             } else {
-                throw $jxN70500;
+                throw $jxN71669;
             }
         }
     }

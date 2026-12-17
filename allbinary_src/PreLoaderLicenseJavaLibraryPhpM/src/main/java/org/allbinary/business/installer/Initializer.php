@@ -123,13 +123,13 @@ class Initializer extends \java\lang\Object_ {
             $this->staticPagesSchema = $hashMap->get_1($initializerData->STATICPAGESSCHEMA);
             $this->staticPagesServer = $hashMap->get_1($initializerData->STATICPAGESSERVER);
             $this->staticPagesPort = $hashMap->get_1($initializerData->STATICPAGESPORT);
-        } catch (\Throwable $jxN73529) {
-            $jcN73529 = \JR::caught($jxN73529);
-            if (($jcN73529 instanceof \java\lang\Exception)) {
-                $e = $jcN73529;
+        } catch (\Throwable $jxN73579) {
+            $jcN73579 = \JR::caught($jxN73579);
+            if (($jcN73579 instanceof \java\lang\Exception)) {
+                $e = $jcN73579;
             $this->logUtil->put_4('Unable to get form data', $this, 'getFormData()', $e);
             } else {
-                throw $jxN73529;
+                throw $jxN73579;
             }
         }
     }
@@ -137,17 +137,17 @@ class Initializer extends \java\lang\Object_ {
         try {
             \java\lang\Class_::forName_1($jdbcDriverClassPathString)->newInstance_0();
             return true;
-        } catch (\Throwable $jxN76050) {
-            $jcN76050 = \JR::caught($jxN76050);
-            if (($jcN76050 instanceof \java\lang\Exception)) {
-                $e = $jcN76050;
+        } catch (\Throwable $jxN76100) {
+            $jcN76100 = \JR::caught($jxN76100);
+            if (($jcN76100 instanceof \java\lang\Exception)) {
+                $e = $jcN76100;
             if (\JV::contains_1(\org\allbinary\logic\communication\log\config\type\LogConfigTypes::$LOGGING, \org\allbinary\logic\communication\log\config\type\LogConfigTypeFactory::getInstance_0()->PRELOADERERROR)) {
                 $commonStrings = \org\allbinary\string\CommonStrings::getInstance_0();
                 $this->logUtil->put_4($commonStrings->EXCEPTION, $this, $commonStrings->IS_VALID, $e);
             }
             return false;
             } else {
-                throw $jxN76050;
+                throw $jxN76100;
             }
         }
     }

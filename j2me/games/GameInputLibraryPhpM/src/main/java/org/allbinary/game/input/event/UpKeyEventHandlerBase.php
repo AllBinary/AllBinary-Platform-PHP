@@ -47,13 +47,13 @@ class UpKeyEventHandlerBase extends \org\allbinary\logic\util\event\handler\Basi
             try {
                 $playerGameInput = $this->list->objectArray[$index];
                 $playerGameInput->onUpKeyEvent_1($eventObject);
-            } catch (\Throwable $jxN68232) {
-                $jcN68232 = \JR::caught($jxN68232);
-                if (($jcN68232 instanceof \java\lang\Exception)) {
-                    $e = $jcN68232;
+            } catch (\Throwable $jxN68258) {
+                $jcN68258 = \JR::caught($jxN68258);
+                if (($jcN68258 instanceof \java\lang\Exception)) {
+                    $e = $jcN68258;
                 $this->logUtil->put_4($this->commonStrings->EXCEPTION, $this, \org\allbinary\logic\util\event\EventStrings::getInstance_0()->FIRE_EVENT, $e);
                 } else {
-                    throw $jxN68232;
+                    throw $jxN68258;
                 }
             }
         }
@@ -63,13 +63,13 @@ class UpKeyEventHandlerBase extends \org\allbinary\logic\util\event\handler\Basi
             try {
                 $eventListenerInterface = $this->eventListenerInterfaceList->get_1($index);
                 $this->processForInteger_2($eventObject, $eventListenerInterface);
-            } catch (\Throwable $jxN68587) {
-                $jcN68587 = \JR::caught($jxN68587);
-                if (($jcN68587 instanceof \java\lang\Exception)) {
-                    $e = $jcN68587;
+            } catch (\Throwable $jxN68613) {
+                $jcN68613 = \JR::caught($jxN68613);
+                if (($jcN68613 instanceof \java\lang\Exception)) {
+                    $e = $jcN68613;
                 $this->logUtil->put_4($this->commonStrings->EXCEPTION, $this, \org\allbinary\logic\util\event\EventStrings::getInstance_0()->FIRE_EVENT, $e);
                 } else {
-                    throw $jxN68587;
+                    throw $jxN68613;
                 }
             }
             $index = \JR::i32($index + 1);
@@ -90,13 +90,13 @@ class UpKeyEventHandlerBase extends \org\allbinary\logic\util\event\handler\Basi
                 $eventListenerInterface = $this->list->get_1($index);
                 $stringBuffer->append_1(self::$LISTENER_LABEL);
                 $stringBuffer->append_1($eventListenerInterface->toString_0());
-            } catch (\Throwable $jxN69344) {
-                $jcN69344 = \JR::caught($jxN69344);
-                if (($jcN69344 instanceof \java\lang\Exception)) {
-                    $e = $jcN69344;
+            } catch (\Throwable $jxN69370) {
+                $jcN69370 = \JR::caught($jxN69370);
+                if (($jcN69370 instanceof \java\lang\Exception)) {
+                    $e = $jcN69370;
                 $this->logUtil->put_4($this->commonStrings->EXCEPTION, $this, $this->commonStrings->TOSTRING, $e);
                 } else {
-                    throw $jxN69344;
+                    throw $jxN69370;
                 }
             }
         }

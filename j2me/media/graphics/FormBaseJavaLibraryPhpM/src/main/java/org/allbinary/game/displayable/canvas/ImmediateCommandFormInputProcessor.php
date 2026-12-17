@@ -31,13 +31,13 @@ class ImmediateCommandFormInputProcessor extends \org\allbinary\game\displayable
                 $this->processInputList_0();
                 $this->gameCommandCanvas->repaintBehavior->onChangeRepaint_1($this->getCanvas_0());
             }
-        } catch (\Throwable $jxN80467) {
-            $jcN80467 = \JR::caught($jxN80467);
-            if (($jcN80467 instanceof \java\lang\Exception)) {
-                $e = $jcN80467;
+        } catch (\Throwable $jxN80684) {
+            $jcN80684 = \JR::caught($jxN80684);
+            if (($jcN80684 instanceof \java\lang\Exception)) {
+                $e = $jcN80684;
             $this->logUtil->put_4($this->commonStrings->EXCEPTION, $this, $this->gameInputStrings->ON_PRESS_GAME_KEY, $e);
             } else {
-                throw $jxN80467;
+                throw $jxN80684;
             }
         }
     }
@@ -48,13 +48,13 @@ class ImmediateCommandFormInputProcessor extends \org\allbinary\game\displayable
                 $this->processInputList_0();
                 $this->gameCommandCanvas->repaintBehavior->onChangeRepaint_1($this->getCanvas_0());
             }
-        } catch (\Throwable $jxN80765) {
-            $jcN80765 = \JR::caught($jxN80765);
-            if (($jcN80765 instanceof \java\lang\Exception)) {
-                $e = $jcN80765;
+        } catch (\Throwable $jxN80982) {
+            $jcN80982 = \JR::caught($jxN80982);
+            if (($jcN80982 instanceof \java\lang\Exception)) {
+                $e = $jcN80982;
             $this->logUtil->put_4($this->commonStrings->EXCEPTION, $this, $this->gameInputStrings->ON_DOWN_GAME_KEY, $e);
             } else {
-                throw $jxN80765;
+                throw $jxN80982;
             }
         }
     }
@@ -65,13 +65,13 @@ class ImmediateCommandFormInputProcessor extends \org\allbinary\game\displayable
                 $this->processInputList_0();
                 $this->gameCommandCanvas->repaintBehavior->onChangeRepaint_1($this->getCanvas_0());
             }
-        } catch (\Throwable $jxN81063) {
-            $jcN81063 = \JR::caught($jxN81063);
-            if (($jcN81063 instanceof \java\lang\Exception)) {
-                $e = $jcN81063;
+        } catch (\Throwable $jxN81280) {
+            $jcN81280 = \JR::caught($jxN81280);
+            if (($jcN81280 instanceof \java\lang\Exception)) {
+                $e = $jcN81280;
             $this->logUtil->put_4($this->commonStrings->EXCEPTION, $this, $this->gameInputStrings->ON_UP_GAME_KEY, $e);
             } else {
-                throw $jxN81063;
+                throw $jxN81280;
             }
         }
     }
@@ -82,13 +82,13 @@ class ImmediateCommandFormInputProcessor extends \org\allbinary\game\displayable
                 $this->processInputList_0();
                 $this->gameCommandCanvas->repaintBehavior->onChangeRepaint_1($this->getCanvas_0());
             }
-        } catch (\Throwable $jxN81361) {
-            $jcN81361 = \JR::caught($jxN81361);
-            if (($jcN81361 instanceof \java\lang\Exception)) {
-                $e = $jcN81361;
+        } catch (\Throwable $jxN81578) {
+            $jcN81578 = \JR::caught($jxN81578);
+            if (($jcN81578 instanceof \java\lang\Exception)) {
+                $e = $jcN81578;
             $this->logUtil->put_4($this->commonStrings->EXCEPTION, $this, 'onMotionGestureEvent', $e);
             } else {
-                throw $jxN81361;
+                throw $jxN81578;
             }
         }
     }

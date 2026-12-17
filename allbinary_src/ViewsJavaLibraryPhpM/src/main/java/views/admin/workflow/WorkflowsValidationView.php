@@ -25,16 +25,16 @@ class WorkflowsValidationView extends \views\admin\workflow\WorkFlowsView implem
     public function isValid_0() {
         try {
             return true;
-        } catch (\Throwable $jxN70139) {
-            $jcN70139 = \JR::caught($jxN70139);
-            if (($jcN70139 instanceof \java\lang\Exception)) {
-                $e = $jcN70139;
+        } catch (\Throwable $jxN71313) {
+            $jcN71313 = \JR::caught($jxN71313);
+            if (($jcN71313 instanceof \java\lang\Exception)) {
+                $e = $jcN71313;
             if (\JV::contains_1(\org\allbinary\logic\communication\log\config\type\LogConfigTypes::$LOGGING, \org\allbinary\logic\communication\log\config\type\LogConfigTypeFactory::getInstance_0()->VIEWERROR)) {
                 $this->logUtil->put_4('Failed to validate', $this, $this->commonStrings->IS_VALID, $e);
             }
             return false;
             } else {
-                throw $jxN70139;
+                throw $jxN71313;
             }
         }
     }
@@ -43,16 +43,16 @@ class WorkflowsValidationView extends \views\admin\workflow\WorkFlowsView implem
             $stringBuffer = (new \org\allbinary\logic\string\StringMaker())->jinit_StringMaker_0();
             $stringBuffer->append_1('Please Contact Administrator');
             return $stringBuffer->toString_0();
-        } catch (\Throwable $jxN70374) {
-            $jcN70374 = \JR::caught($jxN70374);
-            if (($jcN70374 instanceof \java\lang\Exception)) {
-                $e = $jcN70374;
+        } catch (\Throwable $jxN71548) {
+            $jcN71548 = \JR::caught($jxN71548);
+            if (($jcN71548 instanceof \java\lang\Exception)) {
+                $e = $jcN71548;
             if (\JV::contains_1(\org\allbinary\logic\communication\log\config\type\LogConfigTypes::$LOGGING, \org\allbinary\logic\communication\log\config\type\LogConfigTypeFactory::getInstance_0()->VIEWERROR)) {
                 $this->logUtil->put_4('Failed to generate validation error info', $this, 'validationInfo()', $e);
             }
             return 'Error Getting Validation Info';
             } else {
-                throw $jxN70374;
+                throw $jxN71548;
             }
         }
     }

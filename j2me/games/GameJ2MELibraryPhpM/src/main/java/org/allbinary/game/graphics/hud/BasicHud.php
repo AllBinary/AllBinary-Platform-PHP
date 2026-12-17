@@ -59,14 +59,14 @@ class BasicHud extends \java\lang\Object_ implements \org\allbinary\graphics\fon
             $this->hudGraphicsPosition = $this->getHudGraphicsPositionWH_4($this->displayInfo->getLastWidth_0(), $this->displayInfo->getLastHeight_0(), $this->updateMaxWidth, $this->updateMaxHeight);
             $this->x = $this->hudGraphicsPosition->getPoint_0()->getX_0();
             $this->setY_1($this->hudGraphicsPosition->getPoint_0()->getY_0());
-        } catch (\Throwable $jxN71441) {
-            $jcN71441 = \JR::caught($jxN71441);
-            if (($jcN71441 instanceof \java\lang\Exception)) {
-                $e = $jcN71441;
+        } catch (\Throwable $jxN71483) {
+            $jcN71483 = \JR::caught($jxN71483);
+            if (($jcN71483 instanceof \java\lang\Exception)) {
+                $e = $jcN71483;
             $commonStrings = \org\allbinary\string\CommonStrings::getInstance_0();
             $this->logUtil->put_4($commonStrings->EXCEPTION, $this, $this->canvasStrings->ON_DISPLAY_CHANGE_EVENT, $e);
             } else {
-                throw $jxN71441;
+                throw $jxN71483;
             }
         }
         $this->myFontProcessor = \org\allbinary\graphics\font\MyFontProcessor::getInstance_0();

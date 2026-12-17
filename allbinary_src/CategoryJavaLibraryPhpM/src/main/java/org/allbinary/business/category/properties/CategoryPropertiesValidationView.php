@@ -30,16 +30,16 @@ class CategoryPropertiesValidationView extends \org\allbinary\business\category\
             $stringBuffer = (new \org\allbinary\logic\string\StringMaker())->jinit_StringMaker_0();
             $stringBuffer->append_1($this->categoryPropertiesInterface->validationInfo_0());
             return $stringBuffer->toString_0();
-        } catch (\Throwable $jxN69089) {
-            $jcN69089 = \JR::caught($jxN69089);
-            if (($jcN69089 instanceof \java\lang\Exception)) {
-                $e = $jcN69089;
+        } catch (\Throwable $jxN70250) {
+            $jcN70250 = \JR::caught($jxN70250);
+            if (($jcN70250 instanceof \java\lang\Exception)) {
+                $e = $jcN70250;
             if (\JV::contains_1(\org\allbinary\logic\communication\log\config\type\LogConfigTypes::$LOGGING, \org\allbinary\logic\communication\log\config\type\LogConfigTypeFactory::getInstance_0()->VIEWERROR)) {
                 $this->logUtil->put_4('Failed to generate validation info error', $this, 'validationInfo()', $e);
             }
             return 'Error Validating Data';
             } else {
-                throw $jxN69089;
+                throw $jxN70250;
             }
         }
     }

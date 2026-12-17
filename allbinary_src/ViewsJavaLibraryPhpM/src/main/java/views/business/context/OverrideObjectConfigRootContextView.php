@@ -56,16 +56,16 @@ class OverrideObjectConfigRootContextView extends \views\business\context\module
                 $this->logUtil->putF_3(('Set OverrideObjectConfig: ' . \JR::s(\JV::toString_0($componentInterface->getTransformInfoInterface_0()->getObjectConfigInterface_0()))), $this, 'view()');
             }
             return $componentInterface->view_0();
-        } catch (\Throwable $jxN71131) {
-            $jcN71131 = \JR::caught($jxN71131);
-            if (($jcN71131 instanceof \java\lang\Exception)) {
-                $e = $jcN71131;
+        } catch (\Throwable $jxN72311) {
+            $jcN72311 = \JR::caught($jxN72311);
+            if (($jcN72311 instanceof \java\lang\Exception)) {
+                $e = $jcN72311;
             if (\JV::contains_1(\org\allbinary\logic\communication\log\config\type\LogConfigTypes::$LOGGING, \org\allbinary\logic\communication\log\config\type\LogConfigTypeFactory::getInstance_0()->TAGHELPERERROR)) {
                 $this->logUtil->put_4($this->commonStrings->EXCEPTION, $this, 'view()', $e);
             }
             throw \JR::t($e);
             } else {
-                throw $jxN71131;
+                throw $jxN72311;
             }
         }
     }

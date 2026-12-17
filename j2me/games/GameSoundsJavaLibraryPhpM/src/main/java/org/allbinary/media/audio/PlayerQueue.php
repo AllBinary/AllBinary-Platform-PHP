@@ -32,13 +32,13 @@ class PlayerQueue extends \java\lang\Object_ {
             if ((!$this->list->contains_1($sound))) {
                 $this->list->add_1($sound);
             }
-        } catch (\Throwable $jxN67769) {
-            $jcN67769 = \JR::caught($jxN67769);
-            if (($jcN67769 instanceof \java\lang\Exception)) {
-                $e = $jcN67769;
+        } catch (\Throwable $jxN67790) {
+            $jcN67790 = \JR::caught($jxN67790);
+            if (($jcN67790 instanceof \java\lang\Exception)) {
+                $e = $jcN67790;
             \org\allbinary\logic\communication\log\PreLogUtil::put_3($this->commonStrings->EXCEPTION, $this, $this->commonStrings->ADD);
             } else {
-                throw $jxN67769;
+                throw $jxN67790;
             }
         }
     }
@@ -57,10 +57,10 @@ class PlayerQueue extends \java\lang\Object_ {
                 $played = true;
             }
             return $played;
-        } catch (\Throwable $jxN68048) {
-            $jcN68048 = \JR::caught($jxN68048);
-            if (($jcN68048 instanceof \java\lang\Exception)) {
-                $e = $jcN68048;
+        } catch (\Throwable $jxN68069) {
+            $jcN68069 = \JR::caught($jxN68069);
+            if (($jcN68069 instanceof \java\lang\Exception)) {
+                $e = $jcN68069;
             $resource = \org\allbinary\logic\string\StringUtil::getInstance_0()->EMPTY_STRING;
             if (($sound !== null)) {
                 $resource = $sound->getResource_0();
@@ -68,7 +68,7 @@ class PlayerQueue extends \java\lang\Object_ {
             \org\allbinary\logic\communication\log\PreLogUtil::put_3((new \org\allbinary\logic\string\StringMaker())->jinit_StringMaker_0()->append_1($this->commonStrings->EXCEPTION_LABEL)->append_1($resource)->toString_0(), $this, $this->commonStrings->PROCESS);
             return false;
             } else {
-                throw $jxN68048;
+                throw $jxN68069;
             }
         }
     }

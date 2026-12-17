@@ -35,8 +35,8 @@ class ConstructorUtil extends \java\lang\Object_ {
         if (($constructor !== null)) {
             $commonSeps = \org\allbinary\string\CommonSeps::getInstance_0();
             $stringBuffer = (new \org\allbinary\logic\string\StringMaker())->jinit_StringMaker_0();
-            $stringBuffer->append_1(\JA::getName_0($constructor));
-            $classes = \JA::getParameterTypes_0($constructor);
+            $stringBuffer->append_1($constructor->getName_0());
+            $classes = $constructor->getParameterTypes_0();
             $index = 0;
             for (; ($index < \count($classes)); $index = \JR::i32($index + 1)) {
                 $stringBuffer->append_1($commonSeps->SPACE);

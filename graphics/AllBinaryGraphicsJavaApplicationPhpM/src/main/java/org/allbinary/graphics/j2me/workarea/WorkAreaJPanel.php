@@ -40,13 +40,13 @@ class WorkAreaJPanel extends \javax\swing\JPanel implements \org\allbinary\graph
             $this->selectedFrame = 0;
             $this->propertiesJPanel->set_1($this->workAreaJTreeJPanel);
             $this->canvasHolderJPanel->add_1($canvasJPanel);
-        } catch (\Throwable $jxN78456) {
-            $jcN78456 = \JR::caught($jxN78456);
-            if (($jcN78456 instanceof \java\lang\Exception)) {
-                $e = $jcN78456;
+        } catch (\Throwable $jxN78650) {
+            $jcN78650 = \JR::caught($jxN78650);
+            if (($jcN78650 instanceof \java\lang\Exception)) {
+                $e = $jcN78650;
             throw \JR::t($e);
             } else {
-                throw $jxN78456;
+                throw $jxN78650;
             }
         }
         return $this;
@@ -69,16 +69,16 @@ class WorkAreaJPanel extends \javax\swing\JPanel implements \org\allbinary\graph
             $this->selectedFrame = 0;
             $this->canvasHolderJPanel->add_1($this->getCurrentFrame_0());
             $this->propertiesJPanel->set_1($this->workAreaJTreeJPanel);
-        } catch (\Throwable $jxN78943) {
-            $jcN78943 = \JR::caught($jxN78943);
-            if (($jcN78943 instanceof \java\lang\Exception)) {
-                $e = $jcN78943;
+        } catch (\Throwable $jxN79137) {
+            $jcN79137 = \JR::caught($jxN79137);
+            if (($jcN79137 instanceof \java\lang\Exception)) {
+                $e = $jcN79137;
             if (\org\allbinary\log\LOGGING::contains_1(\org\allbinary\log\LOGGING::$LOADINGERROR)) {
                 $this->logUtil->put_4('Constructor Error', $this, 'WorkAreaJPanel', $e);
             }
             throw \JR::t($e);
             } else {
-                throw $jxN78943;
+                throw $jxN79137;
             }
         }
         return $this;
@@ -341,12 +341,12 @@ class WorkAreaJPanel extends \javax\swing\JPanel implements \org\allbinary\graph
                 }
                 \java\lang\Thread::sleep_1(250);
             }
-        } catch (\Throwable $jxN87090) {
-            $jcN87090 = \JR::caught($jxN87090);
-            if (($jcN87090 instanceof \java\lang\Exception)) {
-                $e = $jcN87090;
+        } catch (\Throwable $jxN87284) {
+            $jcN87284 = \JR::caught($jxN87284);
+            if (($jcN87284 instanceof \java\lang\Exception)) {
+                $e = $jcN87284;
             } else {
-                throw $jxN87090;
+                throw $jxN87284;
             }
         }
     }

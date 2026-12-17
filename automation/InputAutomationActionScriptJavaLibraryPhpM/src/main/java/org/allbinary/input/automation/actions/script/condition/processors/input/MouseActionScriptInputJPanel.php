@@ -175,13 +175,13 @@ class MouseActionScriptInputJPanel extends \javax\swing\JPanel {
         try {
             $this->update_0();
             $this->getMouseActionJDialog_0()->setVisible_1(false);
-        } catch (\Throwable $jxN77500) {
-            $jcN77500 = \JR::caught($jxN77500);
-            if (($jcN77500 instanceof \java\lang\Exception)) {
-                $e = $jcN77500;
+        } catch (\Throwable $jxN77643) {
+            $jcN77643 = \JR::caught($jxN77643);
+            if (($jcN77643 instanceof \java\lang\Exception)) {
+                $e = $jcN77643;
             $this->logUtil->put_4($this->commonStrings->EXCEPTION, $this, 'okButtonActionPerformed', $e);
             } else {
-                throw $jxN77500;
+                throw $jxN77643;
             }
         }
     }

@@ -25,16 +25,16 @@ class PermissionItemsRequestHelperFactory extends \admin\taghelpers\TagHelperFac
     public function getInstance_2($hashMap, $pageContext) {
         try {
             return (new \admin\taghelpers\PermissionItemsRequestHelper())->jinit_PermissionItemsRequestHelper_2($hashMap, $pageContext);
-        } catch (\Throwable $jxN68768) {
-            $jcN68768 = \JR::caught($jxN68768);
-            if (($jcN68768 instanceof \java\lang\Exception)) {
-                $e = $jcN68768;
+        } catch (\Throwable $jxN68795) {
+            $jcN68795 = \JR::caught($jxN68795);
+            if (($jcN68795 instanceof \java\lang\Exception)) {
+                $e = $jcN68795;
             if (\JV::contains_1(\org\allbinary\logic\communication\log\config\type\LogConfigTypes::$LOGGING, \org\allbinary\logic\communication\log\config\type\LogConfigTypeFactory::getInstance_0()->TAGHELPERFACTORYERROR)) {
                 $this->logUtil->put_4($this->commonStrings->EXCEPTION, $this, $this->commonStrings->GET_INSTANCE, $e);
             }
             return null;
             } else {
-                throw $jxN68768;
+                throw $jxN68795;
             }
         }
     }

@@ -88,19 +88,19 @@ class FileAuthenticationTag extends \tags\CustomTagSupport {
                 return true;
             }
             return false;
-        } catch (\Throwable $jxN72349) {
-            $jcN72349 = \JR::caught($jxN72349);
-            if (($jcN72349 instanceof \org\allbinary\logic\system\security\licensing\LicensingException)) {
-                $e = $jcN72349;
+        } catch (\Throwable $jxN72391) {
+            $jcN72391 = \JR::caught($jxN72391);
+            if (($jcN72391 instanceof \org\allbinary\logic\system\security\licensing\LicensingException)) {
+                $e = $jcN72391;
             throw \JR::t($e);
-            } else if (($jcN72349 instanceof \java\lang\Exception)) {
-                $e = $jcN72349;
+            } else if (($jcN72391 instanceof \java\lang\Exception)) {
+                $e = $jcN72391;
             if (\JV::contains_1(\org\allbinary\logic\communication\log\config\type\LogConfigTypes::$LOGGING, \org\allbinary\logic\communication\log\config\type\LogConfigTypeFactory::getInstance_0()->JSPTAGERROR)) {
                 $this->logUtil->put_4($this->commonStrings->EXCEPTION, $this, 'invalidateSession()', $e);
             }
             return false;
             } else {
-                throw $jxN72349;
+                throw $jxN72391;
             }
         }
     }
@@ -108,16 +108,16 @@ class FileAuthenticationTag extends \tags\CustomTagSupport {
         try {
             $this->weblisketSession->clear_0();
             return \JN::intValue_0(\JR::box('Integer', \javax\servlet\jsp\tagext\TagSupport::$EVAL_BODY_INCLUDE));
-        } catch (\Throwable $jxN73142) {
-            $jcN73142 = \JR::caught($jxN73142);
-            if (($jcN73142 instanceof \java\lang\Exception)) {
-                $e = $jcN73142;
+        } catch (\Throwable $jxN73184) {
+            $jcN73184 = \JR::caught($jxN73184);
+            if (($jcN73184 instanceof \java\lang\Exception)) {
+                $e = $jcN73184;
             if (\JV::contains_1(\org\allbinary\logic\communication\log\config\type\LogConfigTypes::$LOGGING, \org\allbinary\logic\communication\log\config\type\LogConfigTypeFactory::getInstance_0()->JSPTAGERROR)) {
                 $this->logUtil->put_4($this->commonStrings->EXCEPTION, $this, 'invalidateSession()', $e);
             }
             return \javax\servlet\jsp\tagext\TagSupport::$SKIP_BODY;
             } else {
-                throw $jxN73142;
+                throw $jxN73184;
             }
         }
     }
@@ -147,16 +147,16 @@ class FileAuthenticationTag extends \tags\CustomTagSupport {
                 }
             }
             return \JN::booleanValue_0($this->isRarelyUsedSession_0());
-        } catch (\Throwable $jxN73419) {
-            $jcN73419 = \JR::caught($jxN73419);
-            if (($jcN73419 instanceof \java\lang\Exception)) {
-                $e = $jcN73419;
+        } catch (\Throwable $jxN73461) {
+            $jcN73461 = \JR::caught($jxN73461);
+            if (($jcN73461 instanceof \java\lang\Exception)) {
+                $e = $jcN73461;
             if (\JV::contains_1(\org\allbinary\logic\communication\log\config\type\LogConfigTypes::$LOGGING, \org\allbinary\logic\communication\log\config\type\LogConfigTypeFactory::getInstance_0()->JSPTAGERROR)) {
                 $this->logUtil->put_4($this->commonStrings->EXCEPTION, $this, 'isSessionOld()', $e);
             }
             return false;
             } else {
-                throw $jxN73419;
+                throw $jxN73461;
             }
         }
     }
@@ -188,16 +188,16 @@ class FileAuthenticationTag extends \tags\CustomTagSupport {
         try {
             $this->makeSessionValid_2(\org\allbinary\business\user\role\BasicUserRoleFactory::getInstance_0()->INSTALLER, $this->userName);
             return \JV::booleanValue_0(true);
-        } catch (\Throwable $jxN75087) {
-            $jcN75087 = \JR::caught($jxN75087);
-            if (($jcN75087 instanceof \java\lang\Exception)) {
-                $e = $jcN75087;
+        } catch (\Throwable $jxN75129) {
+            $jcN75129 = \JR::caught($jxN75129);
+            if (($jcN75129 instanceof \java\lang\Exception)) {
+                $e = $jcN75129;
             if (\JV::contains_1(\org\allbinary\logic\communication\log\config\type\LogConfigTypes::$LOGGING, \org\allbinary\logic\communication\log\config\type\LogConfigTypeFactory::getInstance_0()->JSPTAGERROR)) {
                 $this->logUtil->put_4($this->commonStrings->EXCEPTION, $this, 'isRoleValid()', $e);
             }
             return false;
             } else {
-                throw $jxN75087;
+                throw $jxN75129;
             }
         }
     }
@@ -206,17 +206,17 @@ class FileAuthenticationTag extends \tags\CustomTagSupport {
             $stringBuffer = (new \org\allbinary\logic\string\StringMaker())->jinit_StringMaker_0();
             $stringBuffer->append_1('Trying New login<p>');
             return $stringBuffer->toString_0();
-        } catch (\Throwable $jxN75375) {
-            $jcN75375 = \JR::caught($jxN75375);
-            if (($jcN75375 instanceof \java\lang\Exception)) {
-                $e = $jcN75375;
+        } catch (\Throwable $jxN75417) {
+            $jcN75417 = \JR::caught($jxN75417);
+            if (($jcN75417 instanceof \java\lang\Exception)) {
+                $e = $jcN75417;
             $error = 'Failed to set valid role';
             if (\JV::contains_1(\org\allbinary\logic\communication\log\config\type\LogConfigTypes::$LOGGING, \org\allbinary\logic\communication\log\config\type\LogConfigTypeFactory::getInstance_0()->JSPTAGERROR)) {
                 $this->logUtil->put_4($this->commonStrings->EXCEPTION, $this, 'validRole()', $e);
             }
             return $error;
             } else {
-                throw $jxN75375;
+                throw $jxN75417;
             }
         }
     }
@@ -227,17 +227,17 @@ class FileAuthenticationTag extends \tags\CustomTagSupport {
             $stringBuffer->append_1('Sorry your username and password is invalid on this page.');
             $stringBuffer->append_1('Trying New login<p>');
             return $stringBuffer->toString_0();
-        } catch (\Throwable $jxN75714) {
-            $jcN75714 = \JR::caught($jxN75714);
-            if (($jcN75714 instanceof \java\lang\Exception)) {
-                $e = $jcN75714;
+        } catch (\Throwable $jxN75756) {
+            $jcN75756 = \JR::caught($jxN75756);
+            if (($jcN75756 instanceof \java\lang\Exception)) {
+                $e = $jcN75756;
             $error = 'Failed to set role invalid';
             if (\JV::contains_1(\org\allbinary\logic\communication\log\config\type\LogConfigTypes::$LOGGING, \org\allbinary\logic\communication\log\config\type\LogConfigTypeFactory::getInstance_0()->JSPTAGERROR)) {
                 $this->logUtil->put_4($this->commonStrings->EXCEPTION, $this, 'invalidRole()', $e);
             }
             return $error;
             } else {
-                throw $jxN75714;
+                throw $jxN75756;
             }
         }
     }
@@ -255,16 +255,16 @@ class FileAuthenticationTag extends \tags\CustomTagSupport {
                 return \JV::booleanValue_0(false);
             }
             return \JV::booleanValue_0(false);
-        } catch (\Throwable $jxN76106) {
-            $jcN76106 = \JR::caught($jxN76106);
-            if (($jcN76106 instanceof \java\lang\Exception)) {
-                $e = $jcN76106;
+        } catch (\Throwable $jxN76148) {
+            $jcN76148 = \JR::caught($jxN76148);
+            if (($jcN76148 instanceof \java\lang\Exception)) {
+                $e = $jcN76148;
             if (\JV::contains_1(\org\allbinary\logic\communication\log\config\type\LogConfigTypes::$LOGGING, \org\allbinary\logic\communication\log\config\type\LogConfigTypeFactory::getInstance_0()->JSPTAGERROR)) {
                 $this->logUtil->put_4($this->commonStrings->EXCEPTION, $this, 'isAuthenticationSessionValid()', $e);
             }
             return false;
             } else {
-                throw $jxN76106;
+                throw $jxN76148;
             }
         }
     }
@@ -290,16 +290,16 @@ class FileAuthenticationTag extends \tags\CustomTagSupport {
             }
             $this->nextAttempt_0();
             return \JV::booleanValue_0(false);
-        } catch (\Throwable $jxN76714) {
-            $jcN76714 = \JR::caught($jxN76714);
-            if (($jcN76714 instanceof \java\lang\Exception)) {
-                $e = $jcN76714;
+        } catch (\Throwable $jxN76756) {
+            $jcN76756 = \JR::caught($jxN76756);
+            if (($jcN76756 instanceof \java\lang\Exception)) {
+                $e = $jcN76756;
             if (\JV::contains_1(\org\allbinary\logic\communication\log\config\type\LogConfigTypes::$LOGGING, \org\allbinary\logic\communication\log\config\type\LogConfigTypeFactory::getInstance_0()->JSPTAGERROR)) {
                 $this->logUtil->put_4($this->commonStrings->EXCEPTION, $this, 'processIfNewLogin()', $e);
             }
             return false;
             } else {
-                throw $jxN76714;
+                throw $jxN76756;
             }
         }
     }
@@ -313,16 +313,16 @@ class FileAuthenticationTag extends \tags\CustomTagSupport {
                 $this->weblisketSession->setTimeout_1(\org\allbinary\logic\java\bool\BooleanFactory::getInstance_0()->TRUE_STRING);
                 return \JV::booleanValue_0(false);
             }
-        } catch (\Throwable $jxN77659) {
-            $jcN77659 = \JR::caught($jxN77659);
-            if (($jcN77659 instanceof \java\lang\Exception)) {
-                $e = $jcN77659;
+        } catch (\Throwable $jxN77701) {
+            $jcN77701 = \JR::caught($jxN77701);
+            if (($jcN77701 instanceof \java\lang\Exception)) {
+                $e = $jcN77701;
             if (\JV::contains_1(\org\allbinary\logic\communication\log\config\type\LogConfigTypes::$LOGGING, \org\allbinary\logic\communication\log\config\type\LogConfigTypeFactory::getInstance_0()->JSPTAGERROR)) {
                 $this->logUtil->put_4($this->commonStrings->EXCEPTION, $this, 'isSetToInvalidate()', $e);
             }
             return false;
             } else {
-                throw $jxN77659;
+                throw $jxN77701;
             }
         }
     }
@@ -436,18 +436,18 @@ class FileAuthenticationTag extends \tags\CustomTagSupport {
                 }
             }
             return static::$SKIP_BODY;
-        } catch (\Throwable $jxN78050) {
-            $jcN78050 = \JR::caught($jxN78050);
-            if (($jcN78050 instanceof \org\allbinary\logic\system\security\licensing\LicensingException)) {
-                $e = $jcN78050;
+        } catch (\Throwable $jxN78092) {
+            $jcN78092 = \JR::caught($jxN78092);
+            if (($jcN78092 instanceof \org\allbinary\logic\system\security\licensing\LicensingException)) {
+                $e = $jcN78092;
             \org\allbinary\logic\communication\http\request\AbResponseHandler::sendJspTagLicensingRedirect_2($this->pageContext, $e);
             return static::$SKIP_BODY;
-            } else if (($jcN78050 instanceof \java\lang\Exception)) {
-                $e = $jcN78050;
+            } else if (($jcN78092 instanceof \java\lang\Exception)) {
+                $e = $jcN78092;
             \org\allbinary\logic\communication\http\request\AbResponseHandler::sendJspTagRedirect_2($this->pageContext, $e);
             return static::$SKIP_BODY;
             } else {
-                throw $jxN78050;
+                throw $jxN78092;
             }
         }
     }

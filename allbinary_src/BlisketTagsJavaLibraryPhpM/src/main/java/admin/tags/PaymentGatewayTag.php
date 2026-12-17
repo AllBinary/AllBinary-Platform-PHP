@@ -31,20 +31,20 @@ class PaymentGatewayTag extends \admin\tags\TableTag {
             $method = $helperClass->getMethod_2($this->commonStrings->PROCESS, null);
             $result = $method->invoke_2($anyType, null);
             return $result;
-        } catch (\Throwable $jxN70138) {
-            $jcN70138 = \JR::caught($jxN70138);
-            if (($jcN70138 instanceof \org\allbinary\logic\system\security\licensing\LicensingException)) {
-                $e = $jcN70138;
+        } catch (\Throwable $jxN70193) {
+            $jcN70193 = \JR::caught($jxN70193);
+            if (($jcN70193 instanceof \org\allbinary\logic\system\security\licensing\LicensingException)) {
+                $e = $jcN70193;
             $this->logUtil->put_4('LicensingException', $this, $this->commonStrings->PROCESS, $e);
             throw \JR::t($e);
-            } else if (($jcN70138 instanceof \java\lang\Exception)) {
-                $e = $jcN70138;
+            } else if (($jcN70193 instanceof \java\lang\Exception)) {
+                $e = $jcN70193;
             if (\JV::contains_1(\org\allbinary\logic\communication\log\config\type\LogConfigTypes::$LOGGING, \org\allbinary\logic\communication\log\config\type\LogConfigTypeFactory::getInstance_0()->SQLTAGSERROR)) {
                 $this->logUtil->put_4($this->commonStrings->EXCEPTION, $this, $this->commonStrings->PROCESS, $e);
             }
             throw \JR::t($e);
             } else {
-                throw $jxN70138;
+                throw $jxN70193;
             }
         }
     }
@@ -66,14 +66,14 @@ class PaymentGatewayTag extends \admin\tags\TableTag {
                 }
             }
             return static::$SKIP_BODY;
-        } catch (\Throwable $jxN70740) {
-            $jcN70740 = \JR::caught($jxN70740);
-            if (($jcN70740 instanceof \java\lang\Exception)) {
-                $e = $jcN70740;
+        } catch (\Throwable $jxN70795) {
+            $jcN70795 = \JR::caught($jxN70795);
+            if (($jcN70795 instanceof \java\lang\Exception)) {
+                $e = $jcN70795;
             \org\allbinary\logic\communication\http\request\AbResponseHandler::sendJspTagRedirect_2($this->pageContext, $e);
             return static::$SKIP_BODY;
             } else {
-                throw $jxN70740;
+                throw $jxN70795;
             }
         }
     }

@@ -29,32 +29,32 @@ class CustomizersValidationView extends \views\admin\customizers\CustomizersView
             } else {
                 return false;
             }
-        } catch (\Throwable $jxN70096) {
-            $jcN70096 = \JR::caught($jxN70096);
-            if (($jcN70096 instanceof \java\lang\Exception)) {
-                $e = $jcN70096;
+        } catch (\Throwable $jxN71269) {
+            $jcN71269 = \JR::caught($jxN71269);
+            if (($jcN71269 instanceof \java\lang\Exception)) {
+                $e = $jcN71269;
             if (\JV::contains_1(\org\allbinary\logic\communication\log\config\type\LogConfigTypes::$LOGGING, \org\allbinary\logic\communication\log\config\type\LogConfigTypeFactory::getInstance_0()->VIEWERROR)) {
                 $this->logUtil->put_4('Failed to validate', $this, $this->commonStrings->IS_VALID, $e);
             }
             return false;
             } else {
-                throw $jxN70096;
+                throw $jxN71269;
             }
         }
     }
     public function validationInfo_0() {
         try {
             return 'No Customizers';
-        } catch (\Throwable $jxN70390) {
-            $jcN70390 = \JR::caught($jxN70390);
-            if (($jcN70390 instanceof \java\lang\Exception)) {
-                $e = $jcN70390;
+        } catch (\Throwable $jxN71563) {
+            $jcN71563 = \JR::caught($jxN71563);
+            if (($jcN71563 instanceof \java\lang\Exception)) {
+                $e = $jcN71563;
             if (\JV::contains_1(\org\allbinary\logic\communication\log\config\type\LogConfigTypes::$LOGGING, \org\allbinary\logic\communication\log\config\type\LogConfigTypeFactory::getInstance_0()->VIEWERROR)) {
                 $this->logUtil->put_4('Failed to generate validation error info', $this, 'validationInfo()', $e);
             }
             return 'Error Getting Validation Info';
             } else {
-                throw $jxN70390;
+                throw $jxN71563;
             }
         }
     }

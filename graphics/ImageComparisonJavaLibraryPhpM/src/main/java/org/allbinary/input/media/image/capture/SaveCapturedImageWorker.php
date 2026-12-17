@@ -53,13 +53,13 @@ class SaveCapturedImageWorker extends \org\allbinary\logic\util\event\handler\Ba
             $this->logUtil->putF_3((\JR::s(\org\allbinary\string\CommonLabels::getInstance_0()->ELAPSED) . ($timeHelper->getElapsedTNT_0())), $this, $this->commonStrings->RUN);
             $this->setRunning_1(false);
             $this->logUtil->putF_3($this->commonStrings->END, $this, $this->commonStrings->RUN);
-        } catch (\Throwable $jxN69818) {
-            $jcN69818 = \JR::caught($jxN69818);
-            if (($jcN69818 instanceof \java\lang\Exception)) {
-                $e = $jcN69818;
+        } catch (\Throwable $jxN69858) {
+            $jcN69858 = \JR::caught($jxN69858);
+            if (($jcN69858 instanceof \java\lang\Exception)) {
+                $e = $jcN69858;
             $this->logUtil->put_4($this->commonStrings->EXCEPTION, $this, $this->commonStrings->RUN, $e);
             } else {
-                throw $jxN69818;
+                throw $jxN69858;
             }
         }
     }

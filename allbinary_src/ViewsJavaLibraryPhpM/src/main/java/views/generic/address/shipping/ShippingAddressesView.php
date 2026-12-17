@@ -40,16 +40,16 @@ class ShippingAddressesView extends \views\business\context\modules\storefront\H
             }
             $billingAddressesNode->appendChild_1(\org\allbinary\data\tree\dom\ModDomHelper::createNameValueNodes_3($document, \org\allbinary\business\user\address\StreetAddressData::$NUMBEROFADDRESSES, \JN::toString_0(\JR::box('Integer', $this->streetAddressList->size_0()))));
             return $billingAddressesNode;
-        } catch (\Throwable $jxN71253) {
-            $jcN71253 = \JR::caught($jxN71253);
-            if (($jcN71253 instanceof \java\lang\Exception)) {
-                $e = $jcN71253;
+        } catch (\Throwable $jxN72431) {
+            $jcN72431 = \JR::caught($jxN72431);
+            if (($jcN72431 instanceof \java\lang\Exception)) {
+                $e = $jcN72431;
             if (\JV::contains_1(\org\allbinary\logic\communication\log\config\type\LogConfigTypes::$LOGGING, \org\allbinary\logic\communication\log\config\type\LogConfigTypeFactory::getInstance_0()->XSLLOGGINGERROR)) {
                 $this->logUtil->put_4($this->commonStrings->FAILURE, $this, 'toXmlNode', $e);
             }
             throw \JR::t($e);
             } else {
-                throw $jxN71253;
+                throw $jxN72431;
             }
         }
     }
@@ -60,16 +60,16 @@ class ShippingAddressesView extends \views\business\context\modules\storefront\H
         try {
             $this->addDomNodeInterfaces_0();
             return parent::view_0();
-        } catch (\Throwable $jxN71964) {
-            $jcN71964 = \JR::caught($jxN71964);
-            if (($jcN71964 instanceof \java\lang\Exception)) {
-                $e = $jcN71964;
+        } catch (\Throwable $jxN73142) {
+            $jcN73142 = \JR::caught($jxN73142);
+            if (($jcN73142 instanceof \java\lang\Exception)) {
+                $e = $jcN73142;
             if (\JV::contains_1(\org\allbinary\logic\communication\log\config\type\LogConfigTypes::$LOGGING, \org\allbinary\logic\communication\log\config\type\LogConfigTypeFactory::getInstance_0()->TAGHELPERERROR)) {
                 $this->logUtil->put_4($this->commonStrings->EXCEPTION, $this, 'view()', $e);
             }
             throw \JR::t($e);
             } else {
-                throw $jxN71964;
+                throw $jxN73142;
             }
         }
     }

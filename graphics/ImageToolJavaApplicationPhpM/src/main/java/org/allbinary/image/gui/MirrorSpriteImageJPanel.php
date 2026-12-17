@@ -55,10 +55,10 @@ class MirrorSpriteImageJPanel extends \javax\swing\JPanel implements \org\allbin
         $this->generateJButton = (new \javax\swing\JButton())->jinit_JButton_0();
         $this->jPanel3 = (new \javax\swing\JPanel())->jinit_JPanel_0();
         $this->jLabel2 = (new \javax\swing\JLabel())->jinit_JLabel_0();
-        $jPanel1Layout = (new \org\allbinary\image\gui\GroupLayout())->jinit_GroupLayout_1($this->jPanel1);
+        $jPanel1Layout = (new \org\jdesktop\layout\GroupLayout())->jinit_GroupLayout_1($this->jPanel1);
         $this->jPanel1->setLayout_1($jPanel1Layout);
-        $jPanel1Layout->setHorizontalGroup_1($jPanel1Layout->createParallelGroup_1(\org\allbinary\image\gui\org::$jdesktop->layout->GroupLayout->LEADING)->add_3(0, 507, \java\lang\Short::$MAX_VALUE));
-        $jPanel1Layout->setVerticalGroup_1($jPanel1Layout->createParallelGroup_1(\org\allbinary\image\gui\org::$jdesktop->layout->GroupLayout->LEADING)->add_3(0, 230, \java\lang\Short::$MAX_VALUE));
+        $jPanel1Layout->setHorizontalGroup_1($jPanel1Layout->createParallelGroup_1(\org\jdesktop\layout\GroupLayout::$LEADING)->add_3(0, 507, \java\lang\Short::$MAX_VALUE));
+        $jPanel1Layout->setVerticalGroup_1($jPanel1Layout->createParallelGroup_1(\org\jdesktop\layout\GroupLayout::$LEADING)->add_3(0, 230, \java\lang\Short::$MAX_VALUE));
         $this->imageHeightIsFrameSizeJCheckBox->setSelected_1(true);
         $this->imageHeightIsFrameSizeJCheckBox->setText_1('Image Height Is Frame Size');
         $this->imageHeightIsFrameSizeJCheckBox->setEnabled_1(false);
@@ -71,19 +71,19 @@ class MirrorSpriteImageJPanel extends \javax\swing\JPanel implements \org\allbin
         $this->writeOverOriginalJCheckBox->setText_1('Write Over Original');
         $this->generateJButton->setText_1('Generate');
         $this->generateJButton->addActionListener_1((new \org\allbinary\image\gui\MirrorSpriteImageJPanel_MirrorSpriteImageJPanel_Anon_initComponents_3())->jinit_MirrorSpriteImageJPanel_MirrorSpriteImageJPanel_Anon_initComponents_3_1($this));
-        $jPanel2Layout = (new \org\allbinary\image\gui\GroupLayout())->jinit_GroupLayout_1($this->jPanel2);
+        $jPanel2Layout = (new \org\jdesktop\layout\GroupLayout())->jinit_GroupLayout_1($this->jPanel2);
         $this->jPanel2->setLayout_1($jPanel2Layout);
-        $jPanel2Layout->setHorizontalGroup_1($jPanel2Layout->createParallelGroup_1(\org\allbinary\image\gui\org::$jdesktop->layout->GroupLayout->LEADING)->add_1($jPanel2Layout->createSequentialGroup_0()->addContainerGap_2(\org\allbinary\image\gui\org::$jdesktop->layout->GroupLayout->DEFAULT_SIZE, \java\lang\Short::$MAX_VALUE)->add_1($this->verticleJCheckBox)->addPreferredGap_1(\org\allbinary\image\gui\org::$jdesktop->layout->LayoutStyle->UNRELATED)->add_1($this->horizontalJCheckBox)->addPreferredGap_1(\org\allbinary\image\gui\org::$jdesktop->layout->LayoutStyle->RELATED)->add_1($this->imageHeightIsFrameSizeJCheckBox)->addPreferredGap_1(\org\allbinary\image\gui\org::$jdesktop->layout->LayoutStyle->RELATED)->add_1($this->writeOverOriginalJCheckBox)->addPreferredGap_1(\org\allbinary\image\gui\org::$jdesktop->layout->LayoutStyle->RELATED)->add_1($this->generateJButton)));
-        $jPanel2Layout->setVerticalGroup_1($jPanel2Layout->createParallelGroup_1(\org\allbinary\image\gui\org::$jdesktop->layout->GroupLayout->LEADING)->add_1($jPanel2Layout->createSequentialGroup_0()->add_1($jPanel2Layout->createParallelGroup_1(\org\allbinary\image\gui\org::$jdesktop->layout->GroupLayout->BASELINE)->add_4($this->imageHeightIsFrameSizeJCheckBox, \org\allbinary\image\gui\org::$jdesktop->layout->GroupLayout->DEFAULT_SIZE, \org\allbinary\image\gui\org::$jdesktop->layout->GroupLayout->DEFAULT_SIZE, \java\lang\Short::$MAX_VALUE)->add_1($this->horizontalJCheckBox)->add_1($this->verticleJCheckBox)->add_1($this->writeOverOriginalJCheckBox)->add_4($this->generateJButton, \org\allbinary\image\gui\org::$jdesktop->layout->GroupLayout->PREFERRED_SIZE, 25, \org\allbinary\image\gui\org::$jdesktop->layout->GroupLayout->PREFERRED_SIZE))->addContainerGap_0()));
+        $jPanel2Layout->setHorizontalGroup_1($jPanel2Layout->createParallelGroup_1(\org\jdesktop\layout\GroupLayout::$LEADING)->add_1($jPanel2Layout->createSequentialGroup_0()->addContainerGap_2(\org\jdesktop\layout\GroupLayout::$DEFAULT_SIZE, \java\lang\Short::$MAX_VALUE)->add_1($this->verticleJCheckBox)->addPreferredGap_1(\org\jdesktop\layout\LayoutStyle::$UNRELATED)->add_1($this->horizontalJCheckBox)->addPreferredGap_1(\org\jdesktop\layout\LayoutStyle::$RELATED)->add_1($this->imageHeightIsFrameSizeJCheckBox)->addPreferredGap_1(\org\jdesktop\layout\LayoutStyle::$RELATED)->add_1($this->writeOverOriginalJCheckBox)->addPreferredGap_1(\org\jdesktop\layout\LayoutStyle::$RELATED)->add_1($this->generateJButton)));
+        $jPanel2Layout->setVerticalGroup_1($jPanel2Layout->createParallelGroup_1(\org\jdesktop\layout\GroupLayout::$LEADING)->add_1($jPanel2Layout->createSequentialGroup_0()->add_1($jPanel2Layout->createParallelGroup_1(\org\jdesktop\layout\GroupLayout::$BASELINE)->add_4($this->imageHeightIsFrameSizeJCheckBox, \org\jdesktop\layout\GroupLayout::$DEFAULT_SIZE, \org\jdesktop\layout\GroupLayout::$DEFAULT_SIZE, \java\lang\Short::$MAX_VALUE)->add_1($this->horizontalJCheckBox)->add_1($this->verticleJCheckBox)->add_1($this->writeOverOriginalJCheckBox)->add_4($this->generateJButton, \org\jdesktop\layout\GroupLayout::$PREFERRED_SIZE, 25, \org\jdesktop\layout\GroupLayout::$PREFERRED_SIZE))->addContainerGap_0()));
         $this->jLabel2->setText_1('Results:');
-        $jPanel3Layout = (new \org\allbinary\image\gui\GroupLayout())->jinit_GroupLayout_1($this->jPanel3);
+        $jPanel3Layout = (new \org\jdesktop\layout\GroupLayout())->jinit_GroupLayout_1($this->jPanel3);
         $this->jPanel3->setLayout_1($jPanel3Layout);
-        $jPanel3Layout->setHorizontalGroup_1($jPanel3Layout->createParallelGroup_1(\org\allbinary\image\gui\org::$jdesktop->layout->GroupLayout->LEADING)->add_1($jPanel3Layout->createSequentialGroup_0()->add_1($this->jLabel2)->addContainerGap_2(448, \java\lang\Short::$MAX_VALUE)));
-        $jPanel3Layout->setVerticalGroup_1($jPanel3Layout->createParallelGroup_1(\org\allbinary\image\gui\org::$jdesktop->layout->GroupLayout->LEADING)->add_1($this->jLabel2));
-        $layout = (new \org\allbinary\image\gui\GroupLayout())->jinit_GroupLayout_1($this);
+        $jPanel3Layout->setHorizontalGroup_1($jPanel3Layout->createParallelGroup_1(\org\jdesktop\layout\GroupLayout::$LEADING)->add_1($jPanel3Layout->createSequentialGroup_0()->add_1($this->jLabel2)->addContainerGap_2(448, \java\lang\Short::$MAX_VALUE)));
+        $jPanel3Layout->setVerticalGroup_1($jPanel3Layout->createParallelGroup_1(\org\jdesktop\layout\GroupLayout::$LEADING)->add_1($this->jLabel2));
+        $layout = (new \org\jdesktop\layout\GroupLayout())->jinit_GroupLayout_1($this);
         $this->setLayout_1($layout);
-        $layout->setHorizontalGroup_1($layout->createParallelGroup_1(\org\allbinary\image\gui\org::$jdesktop->layout->GroupLayout->LEADING)->add_2(\org\allbinary\image\gui\org::$jdesktop->layout->GroupLayout->TRAILING, $layout->createSequentialGroup_0()->addContainerGap_0()->add_4($this->jPanel3, \org\allbinary\image\gui\org::$jdesktop->layout->GroupLayout->DEFAULT_SIZE, \org\allbinary\image\gui\org::$jdesktop->layout->GroupLayout->DEFAULT_SIZE, \java\lang\Short::$MAX_VALUE)->addContainerGap_0())->add_4($this->jPanel1, \org\allbinary\image\gui\org::$jdesktop->layout->GroupLayout->DEFAULT_SIZE, \org\allbinary\image\gui\org::$jdesktop->layout->GroupLayout->DEFAULT_SIZE, \java\lang\Short::$MAX_VALUE)->add_1($layout->createSequentialGroup_0()->add_4($this->jPanel2, \org\allbinary\image\gui\org::$jdesktop->layout->GroupLayout->PREFERRED_SIZE, \org\allbinary\image\gui\org::$jdesktop->layout->GroupLayout->DEFAULT_SIZE, \org\allbinary\image\gui\org::$jdesktop->layout->GroupLayout->PREFERRED_SIZE)->addContainerGap_2(\org\allbinary\image\gui\org::$jdesktop->layout->GroupLayout->DEFAULT_SIZE, \java\lang\Short::$MAX_VALUE)));
-        $layout->setVerticalGroup_1($layout->createParallelGroup_1(\org\allbinary\image\gui\org::$jdesktop->layout->GroupLayout->LEADING)->add_1($layout->createSequentialGroup_0()->add_4($this->jPanel2, \org\allbinary\image\gui\org::$jdesktop->layout->GroupLayout->PREFERRED_SIZE, 25, \org\allbinary\image\gui\org::$jdesktop->layout->GroupLayout->PREFERRED_SIZE)->addPreferredGap_1(\org\allbinary\image\gui\org::$jdesktop->layout->LayoutStyle->RELATED)->add_4($this->jPanel3, \org\allbinary\image\gui\org::$jdesktop->layout->GroupLayout->PREFERRED_SIZE, \org\allbinary\image\gui\org::$jdesktop->layout->GroupLayout->DEFAULT_SIZE, \org\allbinary\image\gui\org::$jdesktop->layout->GroupLayout->PREFERRED_SIZE)->addPreferredGap_1(\org\allbinary\image\gui\org::$jdesktop->layout->LayoutStyle->RELATED)->add_4($this->jPanel1, \org\allbinary\image\gui\org::$jdesktop->layout->GroupLayout->DEFAULT_SIZE, \org\allbinary\image\gui\org::$jdesktop->layout->GroupLayout->DEFAULT_SIZE, \java\lang\Short::$MAX_VALUE)));
+        $layout->setHorizontalGroup_1($layout->createParallelGroup_1(\org\jdesktop\layout\GroupLayout::$LEADING)->add_2(\org\jdesktop\layout\GroupLayout::$TRAILING, $layout->createSequentialGroup_0()->addContainerGap_0()->add_4($this->jPanel3, \org\jdesktop\layout\GroupLayout::$DEFAULT_SIZE, \org\jdesktop\layout\GroupLayout::$DEFAULT_SIZE, \java\lang\Short::$MAX_VALUE)->addContainerGap_0())->add_4($this->jPanel1, \org\jdesktop\layout\GroupLayout::$DEFAULT_SIZE, \org\jdesktop\layout\GroupLayout::$DEFAULT_SIZE, \java\lang\Short::$MAX_VALUE)->add_1($layout->createSequentialGroup_0()->add_4($this->jPanel2, \org\jdesktop\layout\GroupLayout::$PREFERRED_SIZE, \org\jdesktop\layout\GroupLayout::$DEFAULT_SIZE, \org\jdesktop\layout\GroupLayout::$PREFERRED_SIZE)->addContainerGap_2(\org\jdesktop\layout\GroupLayout::$DEFAULT_SIZE, \java\lang\Short::$MAX_VALUE)));
+        $layout->setVerticalGroup_1($layout->createParallelGroup_1(\org\jdesktop\layout\GroupLayout::$LEADING)->add_1($layout->createSequentialGroup_0()->add_4($this->jPanel2, \org\jdesktop\layout\GroupLayout::$PREFERRED_SIZE, 25, \org\jdesktop\layout\GroupLayout::$PREFERRED_SIZE)->addPreferredGap_1(\org\jdesktop\layout\LayoutStyle::$RELATED)->add_4($this->jPanel3, \org\jdesktop\layout\GroupLayout::$PREFERRED_SIZE, \org\jdesktop\layout\GroupLayout::$DEFAULT_SIZE, \org\jdesktop\layout\GroupLayout::$PREFERRED_SIZE)->addPreferredGap_1(\org\jdesktop\layout\LayoutStyle::$RELATED)->add_4($this->jPanel1, \org\jdesktop\layout\GroupLayout::$DEFAULT_SIZE, \org\jdesktop\layout\GroupLayout::$DEFAULT_SIZE, \java\lang\Short::$MAX_VALUE)));
     }
     public function generateJButtonActionPerformed_1($evt) {
         $this->process_0();
@@ -140,13 +140,13 @@ class MirrorSpriteImageJPanel_MirrorSpriteImageJPanel_Anon_process_1 extends \ja
                     $isWritten = \javax\imageio\ImageIO::write_3($this->jouter->result, $this->jouter->imageStrings->PNG, $file);
                     $logUtil->putF_3(((('File: ' . \JR::str($file)) . ' Wrote: ') . \JR::bstr($isWritten)), $this, $this->jouter->commonStrings->RUN);
                 }
-            } catch (\Throwable $jxN76067) {
-                $jcN76067 = \JR::caught($jxN76067);
-                if (($jcN76067 instanceof \java\lang\Exception)) {
-                    $e = $jcN76067;
+            } catch (\Throwable $jxN76106) {
+                $jcN76106 = \JR::caught($jxN76106);
+                if (($jcN76106 instanceof \java\lang\Exception)) {
+                    $e = $jcN76106;
                 $logUtil->put_4($this->jouter->commonStrings->EXCEPTION, $this, $this->jouter->commonStrings->RUN, $e);
                 } else {
-                    throw $jxN76067;
+                    throw $jxN76106;
                 }
             }
         }

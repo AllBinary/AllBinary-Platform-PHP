@@ -34,14 +34,14 @@ class TextItemUserIdentifierVisitor extends \org\allbinary\logic\util\visitor\Vi
             } else {
                 try {
                     \org\allbinary\game\input\TextNotificationUtil::getInstance_0()->fireError_1('Only Letters & Numbers Allowed');
-                } catch (\Throwable $jxN68718) {
-                    $jcN68718 = \JR::caught($jxN68718);
-                    if (($jcN68718 instanceof \java\lang\Exception)) {
-                        $e = $jcN68718;
+                } catch (\Throwable $jxN68746) {
+                    $jcN68746 = \JR::caught($jxN68746);
+                    if (($jcN68746 instanceof \java\lang\Exception)) {
+                        $e = $jcN68746;
                     $commonStrings = \org\allbinary\string\CommonStrings::getInstance_0();
                     $this->logUtil->put_4($commonStrings->EXCEPTION, $this, $commonStrings->VISIT, $e);
                     } else {
-                        throw $jxN68718;
+                        throw $jxN68746;
                     }
                 }
                 return \org\allbinary\logic\java\bool\BooleanFactory::getInstance_0()->FALSE;

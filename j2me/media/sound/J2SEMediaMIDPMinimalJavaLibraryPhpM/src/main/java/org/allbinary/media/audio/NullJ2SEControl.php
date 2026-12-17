@@ -2,7 +2,7 @@
 // Generated Code Do Not Modify
 namespace org\allbinary\media\audio;
 
-class NullJ2SEControl extends \java\lang\Object_ implements \javax\sound\sampled\Control {
+class NullJ2SEControl extends \javax\sound\sampled\Control {
     public static $jci_NullJ2SEControl = false;
 
     public static function jclinit() {
@@ -16,7 +16,7 @@ class NullJ2SEControl extends \java\lang\Object_ implements \javax\sound\sampled
         return $this;
     }
     public function jinit_NullJ2SEControl_1($type) {
-        $this->jinit_Object_1($type);
+        $this->jinit_Control_1($type);
         $this->initFields_NullJ2SEControl();
         return $this;
     }

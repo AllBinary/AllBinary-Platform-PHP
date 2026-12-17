@@ -59,14 +59,14 @@ class FileLockUtil extends \java\lang\Object_ {
     public function getLock_1_AbFile($file) {
         try {
             return $this->getLock_1(\org\allbinary\logic\io\AbFileOutputStream::createFromAbFileAppend_2($file, true));
-        } catch (\Throwable $jxN70364) {
-            $jcN70364 = \JR::caught($jxN70364);
-            if (($jcN70364 instanceof \java\lang\Exception)) {
-                $e = $jcN70364;
+        } catch (\Throwable $jxN70396) {
+            $jcN70396 = \JR::caught($jxN70396);
+            if (($jcN70396 instanceof \java\lang\Exception)) {
+                $e = $jcN70396;
             $this->logUtil->put_4('Exception returns null', $this, 'getLock', $e);
             return null;
             } else {
-                throw $jxN70364;
+                throw $jxN70396;
             }
         } finally {
         }
@@ -75,14 +75,14 @@ class FileLockUtil extends \java\lang\Object_ {
         try {
             $fileLock = $this->getLock_1($fileOutputStream->getChannel_0());
             return $fileLock;
-        } catch (\Throwable $jxN70572) {
-            $jcN70572 = \JR::caught($jxN70572);
-            if (($jcN70572 instanceof \java\lang\Exception)) {
-                $e = $jcN70572;
+        } catch (\Throwable $jxN70604) {
+            $jcN70604 = \JR::caught($jxN70604);
+            if (($jcN70604 instanceof \java\lang\Exception)) {
+                $e = $jcN70604;
             $this->logUtil->put_4('Exception returns null', $this, 'getLock', $e);
             return null;
             } else {
-                throw $jxN70572;
+                throw $jxN70604;
             }
         } finally {
             $this->logUtil->putF_3('Finally - Closing FileOutputStream', $this, 'getLock');
@@ -93,14 +93,14 @@ class FileLockUtil extends \java\lang\Object_ {
         try {
             $fileLock = $fileChannel->tryLock_0();
             return $fileLock;
-        } catch (\Throwable $jxN70880) {
-            $jcN70880 = \JR::caught($jxN70880);
-            if (($jcN70880 instanceof \java\lang\Exception)) {
-                $e = $jcN70880;
+        } catch (\Throwable $jxN70912) {
+            $jcN70912 = \JR::caught($jxN70912);
+            if (($jcN70912 instanceof \java\lang\Exception)) {
+                $e = $jcN70912;
             $this->logUtil->put_4('Exception returns null', $this, 'getLock', $e);
             return null;
             } else {
-                throw $jxN70880;
+                throw $jxN70912;
             }
         } finally {
             $this->logUtil->putF_3('Finally - Closing FileChannel', $this, 'getLock');

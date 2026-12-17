@@ -25,16 +25,16 @@ class WorkFlowRequestHelperFactory extends \admin\taghelpers\TagHelperFactory {
     public function getInstance_2($hashMap, $pageContext) {
         try {
             return (new \admin\taghelpers\WorkFlowHelper())->jinit_WorkFlowHelper_2($hashMap, $pageContext);
-        } catch (\Throwable $jxN68559) {
-            $jcN68559 = \JR::caught($jxN68559);
-            if (($jcN68559 instanceof \java\lang\Exception)) {
-                $e = $jcN68559;
+        } catch (\Throwable $jxN68585) {
+            $jcN68585 = \JR::caught($jxN68585);
+            if (($jcN68585 instanceof \java\lang\Exception)) {
+                $e = $jcN68585;
             if (\JV::contains_1(\org\allbinary\logic\communication\log\config\type\LogConfigTypes::$LOGGING, \org\allbinary\logic\communication\log\config\type\LogConfigTypeFactory::getInstance_0()->TAGHELPERFACTORYERROR)) {
                 $this->logUtil->put_4($this->commonStrings->EXCEPTION, $this, $this->commonStrings->GET_INSTANCE, $e);
             }
             return null;
             } else {
-                throw $jxN68559;
+                throw $jxN68585;
             }
         }
     }

@@ -30,17 +30,17 @@ class TransactionResultEntityFactory extends \java\lang\Object_ {
     public function getTransactionResultEntityInstance_0() {
         try {
             return (new \org\allbinary\data\tables\user\commerce\money\payment\transaction\TransactionResultEntity())->jinit_TransactionResultEntity_0();
-        } catch (\Throwable $jxN71282) {
-            $jcN71282 = \JR::caught($jxN71282);
-            if (($jcN71282 instanceof \java\lang\Exception)) {
-                $e = $jcN71282;
+        } catch (\Throwable $jxN71332) {
+            $jcN71332 = \JR::caught($jxN71332);
+            if (($jcN71332 instanceof \java\lang\Exception)) {
+                $e = $jcN71332;
             $commonStrings = \org\allbinary\string\CommonStrings::getInstance_0();
             if (\JV::contains_1(\org\allbinary\logic\communication\log\config\type\LogConfigTypes::$LOGGING, \org\allbinary\logic\communication\log\config\type\LogConfigTypeFactory::getInstance_0()->ENTITYFACTORYERROR)) {
                 $this->logUtil->put_4($commonStrings->EXCEPTION, $this, $commonStrings->GET_INSTANCE, $e);
             }
             return null;
             } else {
-                throw $jxN71282;
+                throw $jxN71332;
             }
         }
     }

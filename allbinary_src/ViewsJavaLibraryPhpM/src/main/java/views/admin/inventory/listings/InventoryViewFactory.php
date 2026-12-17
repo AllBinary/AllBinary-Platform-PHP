@@ -24,17 +24,17 @@ class InventoryViewFactory extends \java\lang\Object_ {
         $logUtil = \org\allbinary\logic\communication\log\LogUtil::getInstance_0();
         try {
             return (new \views\generic\inventory\InventorySearch())->jinit_InventorySearch_1($searchRequest);
-        } catch (\Throwable $jxN69567) {
-            $jcN69567 = \JR::caught($jxN69567);
-            if (($jcN69567 instanceof \java\lang\Exception)) {
-                $e = $jcN69567;
+        } catch (\Throwable $jxN69699) {
+            $jcN69699 = \JR::caught($jxN69699);
+            if (($jcN69699 instanceof \java\lang\Exception)) {
+                $e = $jcN69699;
             if (\JV::contains_1(\org\allbinary\logic\communication\log\config\type\LogConfigTypes::$LOGGING, \org\allbinary\logic\communication\log\config\type\LogConfigTypeFactory::getInstance_0()->TAGHELPERFACTORYERROR)) {
                 $commonStrings = \org\allbinary\string\CommonStrings::getInstance_0();
                 $logUtil->put_4($commonStrings->EXCEPTION, 'InventoryViewFactory', 'getInstance(SearchRequest)', $e);
             }
             return null;
             } else {
-                throw $jxN69567;
+                throw $jxN69699;
             }
         }
     }

@@ -198,13 +198,13 @@ class AllBinaryGameCanvas extends \org\allbinary\canvas\RunnableCanvas implement
                 $popupMenuInputProcessor->init_1($popupMenuRectangle);
             }
             $this->myFontProcessor = \org\allbinary\graphics\font\MyFontProcessor::getInstance_0();
-        } catch (\Throwable $jxN107801) {
-            $jcN107801 = \JR::caught($jxN107801);
-            if (($jcN107801 instanceof \java\lang\Exception)) {
-                $e = $jcN107801;
+        } catch (\Throwable $jxN108265) {
+            $jcN108265 = \JR::caught($jxN108265);
+            if (($jcN108265 instanceof \java\lang\Exception)) {
+                $e = $jcN108265;
             $this->logUtil->put_4($this->commonStrings->EXCEPTION, $this, $this->canvasStrings->ON_DISPLAY_CHANGE_EVENT, $e);
             } else {
-                throw $jxN107801;
+                throw $jxN108265;
             }
         }
     }
@@ -226,13 +226,13 @@ class AllBinaryGameCanvas extends \org\allbinary\canvas\RunnableCanvas implement
             $this->logUtil->putF_3((new \org\allbinary\logic\string\StringMaker())->jinit_StringMaker_0()->append_1($this->commonStrings->START)->append_1(\org\allbinary\graphics\displayable\DisplayInfoSingleton::getInstance_0()->toString_0())->toString_0(), $this, $this->canvasStrings->UPDATE_MEASUREMENT);
             $this->myFontProcessor = $this->updateMyFontProcessor;
             $this->menuBehavior->onDisplayChangeEvent_2($this, $displayChangeEvent);
-        } catch (\Throwable $jxN108911) {
-            $jcN108911 = \JR::caught($jxN108911);
-            if (($jcN108911 instanceof \java\lang\Exception)) {
-                $e = $jcN108911;
+        } catch (\Throwable $jxN109375) {
+            $jcN109375 = \JR::caught($jxN109375);
+            if (($jcN109375 instanceof \java\lang\Exception)) {
+                $e = $jcN109375;
             $this->logUtil->put_4($this->commonStrings->EXCEPTION, $this, $this->canvasStrings->ON_DISPLAY_CHANGE_EVENT, $e);
             } else {
-                throw $jxN108911;
+                throw $jxN109375;
             }
         }
     }
@@ -270,13 +270,13 @@ class AllBinaryGameCanvas extends \org\allbinary\canvas\RunnableCanvas implement
     public function initMenu_0() {
         try {
             $this->menuBehavior->initMenu_1($this);
-        } catch (\Throwable $jxN110270) {
-            $jcN110270 = \JR::caught($jxN110270);
-            if (($jcN110270 instanceof \java\lang\Exception)) {
-                $e = $jcN110270;
+        } catch (\Throwable $jxN110734) {
+            $jcN110734 = \JR::caught($jxN110734);
+            if (($jcN110734 instanceof \java\lang\Exception)) {
+                $e = $jcN110734;
             $this->logUtil->put_4($this->commonStrings->EXCEPTION, $this, 'initMenu', $e);
             } else {
-                throw $jxN110270;
+                throw $jxN110734;
             }
         }
     }
@@ -304,13 +304,13 @@ class AllBinaryGameCanvas extends \org\allbinary\canvas\RunnableCanvas implement
     public function updateMenu_0() {
         try {
             $this->menuBehavior->updateMenu_1($this);
-        } catch (\Throwable $jxN111313) {
-            $jcN111313 = \JR::caught($jxN111313);
-            if (($jcN111313 instanceof \java\lang\Exception)) {
-                $e = $jcN111313;
+        } catch (\Throwable $jxN111777) {
+            $jcN111777 = \JR::caught($jxN111777);
+            if (($jcN111777 instanceof \java\lang\Exception)) {
+                $e = $jcN111777;
             $this->logUtil->put_4($this->commonStrings->EXCEPTION, $this, 'initMenu', $e);
             } else {
-                throw $jxN111313;
+                throw $jxN111777;
             }
         }
     }
@@ -545,13 +545,13 @@ class AllBinaryGameCanvas extends \org\allbinary\canvas\RunnableCanvas implement
             $this->updateTouch_0();
             $this->updateScreenButtonPaintable_0();
             $this->sensorGameUpdateProcessor->sendNotifications_1($this->gameLayerManager);
-        } catch (\Throwable $jxN117953) {
-            $jcN117953 = \JR::caught($jxN117953);
-            if (($jcN117953 instanceof \java\lang\Exception)) {
-                $e = $jcN117953;
+        } catch (\Throwable $jxN118417) {
+            $jcN118417 = \JR::caught($jxN118417);
+            if (($jcN118417 instanceof \java\lang\Exception)) {
+                $e = $jcN118417;
             $this->logUtil->put_4($this->commonStrings->EXCEPTION, $this, 'itemStateChanged', $e);
             } else {
-                throw $jxN117953;
+                throw $jxN118417;
             }
         }
     }
@@ -879,13 +879,13 @@ class AllBinaryGameCanvas extends \org\allbinary\canvas\RunnableCanvas implement
             $gameAdState->setGameIsReady_1(true);
             $this->gameBehavior->run_1($this);
             $this->logUtil->putF_3($this->commonStrings->END_RUNNABLE, $this, $this->commonStrings->RUN);
-        } catch (\Throwable $jxN128090) {
-            $jcN128090 = \JR::caught($jxN128090);
-            if (($jcN128090 instanceof \java\lang\Exception)) {
-                $e = $jcN128090;
+        } catch (\Throwable $jxN128554) {
+            $jcN128554 = \JR::caught($jxN128554);
+            if (($jcN128554 instanceof \java\lang\Exception)) {
+                $e = $jcN128554;
             $this->logUtil->put_4($this->commonStrings->EXCEPTION, $this, $this->commonStrings->RUN, $e);
             } else {
-                throw $jxN128090;
+                throw $jxN128554;
             }
         }
     }
@@ -937,13 +937,13 @@ class AllBinaryGameCanvas extends \org\allbinary\canvas\RunnableCanvas implement
                     $this->end_0();
                 }
             }
-        } catch (\Throwable $jxN129822) {
-            $jcN129822 = \JR::caught($jxN129822);
-            if (($jcN129822 instanceof \java\lang\Exception)) {
-                $e = $jcN129822;
+        } catch (\Throwable $jxN130286) {
+            $jcN130286 = \JR::caught($jxN130286);
+            if (($jcN130286 instanceof \java\lang\Exception)) {
+                $e = $jcN130286;
             $this->logUtil->put_4($this->commonStrings->EXCEPTION, $this, $this->SET_RUNNING, $e);
             } else {
-                throw $jxN129822;
+                throw $jxN130286;
             }
         }
     }

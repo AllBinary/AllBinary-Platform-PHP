@@ -33,20 +33,20 @@ class OrderHistoryTag extends \tags\StoreValidationTransformTag {
             $method = $helperClass->getMethod_2('setOrderStatus', null);
             $result = $method->invoke_2($anyType, null);
             return $result;
-        } catch (\Throwable $jxN70847) {
-            $jcN70847 = \JR::caught($jxN70847);
-            if (($jcN70847 instanceof \org\allbinary\logic\system\security\licensing\LicensingException)) {
-                $e = $jcN70847;
+        } catch (\Throwable $jxN70909) {
+            $jcN70909 = \JR::caught($jxN70909);
+            if (($jcN70909 instanceof \org\allbinary\logic\system\security\licensing\LicensingException)) {
+                $e = $jcN70909;
             throw \JR::t($e);
-            } else if (($jcN70847 instanceof \java\lang\Exception)) {
-                $e = $jcN70847;
+            } else if (($jcN70909 instanceof \java\lang\Exception)) {
+                $e = $jcN70909;
             $error = 'Failed to view order table';
             if (\JV::contains_1(\org\allbinary\logic\communication\log\config\type\LogConfigTypes::$LOGGING, \org\allbinary\logic\communication\log\config\type\LogConfigTypeFactory::getInstance_0()->SQLTAGSERROR)) {
                 $this->logUtil->put_4($this->commonStrings->EXCEPTION, $this, 'setOrderStatus()', $e);
             }
             return $error;
             } else {
-                throw $jxN70847;
+                throw $jxN70909;
             }
         }
     }
@@ -65,18 +65,18 @@ class OrderHistoryTag extends \tags\StoreValidationTransformTag {
                 return parent::doStartTag_0();
             }
             throw \JR::t((new \java\lang\Exception())->jinit_Exception_1('Command Null'));
-        } catch (\Throwable $jxN71386) {
-            $jcN71386 = \JR::caught($jxN71386);
-            if (($jcN71386 instanceof \org\allbinary\logic\system\security\licensing\LicensingException)) {
-                $e = $jcN71386;
+        } catch (\Throwable $jxN71448) {
+            $jcN71448 = \JR::caught($jxN71448);
+            if (($jcN71448 instanceof \org\allbinary\logic\system\security\licensing\LicensingException)) {
+                $e = $jcN71448;
             \org\allbinary\logic\communication\http\request\AbResponseHandler::sendJspTagLicensingRedirect_2($this->pageContext, $e);
             return static::$SKIP_BODY;
-            } else if (($jcN71386 instanceof \java\lang\Exception)) {
-                $e = $jcN71386;
+            } else if (($jcN71448 instanceof \java\lang\Exception)) {
+                $e = $jcN71448;
             \org\allbinary\logic\communication\http\request\AbResponseHandler::sendJspTagRedirect_2($this->pageContext, $e);
             return static::$SKIP_BODY;
             } else {
-                throw $jxN71386;
+                throw $jxN71448;
             }
         }
     }

@@ -31,17 +31,17 @@ class BasicStoreFrontFactory extends \java\lang\Object_ {
         try {
             $storeFronts = (new \org\allbinary\business\context\modules\storefronts\BasicStoreFrontsEntity())->jinit_BasicStoreFrontsEntity_0();
             return $storeFronts->getStoreFrontInterface_1($storeName);
-        } catch (\Throwable $jxN70842) {
-            $jcN70842 = \JR::caught($jxN70842);
-            if (($jcN70842 instanceof \java\lang\Exception)) {
-                $e = $jcN70842;
+        } catch (\Throwable $jxN70885) {
+            $jcN70885 = \JR::caught($jxN70885);
+            if (($jcN70885 instanceof \java\lang\Exception)) {
+                $e = $jcN70885;
             if (\JV::contains_1(\org\allbinary\logic\communication\log\config\type\LogConfigTypes::$LOGGING, \org\allbinary\logic\communication\log\config\type\LogConfigTypeFactory::getInstance_0()->FACTORYERROR)) {
                 $commonStrings = \org\allbinary\string\CommonStrings::getInstance_0();
                 $this->logUtil->put_4($commonStrings->EXCEPTION, $this, $commonStrings->GET_INSTANCE, $e);
             }
             return null;
             } else {
-                throw $jxN70842;
+                throw $jxN70885;
             }
         }
     }

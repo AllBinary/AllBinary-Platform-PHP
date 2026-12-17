@@ -60,14 +60,14 @@ class SimpleFileUtil extends \java\lang\Object_ {
             $outputStream2 = (new \java\io\ByteArrayOutputStream())->jinit_ByteArrayOutputStream_1($max);
             $byteArray = $this->streamUtil->getByteArray_3($inputStream, $outputStream2, $byteArray1);
             $this->streamUtil->close_1($inputStream);
-        } catch (\Throwable $jxN70674) {
-            $jcN70674 = \JR::caught($jxN70674);
-            if (($jcN70674 instanceof \java\lang\Exception)) {
-                $e = $jcN70674;
+        } catch (\Throwable $jxN72270) {
+            $jcN72270 = \JR::caught($jxN72270);
+            if (($jcN72270 instanceof \java\lang\Exception)) {
+                $e = $jcN72270;
             $this->streamUtil->close_1($inputStream);
             $this->logUtil->put_4($this->commonStrings->EXCEPTION, $this, $this->commonStrings->ADD, $e);
             } else {
-                throw $jxN70674;
+                throw $jxN72270;
             }
         }
         if (($byteArray === null)) {

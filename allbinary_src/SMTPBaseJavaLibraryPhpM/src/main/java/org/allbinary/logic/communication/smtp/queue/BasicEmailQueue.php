@@ -69,16 +69,16 @@ class BasicEmailQueue extends \org\allbinary\logic\util\queue\BasicQueue impleme
                 $this->logUtil->putF_3(('Email Send Debug: ' . \JR::s($emailInterface->getDebugInfo_0())), $this, 'send');
             }
             return true;
-        } catch (\Throwable $jxN69371) {
-            $jcN69371 = \JR::caught($jxN69371);
-            if (($jcN69371 instanceof \java\lang\Exception)) {
-                $e = $jcN69371;
+        } catch (\Throwable $jxN69499) {
+            $jcN69499 = \JR::caught($jxN69499);
+            if (($jcN69499 instanceof \java\lang\Exception)) {
+                $e = $jcN69499;
             if (\JV::contains_1(\org\allbinary\logic\communication\log\config\type\LogConfigTypes::$LOGGING, \org\allbinary\logic\communication\log\config\type\LogConfigTypeFactory::getInstance_0()->EMAILLOGGING)) {
                 $this->logUtil->put_4(('Failed Email Send Debug: ' . \JR::s($emailInterface->getDebugInfo_0())), $this, 'send', $e);
             }
             return false;
             } else {
-                throw $jxN69371;
+                throw $jxN69499;
             }
         }
     }

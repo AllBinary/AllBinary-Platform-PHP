@@ -52,17 +52,17 @@ class WindowsOperatingSystemFactory extends \java\lang\Object_ {
                 }
             }
             return $operatingSystemInterface;
-        } catch (\Throwable $jxN69066) {
-            $jcN69066 = \JR::caught($jxN69066);
-            if (($jcN69066 instanceof \java\lang\Exception)) {
-                $e = $jcN69066;
+        } catch (\Throwable $jxN69094) {
+            $jcN69094 = \JR::caught($jxN69094);
+            if (($jcN69094 instanceof \java\lang\Exception)) {
+                $e = $jcN69094;
             if (\JV::contains_1(\org\allbinary\logic\communication\log\config\type\LogConfigTypes::$LOGGING, \org\allbinary\logic\communication\log\config\type\LogConfigTypeFactory::getInstance_0()->FACTORYERROR)) {
                 $commonStrings = \org\allbinary\string\CommonStrings::getInstance_0();
                 $this->logUtil->put_4($commonStrings->EXCEPTION, $this, $commonStrings->GET_INSTANCE, $e);
             }
             return \org\allbinary\logic\system\os\NoOperatingSystem::$NO_OPERATING_SYSTEM;
             } else {
-                throw $jxN69066;
+                throw $jxN69094;
             }
         }
     }

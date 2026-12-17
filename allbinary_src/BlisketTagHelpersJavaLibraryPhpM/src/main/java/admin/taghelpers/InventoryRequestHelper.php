@@ -38,17 +38,17 @@ class InventoryRequestHelper extends \admin\taghelpers\ModifyTable {
                 $this->logUtil->putF_3($success, $this, 'insert()');
             }
             return $success;
-        } catch (\Throwable $jxN71945) {
-            $jcN71945 = \JR::caught($jxN71945);
-            if (($jcN71945 instanceof \java\lang\Exception)) {
-                $e = $jcN71945;
+        } catch (\Throwable $jxN72111) {
+            $jcN72111 = \JR::caught($jxN72111);
+            if (($jcN72111 instanceof \java\lang\Exception)) {
+                $e = $jcN72111;
             $error = 'Failed to add item to Inventory';
             if (\JV::contains_1(\org\allbinary\logic\communication\log\config\type\LogConfigTypes::$LOGGING, \org\allbinary\logic\communication\log\config\type\LogConfigTypeFactory::getInstance_0()->SQLTAGSERROR)) {
                 $this->logUtil->put_4($this->commonStrings->EXCEPTION, $this, 'insert()', $e);
             }
             return $error;
             } else {
-                throw $jxN71945;
+                throw $jxN72111;
             }
         }
     }
@@ -68,17 +68,17 @@ class InventoryRequestHelper extends \admin\taghelpers\ModifyTable {
                 $this->logUtil->putF_3($success, $this, $this->tagStrings->DO_START_TAG);
             }
             return $success;
-        } catch (\Throwable $jxN72480) {
-            $jcN72480 = \JR::caught($jxN72480);
-            if (($jcN72480 instanceof \java\lang\Exception)) {
-                $e = $jcN72480;
+        } catch (\Throwable $jxN72646) {
+            $jcN72646 = \JR::caught($jxN72646);
+            if (($jcN72646 instanceof \java\lang\Exception)) {
+                $e = $jcN72646;
             $error = 'Failed to remove item with from Inventory';
             if (\JV::contains_1(\org\allbinary\logic\communication\log\config\type\LogConfigTypes::$LOGGING, \org\allbinary\logic\communication\log\config\type\LogConfigTypeFactory::getInstance_0()->SQLTAGSERROR)) {
                 $this->logUtil->put_4($this->commonStrings->EXCEPTION, $this, $this->tagStrings->DO_START_TAG, $e);
             }
             return $error;
             } else {
-                throw $jxN72480;
+                throw $jxN72646;
             }
         }
     }
@@ -91,17 +91,17 @@ class InventoryRequestHelper extends \admin\taghelpers\ModifyTable {
                 $this->logUtil->putF_3($success, $this, 'update()');
             }
             return $success;
-        } catch (\Throwable $jxN73258) {
-            $jcN73258 = \JR::caught($jxN73258);
-            if (($jcN73258 instanceof \java\lang\Exception)) {
-                $e = $jcN73258;
+        } catch (\Throwable $jxN73424) {
+            $jcN73424 = \JR::caught($jxN73424);
+            if (($jcN73424 instanceof \java\lang\Exception)) {
+                $e = $jcN73424;
             $error = 'Failed To Update Item';
             if (\JV::contains_1(\org\allbinary\logic\communication\log\config\type\LogConfigTypes::$LOGGING, \org\allbinary\logic\communication\log\config\type\LogConfigTypeFactory::getInstance_0()->SQLTAGSERROR)) {
                 $this->logUtil->put_4($this->commonStrings->EXCEPTION, $this, 'update()', $e);
             }
             return $error;
             } else {
-                throw $jxN73258;
+                throw $jxN73424;
             }
         }
     }

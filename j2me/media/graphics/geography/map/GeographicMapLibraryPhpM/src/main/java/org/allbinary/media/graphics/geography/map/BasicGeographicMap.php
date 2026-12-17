@@ -96,13 +96,13 @@ class BasicGeographicMap extends \org\allbinary\media\graphics\geography\map\Sim
         if ((($allBinaryTiledLayer->getColumns_0() > $i_column) && ($allBinaryTiledLayer->getRows_0() > $i_row))) {
             try {
                 return $this->geographicMapCellPositionFactory->getAt_2($i_column, $i_row);
-            } catch (\Throwable $jxN71749) {
-                $jcN71749 = \JR::caught($jxN71749);
-                if (($jcN71749 instanceof \java\lang\Exception)) {
-                    $e = $jcN71749;
+            } catch (\Throwable $jxN71783) {
+                $jcN71783 = \JR::caught($jxN71783);
+                if (($jcN71783 instanceof \java\lang\Exception)) {
+                    $e = $jcN71783;
                 return \org\allbinary\media\graphics\geography\map\SimpleGeographicMapCellPositionFactory::$NULL_GEOGRAPHIC_MAP_CELL_POSITION;
                 } else {
-                    throw $jxN71749;
+                    throw $jxN71783;
                 }
             }
         } else {

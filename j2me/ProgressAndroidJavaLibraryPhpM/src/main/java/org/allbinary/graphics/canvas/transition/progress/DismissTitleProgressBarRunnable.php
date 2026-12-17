@@ -27,14 +27,14 @@ class DismissTitleProgressBarRunnable extends \org\allbinary\graphics\canvas\tra
     public function run_0() {
         try {
             $this->midletActivity->onDismissProgress_1($this->ZOOM_OUT_AND_IN);
-        } catch (\Throwable $jxN79538) {
-            $jcN79538 = \JR::caught($jxN79538);
-            if (($jcN79538 instanceof \java\lang\Exception)) {
-                $e = $jcN79538;
+        } catch (\Throwable $jxN79706) {
+            $jcN79706 = \JR::caught($jxN79706);
+            if (($jcN79706 instanceof \java\lang\Exception)) {
+                $e = $jcN79706;
             $commonStrings = \org\allbinary\string\CommonStrings::getInstance_0();
             $this->logUtil->put_4($commonStrings->EXCEPTION, $this, $commonStrings->RUN, $e);
             } else {
-                throw $jxN79538;
+                throw $jxN79706;
             }
         }
     }

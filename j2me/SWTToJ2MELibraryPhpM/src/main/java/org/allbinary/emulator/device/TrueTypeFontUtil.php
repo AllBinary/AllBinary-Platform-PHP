@@ -62,15 +62,15 @@ class TrueTypeFontUtil extends \org\allbinary\emulator\device\TrueTypeFontUtilBa
             } else {
                 return $this->fontImage;
             }
-        } catch (\Throwable $jxN80068) {
-            $jcN80068 = \JR::caught($jxN80068);
-            if (($jcN80068 instanceof \java\lang\Exception)) {
-                $e = $jcN80068;
+        } catch (\Throwable $jxN80271) {
+            $jcN80271 = \JR::caught($jxN80271);
+            if (($jcN80271 instanceof \java\lang\Exception)) {
+                $e = $jcN80271;
             $commonStrings = \org\allbinary\string\CommonStrings::getInstance_0();
             \org\allbinary\logic\communication\log\PreLogUtil::putOE_4($commonStrings->EXCEPTION, $this, $commonStrings->EXCEPTION, $e);
             throw \JR::t((new \java\lang\RuntimeException())->jinit_RuntimeException_0());
             } else {
-                throw $jxN80068;
+                throw $jxN80271;
             }
         }
     }

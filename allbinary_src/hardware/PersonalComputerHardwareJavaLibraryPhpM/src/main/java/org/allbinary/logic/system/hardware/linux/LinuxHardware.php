@@ -63,16 +63,16 @@ class LinuxHardware extends \java\lang\Object_ implements \org\allbinary\logic\s
         $lineNumberReader = null;
         try {
             $this->init_2($lineNumberReader, $filePath);
-        } catch (\Throwable $jxN91017) {
-            $jcN91017 = \JR::caught($jxN91017);
-            if (($jcN91017 instanceof \java\lang\Exception)) {
-                $e = $jcN91017;
+        } catch (\Throwable $jxN91130) {
+            $jcN91130 = \JR::caught($jxN91130);
+            if (($jcN91130 instanceof \java\lang\Exception)) {
+                $e = $jcN91130;
             if (\JV::contains_1(\org\allbinary\logic\communication\log\config\type\LogConfigTypes::$LOGGING, \org\allbinary\logic\communication\log\config\type\LogConfigTypeFactory::getInstance_0()->OS)) {
                 $this->logUtil->put_4(('Hardware Data: ' . \JR::s($this->toString_0())), $this, $this->commonStrings->CONSTRUCTOR, $e);
             }
             throw \JR::t($e);
             } else {
-                throw $jxN91017;
+                throw $jxN91130;
             }
         }
     }

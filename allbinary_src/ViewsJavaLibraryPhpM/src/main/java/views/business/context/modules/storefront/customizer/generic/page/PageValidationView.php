@@ -86,16 +86,16 @@ class PageValidationView extends \views\business\context\modules\storefront\cust
                 }
             }
             return $isValid;
-        } catch (\Throwable $jxN75276) {
-            $jcN75276 = \JR::caught($jxN75276);
-            if (($jcN75276 instanceof \java\lang\Exception)) {
-                $e = $jcN75276;
+        } catch (\Throwable $jxN76675) {
+            $jcN76675 = \JR::caught($jxN76675);
+            if (($jcN76675 instanceof \java\lang\Exception)) {
+                $e = $jcN76675;
             if (\JV::contains_1(\org\allbinary\logic\communication\log\config\type\LogConfigTypes::$LOGGING, \org\allbinary\logic\communication\log\config\type\LogConfigTypeFactory::getInstance_0()->VIEWERROR)) {
                 $this->logUtil->put_4('Failed to validate', $this, $this->commonStrings->IS_VALID, $e);
             }
             return false;
             } else {
-                throw $jxN75276;
+                throw $jxN76675;
             }
         }
     }
@@ -127,16 +127,16 @@ class PageValidationView extends \views\business\context\modules\storefront\cust
                 }
             }
             return $stringBuffer->toString_0();
-        } catch (\Throwable $jxN77850) {
-            $jcN77850 = \JR::caught($jxN77850);
-            if (($jcN77850 instanceof \java\lang\Exception)) {
-                $e = $jcN77850;
+        } catch (\Throwable $jxN79249) {
+            $jcN79249 = \JR::caught($jxN79249);
+            if (($jcN79249 instanceof \java\lang\Exception)) {
+                $e = $jcN79249;
             if (\JV::contains_1(\org\allbinary\logic\communication\log\config\type\LogConfigTypes::$LOGGING, \org\allbinary\logic\communication\log\config\type\LogConfigTypeFactory::getInstance_0()->VIEWERROR)) {
                 $this->logUtil->put_4('Failed to generate validation error info', $this, 'validationInfo()', $e);
             }
             return 'An auto generated page name was invalid.';
             } else {
-                throw $jxN77850;
+                throw $jxN79249;
             }
         }
     }

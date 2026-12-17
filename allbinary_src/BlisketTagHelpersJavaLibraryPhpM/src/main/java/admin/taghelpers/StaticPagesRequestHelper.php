@@ -51,15 +51,15 @@ class StaticPagesRequestHelper extends \org\allbinary\business\context\AbContext
             $storeAdminUserEmailEventHandler = \org\allbinary\logic\communication\smtp\event\handler\factory\StoreAdminUserEmailEventHandlerSingletons::getInstance_0()->getInstance_3(\org\allbinary\logic\communication\smtp\event\UserEmailEventNameData::$STOREGENERATINGSTATICPAGES, $this->abeClientInformation, $storeFrontInterface);
             $storeAdminUserEmailEventHandler->receiveEmailInfo_2(\org\allbinary\logic\communication\smtp\event\UserEmailEventNameData::$STOREGENERATINGSTATICPAGES, $storeAdminEmailInfo);
             $adminUserEmailEventHandler->receiveEmailInfo_2(\org\allbinary\logic\communication\smtp\event\UserEmailEventNameData::$STOREGENERATINGSTATICPAGES, $adminEmailInfo);
-        } catch (\Throwable $jxN74096) {
-            $jcN74096 = \JR::caught($jxN74096);
-            if (($jcN74096 instanceof \java\lang\Exception)) {
-                $e = $jcN74096;
+        } catch (\Throwable $jxN74264) {
+            $jcN74264 = \JR::caught($jxN74264);
+            if (($jcN74264 instanceof \java\lang\Exception)) {
+                $e = $jcN74264;
             if (\JV::contains_1(\org\allbinary\logic\communication\log\config\type\LogConfigTypes::$LOGGING, \org\allbinary\logic\communication\log\config\type\LogConfigTypeFactory::getInstance_0()->EMAILLOGGINGERROR)) {
                 $this->logUtil->put_4($this->commonStrings->FAILURE, $this, 'email', $e);
             }
             } else {
-                throw $jxN74096;
+                throw $jxN74264;
             }
         }
     }
@@ -73,17 +73,17 @@ class StaticPagesRequestHelper extends \org\allbinary\business\context\AbContext
                 $this->logUtil->putF_3($success, $this, 'generateStaticPages()');
             }
             return $success;
-        } catch (\Throwable $jxN75047) {
-            $jcN75047 = \JR::caught($jxN75047);
-            if (($jcN75047 instanceof \java\lang\Exception)) {
-                $e = $jcN75047;
+        } catch (\Throwable $jxN75215) {
+            $jcN75215 = \JR::caught($jxN75215);
+            if (($jcN75215 instanceof \java\lang\Exception)) {
+                $e = $jcN75215;
             $error = 'Failed to generate staticpages table';
             if (\JV::contains_1(\org\allbinary\logic\communication\log\config\type\LogConfigTypes::$LOGGING, \org\allbinary\logic\communication\log\config\type\LogConfigTypeFactory::getInstance_0()->SQLTAGSERROR)) {
                 $this->logUtil->put_4($this->commonStrings->EXCEPTION, $this, 'generateStaticPages()', $e);
             }
             return $error;
             } else {
-                throw $jxN75047;
+                throw $jxN75215;
             }
         }
     }
@@ -98,17 +98,17 @@ class StaticPagesRequestHelper extends \org\allbinary\business\context\AbContext
                 $this->logUtil->putF_3($success, $this, 'makePublic()');
             }
             return $success;
-        } catch (\Throwable $jxN75657) {
-            $jcN75657 = \JR::caught($jxN75657);
-            if (($jcN75657 instanceof \java\lang\Exception)) {
-                $e = $jcN75657;
+        } catch (\Throwable $jxN75825) {
+            $jcN75825 = \JR::caught($jxN75825);
+            if (($jcN75825 instanceof \java\lang\Exception)) {
+                $e = $jcN75825;
             $error = 'Failed to makePublic';
             if (\JV::contains_1(\org\allbinary\logic\communication\log\config\type\LogConfigTypes::$LOGGING, \org\allbinary\logic\communication\log\config\type\LogConfigTypeFactory::getInstance_0()->SQLTAGSERROR)) {
                 $this->logUtil->put_4($this->commonStrings->EXCEPTION, $this, 'makePublic()', $e);
             }
             return $error;
             } else {
-                throw $jxN75657;
+                throw $jxN75825;
             }
         }
     }

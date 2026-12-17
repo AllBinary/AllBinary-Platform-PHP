@@ -42,16 +42,16 @@ class TransformGeneratorUtil extends \java\lang\Object_ {
                 $httpTransformInfoInterface->getPropertiesHashMap_0()->put_2($inputOutputTypeData->NAME, $inputOutputTypeData->DEFAULT_FRAGMENT);
             }
             (new \org\allbinary\logic\visual\transform\info\objectConfig\generator\StoreFileGenerator())->jinit_StoreFileGenerator_1($componentInterface->getTransformInfoInterface_0())->process_1($result);
-        } catch (\Throwable $jxN70871) {
-            $jcN70871 = \JR::caught($jxN70871);
-            if (($jcN70871 instanceof \java\lang\Exception)) {
-                $e = $jcN70871;
+        } catch (\Throwable $jxN71019) {
+            $jcN71019 = \JR::caught($jxN71019);
+            if (($jcN71019 instanceof \java\lang\Exception)) {
+                $e = $jcN71019;
             if (\JV::contains_1(\org\allbinary\logic\communication\log\config\type\LogConfigTypes::$LOGGING, \org\allbinary\logic\communication\log\config\type\LogConfigTypeFactory::getInstance_0()->SQLTAGSERROR)) {
                 $this->logUtil->put_4('Failed to generate a view', $this, 'generate()', $e);
             }
             throw \JR::t($e);
             } else {
-                throw $jxN70871;
+                throw $jxN71019;
             }
         }
     }

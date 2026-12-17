@@ -28,10 +28,10 @@ class StoreWorkFlowWrapper extends \org\allbinary\logic\control\workflow\WorkFlo
             $method = $helperClass->getMethod_2('getStoreName', null);
             $result = $method->invoke_2($this->getWorkFlowObject_0(), null);
             return $result;
-        } catch (\Throwable $jxN69361) {
-            $jcN69361 = \JR::caught($jxN69361);
-            if (($jcN69361 instanceof \java\lang\Exception)) {
-                $e = $jcN69361;
+        } catch (\Throwable $jxN69408) {
+            $jcN69408 = \JR::caught($jxN69408);
+            if (($jcN69408 instanceof \java\lang\Exception)) {
+                $e = $jcN69408;
             $error = 'Reflection Exception';
             if (\JV::contains_1(\org\allbinary\logic\communication\log\config\type\LogConfigTypes::$LOGGING, \org\allbinary\logic\communication\log\config\type\LogConfigTypeFactory::getInstance_0()->SQLTAGSERROR)) {
                 $commonStrings = \org\allbinary\string\CommonStrings::getInstance_0();
@@ -39,7 +39,7 @@ class StoreWorkFlowWrapper extends \org\allbinary\logic\control\workflow\WorkFlo
             }
             throw \JR::t((new \java\lang\Exception())->jinit_Exception_1($error));
             } else {
-                throw $jxN69361;
+                throw $jxN69408;
             }
         }
     }

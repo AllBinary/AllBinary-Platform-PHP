@@ -25,16 +25,16 @@ class TransformInfoHelperFactory extends \admin\taghelpers\TagHelperFactory {
     public function getInstance_2($hashMap, $pageContext) {
         try {
             return (new \taghelpers\transform\info\TransformInfoHelper())->jinit_TransformInfoHelper_2($hashMap, $pageContext);
-        } catch (\Throwable $jxN68574) {
-            $jcN68574 = \JR::caught($jxN68574);
-            if (($jcN68574 instanceof \java\lang\Exception)) {
-                $e = $jcN68574;
+        } catch (\Throwable $jxN68600) {
+            $jcN68600 = \JR::caught($jxN68600);
+            if (($jcN68600 instanceof \java\lang\Exception)) {
+                $e = $jcN68600;
             if (\JV::contains_1(\org\allbinary\logic\communication\log\config\type\LogConfigTypes::$LOGGING, \org\allbinary\logic\communication\log\config\type\LogConfigTypeFactory::getInstance_0()->TAGHELPERFACTORYERROR)) {
                 $this->logUtil->put_4($this->commonStrings->EXCEPTION, $this, $this->commonStrings->GET_INSTANCE, $e);
             }
             return null;
             } else {
-                throw $jxN68574;
+                throw $jxN68600;
             }
         }
     }

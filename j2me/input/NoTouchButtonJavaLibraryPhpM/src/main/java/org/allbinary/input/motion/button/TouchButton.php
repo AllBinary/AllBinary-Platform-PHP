@@ -54,13 +54,13 @@ class TouchButton extends \org\allbinary\graphics\paint\Paintable {
             $point = $this->rectangle->getPoint_0();
             $this->animationX = $point->getX_0();
             $this->animationY = $point->getY_0();
-        } catch (\Throwable $jxN70694) {
-            $jcN70694 = \JR::caught($jxN70694);
-            if (($jcN70694 instanceof \java\lang\Exception)) {
-                $e = $jcN70694;
+        } catch (\Throwable $jxN70749) {
+            $jcN70749 = \JR::caught($jxN70749);
+            if (($jcN70749 instanceof \java\lang\Exception)) {
+                $e = $jcN70749;
             $this->logUtil->put_4($this->commonStrings->EXCEPTION, $this, 'updateRectangle', $e);
             } else {
-                throw $jxN70694;
+                throw $jxN70749;
             }
         }
     }

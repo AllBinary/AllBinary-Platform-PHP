@@ -88,13 +88,13 @@ class OpenGLImageCache extends \org\allbinary\image\ImageCache {
                 $this->list->add_1($image);
             }
             $this->renderer->add_1($image);
-        } catch (\Throwable $jxN78747) {
-            $jcN78747 = \JR::caught($jxN78747);
-            if (($jcN78747 instanceof \java\lang\Exception)) {
-                $e = $jcN78747;
+        } catch (\Throwable $jxN78921) {
+            $jcN78921 = \JR::caught($jxN78921);
+            if (($jcN78921 instanceof \java\lang\Exception)) {
+                $e = $jcN78921;
             $this->logUtil->put_4($this->commonStrings->EXCEPTION, $this, $this->commonStrings->INIT, $e);
             } else {
-                throw $jxN78747;
+                throw $jxN78921;
             }
         }
     }

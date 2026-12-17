@@ -58,16 +58,16 @@ class GenericBodyValidation extends \org\allbinary\logic\control\validate\Valida
                 $this->logUtil->putF_3(('BodyValidation: ' . \JR::str($isValid)), $this, $this->commonStrings->IS_VALID);
             }
             return $isValid;
-        } catch (\Throwable $jxN70653) {
-            $jcN70653 = \JR::caught($jxN70653);
-            if (($jcN70653 instanceof \java\lang\Exception)) {
-                $e = $jcN70653;
+        } catch (\Throwable $jxN71821) {
+            $jcN71821 = \JR::caught($jxN71821);
+            if (($jcN71821 instanceof \java\lang\Exception)) {
+                $e = $jcN71821;
             if (\JV::contains_1(\org\allbinary\logic\communication\log\config\type\LogConfigTypes::$LOGGING, \org\allbinary\logic\communication\log\config\type\LogConfigTypeFactory::getInstance_0()->SQLTAGSERROR)) {
                 $this->logUtil->put_4('Failed to validate form', $this, $this->commonStrings->IS_VALID, $e);
             }
             return false;
             } else {
-                throw $jxN70653;
+                throw $jxN71821;
             }
         }
     }
@@ -81,16 +81,16 @@ class GenericBodyValidation extends \org\allbinary\logic\control\validate\Valida
                 $stringBuffer->appendint_1(\org\allbinary\logic\communication\sql\AbSqlData::$MAXBLOB);
             }
             return $stringBuffer->toString_0();
-        } catch (\Throwable $jxN71306) {
-            $jcN71306 = \JR::caught($jxN71306);
-            if (($jcN71306 instanceof \java\lang\Exception)) {
-                $e = $jcN71306;
+        } catch (\Throwable $jxN72474) {
+            $jcN72474 = \JR::caught($jxN72474);
+            if (($jcN72474 instanceof \java\lang\Exception)) {
+                $e = $jcN72474;
             if (\JV::contains_1(\org\allbinary\logic\communication\log\config\type\LogConfigTypes::$LOGGING, \org\allbinary\logic\communication\log\config\type\LogConfigTypeFactory::getInstance_0()->SQLTAGSERROR)) {
                 $this->logUtil->put_4('Failed to generate validation error info', $this, 'validationInfo()', $e);
             }
             return 'Error Validating Form';
             } else {
-                throw $jxN71306;
+                throw $jxN72474;
             }
         }
     }

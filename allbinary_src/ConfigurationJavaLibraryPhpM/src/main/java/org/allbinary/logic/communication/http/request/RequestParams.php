@@ -70,14 +70,14 @@ class RequestParams extends \java\lang\Object_ {
                 $node->appendChild_1(\org\allbinary\data\tree\dom\ModDomHelper::createNameValueNodes_4($document, \org\allbinary\logic\communication\http\request\RequestData::$PARAMETER, \JR::newString($key), \JR::newString($values[0])));
             }
             return $node;
-        } catch (\Throwable $jxN70103) {
-            $jcN70103 = \JR::caught($jxN70103);
-            if (($jcN70103 instanceof \java\lang\Exception)) {
-                $e = $jcN70103;
+        } catch (\Throwable $jxN71439) {
+            $jcN71439 = \JR::caught($jxN71439);
+            if (($jcN71439 instanceof \java\lang\Exception)) {
+                $e = $jcN71439;
             $this->logUtil->put_4($this->commonStrings->EXCEPTION, $this, 'toXmlNode(document)', $e);
             return null;
             } else {
-                throw $jxN70103;
+                throw $jxN71439;
             }
         }
     }

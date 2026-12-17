@@ -43,16 +43,16 @@ class MetaValidation extends \org\allbinary\logic\control\validate\Validation im
         try {
             $valid = true;
             return $valid;
-        } catch (\Throwable $jxN70895) {
-            $jcN70895 = \JR::caught($jxN70895);
-            if (($jcN70895 instanceof \java\lang\Exception)) {
-                $e = $jcN70895;
+        } catch (\Throwable $jxN72238) {
+            $jcN72238 = \JR::caught($jxN72238);
+            if (($jcN72238 instanceof \java\lang\Exception)) {
+                $e = $jcN72238;
             if (\JV::contains_1(\org\allbinary\logic\communication\log\config\type\LogConfigTypes::$LOGGING, \org\allbinary\logic\communication\log\config\type\LogConfigTypeFactory::getInstance_0()->SQLTAGSERROR)) {
                 $this->logUtil->put_4('Failed to validate form', $this, $this->commonStrings->IS_VALID, $e);
             }
             return false;
             } else {
-                throw $jxN70895;
+                throw $jxN72238;
             }
         }
     }
@@ -60,16 +60,16 @@ class MetaValidation extends \org\allbinary\logic\control\validate\Validation im
         try {
             $stringBuffer = (new \org\allbinary\logic\string\StringMaker())->jinit_StringMaker_0();
             return $stringBuffer->toString_0();
-        } catch (\Throwable $jxN71173) {
-            $jcN71173 = \JR::caught($jxN71173);
-            if (($jcN71173 instanceof \java\lang\Exception)) {
-                $e = $jcN71173;
+        } catch (\Throwable $jxN72516) {
+            $jcN72516 = \JR::caught($jxN72516);
+            if (($jcN72516 instanceof \java\lang\Exception)) {
+                $e = $jcN72516;
             if (\JV::contains_1(\org\allbinary\logic\communication\log\config\type\LogConfigTypes::$LOGGING, \org\allbinary\logic\communication\log\config\type\LogConfigTypeFactory::getInstance_0()->SQLTAGSERROR)) {
                 $this->logUtil->put_4('Failed to generate validation error info', $this, 'validationInfo()', $e);
             }
             return 'Error Validating Form';
             } else {
-                throw $jxN71173;
+                throw $jxN72516;
             }
         }
     }
@@ -89,7 +89,7 @@ class MetaValidation extends \org\allbinary\logic\control\validate\Validation im
         return $hashMap;
     }
     public function toXmlNode_1($document) {
-        $node = \org\allbinary\data\tree\dom\ModDomHelper::createNameValueNodes_3($document, \JV::toString_0(\org\allbinary\logic\visual\dhtml\html\head\meta\HtmlMetaData::getInstance_0()->NAME), $this->toHashMap_0());
+        $node = \org\allbinary\data\tree\dom\ModDomHelper::createNameValueNodes_3($document, \JS::toString_0(\org\allbinary\logic\visual\dhtml\html\head\meta\HtmlMetaData::getInstance_0()->NAME), $this->toHashMap_0());
         return $node;
     }
 }

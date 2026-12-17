@@ -30,32 +30,32 @@ class UsersValidationView extends \views\generic\user\UsersView implements \org\
             } else {
                 return false;
             }
-        } catch (\Throwable $jxN70913) {
-            $jcN70913 = \JR::caught($jxN70913);
-            if (($jcN70913 instanceof \java\lang\Exception)) {
-                $e = $jcN70913;
+        } catch (\Throwable $jxN72095) {
+            $jcN72095 = \JR::caught($jxN72095);
+            if (($jcN72095 instanceof \java\lang\Exception)) {
+                $e = $jcN72095;
             if (\JV::contains_1(\org\allbinary\logic\communication\log\config\type\LogConfigTypes::$LOGGING, \org\allbinary\logic\communication\log\config\type\LogConfigTypeFactory::getInstance_0()->VIEWERROR)) {
                 $this->logUtil->put_4('Failed to validate', $this, $this->commonStrings->IS_VALID, $e);
             }
             return false;
             } else {
-                throw $jxN70913;
+                throw $jxN72095;
             }
         }
     }
     public function validationInfo_0() {
         try {
             return 'No Users';
-        } catch (\Throwable $jxN71214) {
-            $jcN71214 = \JR::caught($jxN71214);
-            if (($jcN71214 instanceof \java\lang\Exception)) {
-                $e = $jcN71214;
+        } catch (\Throwable $jxN72396) {
+            $jcN72396 = \JR::caught($jxN72396);
+            if (($jcN72396 instanceof \java\lang\Exception)) {
+                $e = $jcN72396;
             if (\JV::contains_1(\org\allbinary\logic\communication\log\config\type\LogConfigTypes::$LOGGING, \org\allbinary\logic\communication\log\config\type\LogConfigTypeFactory::getInstance_0()->VIEWERROR)) {
                 $this->logUtil->put_4('Failed to generate validation error info', $this, 'validationInfo()', $e);
             }
             return 'Error Getting Validation Info';
             } else {
-                throw $jxN71214;
+                throw $jxN72396;
             }
         }
     }

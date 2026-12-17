@@ -47,16 +47,16 @@ class CustomizersView extends \views\business\context\modules\storefront\HttpSto
                 $node->appendChild_1($viewNameNode);
             }
             return $node;
-        } catch (\Throwable $jxN72983) {
-            $jcN72983 = \JR::caught($jxN72983);
-            if (($jcN72983 instanceof \java\lang\Exception)) {
-                $e = $jcN72983;
+        } catch (\Throwable $jxN74355) {
+            $jcN74355 = \JR::caught($jxN74355);
+            if (($jcN74355 instanceof \java\lang\Exception)) {
+                $e = $jcN74355;
             if (\JV::contains_1(\org\allbinary\logic\communication\log\config\type\LogConfigTypes::$LOGGING, \org\allbinary\logic\communication\log\config\type\LogConfigTypeFactory::getInstance_0()->XSLLOGGINGERROR)) {
                 $this->logUtil->put_4($this->commonStrings->FAILURE, $this, 'toXmlNode', $e);
             }
             return null;
             } else {
-                throw $jxN72983;
+                throw $jxN74355;
             }
         }
     }
@@ -67,16 +67,16 @@ class CustomizersView extends \views\business\context\modules\storefront\HttpSto
         try {
             $this->addDomNodeInterfaces_0();
             return parent::view_0();
-        } catch (\Throwable $jxN74291) {
-            $jcN74291 = \JR::caught($jxN74291);
-            if (($jcN74291 instanceof \java\lang\Exception)) {
-                $e = $jcN74291;
+        } catch (\Throwable $jxN75663) {
+            $jcN75663 = \JR::caught($jxN75663);
+            if (($jcN75663 instanceof \java\lang\Exception)) {
+                $e = $jcN75663;
             if (\JV::contains_1(\org\allbinary\logic\communication\log\config\type\LogConfigTypes::$LOGGING, \org\allbinary\logic\communication\log\config\type\LogConfigTypeFactory::getInstance_0()->TAGHELPERERROR)) {
                 $this->logUtil->put_4($this->commonStrings->EXCEPTION, $this, 'view()', $e);
             }
             throw \JR::t($e);
             } else {
-                throw $jxN74291;
+                throw $jxN75663;
             }
         }
     }

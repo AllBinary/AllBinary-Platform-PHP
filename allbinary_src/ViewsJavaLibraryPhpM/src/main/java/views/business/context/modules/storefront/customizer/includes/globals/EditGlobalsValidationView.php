@@ -26,16 +26,16 @@ class EditGlobalsValidationView extends \views\business\context\modules\storefro
         try {
             $isValid = true;
             return $isValid;
-        } catch (\Throwable $jxN70255) {
-            $jcN70255 = \JR::caught($jxN70255);
-            if (($jcN70255 instanceof \java\lang\Exception)) {
-                $e = $jcN70255;
+        } catch (\Throwable $jxN71431) {
+            $jcN71431 = \JR::caught($jxN71431);
+            if (($jcN71431 instanceof \java\lang\Exception)) {
+                $e = $jcN71431;
             if (\JV::contains_1(\org\allbinary\logic\communication\log\config\type\LogConfigTypes::$LOGGING, \org\allbinary\logic\communication\log\config\type\LogConfigTypeFactory::getInstance_0()->VIEWERROR)) {
                 $this->logUtil->put_4('Failed to validate', $this, $this->commonStrings->IS_VALID, $e);
             }
             return false;
             } else {
-                throw $jxN70255;
+                throw $jxN71431;
             }
         }
     }
@@ -43,16 +43,16 @@ class EditGlobalsValidationView extends \views\business\context\modules\storefro
         try {
             $stringBuffer = (new \org\allbinary\logic\string\StringMaker())->jinit_StringMaker_0();
             return $stringBuffer->toString_0();
-        } catch (\Throwable $jxN70529) {
-            $jcN70529 = \JR::caught($jxN70529);
-            if (($jcN70529 instanceof \java\lang\Exception)) {
-                $e = $jcN70529;
+        } catch (\Throwable $jxN71705) {
+            $jcN71705 = \JR::caught($jxN71705);
+            if (($jcN71705 instanceof \java\lang\Exception)) {
+                $e = $jcN71705;
             if (\JV::contains_1(\org\allbinary\logic\communication\log\config\type\LogConfigTypes::$LOGGING, \org\allbinary\logic\communication\log\config\type\LogConfigTypeFactory::getInstance_0()->VIEWERROR)) {
                 $this->logUtil->put_4('Failed to generate validation error info', $this, 'validationInfo()', $e);
             }
             return 'Error Getting Validation Info';
             } else {
-                throw $jxN70529;
+                throw $jxN71705;
             }
         }
     }

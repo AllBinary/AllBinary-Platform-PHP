@@ -38,15 +38,15 @@ class HardwareFactory extends \java\lang\Object_ {
                 return (new \org\allbinary\logic\system\hardware\android\AndroidHardware())->jinit_AndroidHardware_0();
             }
             throw \JR::t((new \java\lang\Exception())->jinit_Exception_1(('No Hardware Imp for: ' . \JR::s($os->getName_0()))));
-        } catch (\Throwable $jxN68701) {
-            $jcN68701 = \JR::caught($jxN68701);
-            if (($jcN68701 instanceof \java\lang\Exception)) {
-                $e = $jcN68701;
+        } catch (\Throwable $jxN68729) {
+            $jcN68729 = \JR::caught($jxN68729);
+            if (($jcN68729 instanceof \java\lang\Exception)) {
+                $e = $jcN68729;
             $commonStrings = \org\allbinary\string\CommonStrings::getInstance_0();
             $this->logUtil->put_4('Ignoring Exception Returning NoHardware', $this, $commonStrings->GET_INSTANCE, $e);
             return (new \org\allbinary\logic\system\hardware\NoHardware())->jinit_NoHardware_0();
             } else {
-                throw $jxN68701;
+                throw $jxN68729;
             }
         }
     }

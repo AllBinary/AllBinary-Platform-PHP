@@ -30,14 +30,14 @@ class TouchScreenFactory extends \java\lang\Object_ {
         try {
             $this->setTouch_1(true);
             $this->setMultiTouch_1(false);
-        } catch (\Throwable $jxN67753) {
-            $jcN67753 = \JR::caught($jxN67753);
-            if (($jcN67753 instanceof \java\lang\Exception)) {
-                $e = $jcN67753;
+        } catch (\Throwable $jxN67769) {
+            $jcN67769 = \JR::caught($jxN67769);
+            if (($jcN67769 instanceof \java\lang\Exception)) {
+                $e = $jcN67769;
             $commonStrings = \org\allbinary\string\CommonStrings::getInstance_0();
             $this->logUtil->put_4($commonStrings->EXCEPTION, self::$SINGLETON, $commonStrings->GET_INSTANCE, $e);
             } else {
-                throw $jxN67753;
+                throw $jxN67769;
             }
         }
         return $this;

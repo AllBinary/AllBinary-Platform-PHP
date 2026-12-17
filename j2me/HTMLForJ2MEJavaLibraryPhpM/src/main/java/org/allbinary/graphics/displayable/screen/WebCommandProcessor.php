@@ -35,14 +35,14 @@ class WebCommandProcessor extends \java\lang\Object_ {
     public function process_3($midletCommandListener, $command, $canvas) {
         try {
             \playn\core\PlayN::openURL_1($this->list->removeAt_1(0));
-        } catch (\Throwable $jxN76298) {
-            $jcN76298 = \JR::caught($jxN76298);
-            if (($jcN76298 instanceof \java\lang\Exception)) {
-                $e = $jcN76298;
+        } catch (\Throwable $jxN76555) {
+            $jcN76555 = \JR::caught($jxN76555);
+            if (($jcN76555 instanceof \java\lang\Exception)) {
+                $e = $jcN76555;
             $commonStrings = \org\allbinary\string\CommonStrings::getInstance_0();
             $this->logUtil->put_4($commonStrings->EXCEPTION, $this, $commonStrings->PROCESS, $e);
             } else {
-                throw $jxN76298;
+                throw $jxN76555;
             }
         }
     }

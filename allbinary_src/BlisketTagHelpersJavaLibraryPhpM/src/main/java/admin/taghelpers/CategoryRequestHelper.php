@@ -34,15 +34,15 @@ class CategoryRequestHelper extends \admin\taghelpers\ModifyTable {
             $this->pageContext = $pageContext;
             $this->hashMap = $hashMap;
             $this->getXmlData_0();
-        } catch (\Throwable $jxN73337) {
-            $jcN73337 = \JR::caught($jxN73337);
-            if (($jcN73337 instanceof \java\lang\Exception)) {
-                $e = $jcN73337;
+        } catch (\Throwable $jxN74536) {
+            $jcN74536 = \JR::caught($jxN74536);
+            if (($jcN74536 instanceof \java\lang\Exception)) {
+                $e = $jcN74536;
             if (\JV::contains_1(\org\allbinary\logic\communication\log\config\type\LogConfigTypes::$LOGGING, \org\allbinary\logic\communication\log\config\type\LogConfigTypeFactory::getInstance_0()->TAGHELPERERROR)) {
                 $this->logUtil->put_4($this->commonStrings->EXCEPTION, $this, 'CategoryRequestHelper()', $e);
             }
             } else {
-                throw $jxN73337;
+                throw $jxN74536;
             }
         }
         return $this;
@@ -94,15 +94,15 @@ class CategoryRequestHelper extends \admin\taghelpers\ModifyTable {
                     $this->childCategoryInterface = $this->categoryInterface;
                 }
             }
-        } catch (\Throwable $jxN73803) {
-            $jcN73803 = \JR::caught($jxN73803);
-            if (($jcN73803 instanceof \java\lang\Exception)) {
-                $e = $jcN73803;
+        } catch (\Throwable $jxN75002) {
+            $jcN75002 = \JR::caught($jxN75002);
+            if (($jcN75002 instanceof \java\lang\Exception)) {
+                $e = $jcN75002;
             if (\JV::contains_1(\org\allbinary\logic\communication\log\config\type\LogConfigTypes::$LOGGING, \org\allbinary\logic\communication\log\config\type\LogConfigTypeFactory::getInstance_0()->TAGHELPERERROR)) {
                 $this->logUtil->put_4($this->commonStrings->EXCEPTION, $this, 'getXmlData()', $e);
             }
             } else {
-                throw $jxN73803;
+                throw $jxN75002;
             }
         }
     }
@@ -134,17 +134,17 @@ class CategoryRequestHelper extends \admin\taghelpers\ModifyTable {
                 $this->logUtil->putF_3($success, $this, 'insert()');
             }
             return $success;
-        } catch (\Throwable $jxN76337) {
-            $jcN76337 = \JR::caught($jxN76337);
-            if (($jcN76337 instanceof \java\lang\Exception)) {
-                $e = $jcN76337;
+        } catch (\Throwable $jxN77536) {
+            $jcN77536 = \JR::caught($jxN77536);
+            if (($jcN77536 instanceof \java\lang\Exception)) {
+                $e = $jcN77536;
             $error = 'Failed to add item to Category';
             if (\JV::contains_1(\org\allbinary\logic\communication\log\config\type\LogConfigTypes::$LOGGING, \org\allbinary\logic\communication\log\config\type\LogConfigTypeFactory::getInstance_0()->SQLTAGSERROR)) {
                 $this->logUtil->put_4($this->commonStrings->EXCEPTION, $this, 'insert()', $e);
             }
             return $error;
             } else {
-                throw $jxN76337;
+                throw $jxN77536;
             }
         }
     }
@@ -159,31 +159,31 @@ class CategoryRequestHelper extends \admin\taghelpers\ModifyTable {
                 $this->logUtil->putF_3($success, $this, 'delete()');
             }
             return $success;
-        } catch (\Throwable $jxN76876) {
-            $jcN76876 = \JR::caught($jxN76876);
-            if (($jcN76876 instanceof \java\lang\Exception)) {
-                $e = $jcN76876;
+        } catch (\Throwable $jxN78075) {
+            $jcN78075 = \JR::caught($jxN78075);
+            if (($jcN78075 instanceof \java\lang\Exception)) {
+                $e = $jcN78075;
             try {
                 $error = ('Failed to remove category: ' . \JR::str($this->childCategoryInterface->getPath_0()));
                 if (\JV::contains_1(\org\allbinary\logic\communication\log\config\type\LogConfigTypes::$LOGGING, \org\allbinary\logic\communication\log\config\type\LogConfigTypeFactory::getInstance_0()->SQLTAGSERROR)) {
                     $this->logUtil->put_4($this->commonStrings->EXCEPTION, $this, 'delete()', $e);
                 }
                 return $error;
-            } catch (\Throwable $jxN77251) {
-                $jcN77251 = \JR::caught($jxN77251);
-                if (($jcN77251 instanceof \java\lang\Exception)) {
-                    $e2 = $jcN77251;
+            } catch (\Throwable $jxN78450) {
+                $jcN78450 = \JR::caught($jxN78450);
+                if (($jcN78450 instanceof \java\lang\Exception)) {
+                    $e2 = $jcN78450;
                 $error = 'Failed to remove category and show the path of the failed category';
                 if (\JV::contains_1(\org\allbinary\logic\communication\log\config\type\LogConfigTypes::$LOGGING, \org\allbinary\logic\communication\log\config\type\LogConfigTypeFactory::getInstance_0()->SQLTAGSERROR)) {
                     $this->logUtil->put_4($this->commonStrings->EXCEPTION, $this, 'delete()', $e2);
                 }
                 return $error;
                 } else {
-                    throw $jxN77251;
+                    throw $jxN78450;
                 }
             }
             } else {
-                throw $jxN76876;
+                throw $jxN78075;
             }
         }
     }
@@ -195,17 +195,17 @@ class CategoryRequestHelper extends \admin\taghelpers\ModifyTable {
                 $this->logUtil->putF_3($xmlString, $this, 'viewCategory()');
             }
             return $xmlString;
-        } catch (\Throwable $jxN77700) {
-            $jcN77700 = \JR::caught($jxN77700);
-            if (($jcN77700 instanceof \java\lang\Exception)) {
-                $e = $jcN77700;
+        } catch (\Throwable $jxN78899) {
+            $jcN78899 = \JR::caught($jxN78899);
+            if (($jcN78899 instanceof \java\lang\Exception)) {
+                $e = $jcN78899;
             $error = 'Failed to get Category';
             if (\JV::contains_1(\org\allbinary\logic\communication\log\config\type\LogConfigTypes::$LOGGING, \org\allbinary\logic\communication\log\config\type\LogConfigTypeFactory::getInstance_0()->SQLTAGSERROR)) {
                 $this->logUtil->put_4($this->commonStrings->EXCEPTION, $this, 'viewCategory()', $e);
             }
             return $error;
             } else {
-                throw $jxN77700;
+                throw $jxN78899;
             }
         }
     }
@@ -216,17 +216,17 @@ class CategoryRequestHelper extends \admin\taghelpers\ModifyTable {
                 $this->logUtil->putF_3($success, $this, 'viewCategories()');
             }
             return $success;
-        } catch (\Throwable $jxN78168) {
-            $jcN78168 = \JR::caught($jxN78168);
-            if (($jcN78168 instanceof \java\lang\Exception)) {
-                $e = $jcN78168;
+        } catch (\Throwable $jxN79367) {
+            $jcN79367 = \JR::caught($jxN79367);
+            if (($jcN79367 instanceof \java\lang\Exception)) {
+                $e = $jcN79367;
             $error = 'Failed to view Categories table';
             if (\JV::contains_1(\org\allbinary\logic\communication\log\config\type\LogConfigTypes::$LOGGING, \org\allbinary\logic\communication\log\config\type\LogConfigTypeFactory::getInstance_0()->SQLTAGSERROR)) {
                 $this->logUtil->put_4($this->commonStrings->EXCEPTION, $this, 'viewCategories()', $e);
             }
             return $error;
             } else {
-                throw $jxN78168;
+                throw $jxN79367;
             }
         }
     }
@@ -237,17 +237,17 @@ class CategoryRequestHelper extends \admin\taghelpers\ModifyTable {
                 $this->logUtil->putF_3($success, $this, 'update()');
             }
             return $success;
-        } catch (\Throwable $jxN78576) {
-            $jcN78576 = \JR::caught($jxN78576);
-            if (($jcN78576 instanceof \java\lang\Exception)) {
-                $e = $jcN78576;
+        } catch (\Throwable $jxN79775) {
+            $jcN79775 = \JR::caught($jxN79775);
+            if (($jcN79775 instanceof \java\lang\Exception)) {
+                $e = $jcN79775;
             $error = 'Failed to add Item';
             if (\JV::contains_1(\org\allbinary\logic\communication\log\config\type\LogConfigTypes::$LOGGING, \org\allbinary\logic\communication\log\config\type\LogConfigTypeFactory::getInstance_0()->SQLTAGSERROR)) {
                 $this->logUtil->put_4($this->commonStrings->EXCEPTION, $this, 'update()', $e);
             }
             return $error;
             } else {
-                throw $jxN78576;
+                throw $jxN79775;
             }
         }
     }

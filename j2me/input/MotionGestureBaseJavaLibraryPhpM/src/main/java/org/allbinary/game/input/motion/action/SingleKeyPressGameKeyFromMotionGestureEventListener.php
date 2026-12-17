@@ -31,14 +31,14 @@ class SingleKeyPressGameKeyFromMotionGestureEventListener extends \org\allbinary
             $gameKeyCompleteMotionGestureInputEvent = $completeMotionGestureInputEvent;
             $gameKeyEvent = $gameKeyCompleteMotionGestureInputEvent->getGameKeyEvent_0();
             \org\allbinary\game\input\event\PressGameKeyEventHandler::getInstance_0()->fireEvent_1($gameKeyEvent);
-        } catch (\Throwable $jxN68849) {
-            $jcN68849 = \JR::caught($jxN68849);
-            if (($jcN68849 instanceof \java\lang\Exception)) {
-                $e = $jcN68849;
+        } catch (\Throwable $jxN68885) {
+            $jcN68885 = \JR::caught($jxN68885);
+            if (($jcN68885 instanceof \java\lang\Exception)) {
+                $e = $jcN68885;
             $commonStrings = \org\allbinary\string\CommonStrings::getInstance_0();
             $this->logUtil->put_4($commonStrings->EXCEPTION, $this, 'onCompleteMotionGestureInputEvent', $e);
             } else {
-                throw $jxN68849;
+                throw $jxN68885;
             }
         }
     }

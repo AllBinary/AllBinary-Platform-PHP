@@ -57,15 +57,15 @@ class InitInfo extends \java\lang\Object_ {
                 $initInfoEntity->update_0();
             }
             $this->hasRead = false;
-        } catch (\Throwable $jxN71843) {
-            $jcN71843 = \JR::caught($jxN71843);
-            if (($jcN71843 instanceof \java\lang\Exception)) {
-                $e = $jcN71843;
+        } catch (\Throwable $jxN71896) {
+            $jcN71896 = \JR::caught($jxN71896);
+            if (($jcN71896 instanceof \java\lang\Exception)) {
+                $e = $jcN71896;
             if (\JV::contains_1(\org\allbinary\logic\communication\log\config\type\LogConfigTypes::$LOGGING, \org\allbinary\logic\communication\log\config\type\LogConfigTypeFactory::getInstance_0()->PRELOADERERROR)) {
                 \org\allbinary\logic\communication\log\PreLogUtil::putOE_4('error', 'InitInfo', 'set()', $e);
             }
             } else {
-                throw $jxN71843;
+                throw $jxN71896;
             }
         }
     }
@@ -74,15 +74,15 @@ class InitInfo extends \java\lang\Object_ {
             $this->testing = $hashMap->get_1($this->TESTING);
             $this->mainPath = (new \org\allbinary\logic\io\path\AbPath())->jinit_AbPath_2($hashMap->get_1($this->MAINPATH), \org\allbinary\logic\string\StringUtil::getInstance_0()->EMPTY_STRING);
             $this->testHtmlPath = (new \org\allbinary\logic\io\path\AbPath())->jinit_AbPath_2($hashMap->get_1($this->TESTHTMLPATH), \org\allbinary\logic\string\StringUtil::getInstance_0()->EMPTY_STRING);
-        } catch (\Throwable $jxN72468) {
-            $jcN72468 = \JR::caught($jxN72468);
-            if (($jcN72468 instanceof \java\lang\Exception)) {
-                $e = $jcN72468;
+        } catch (\Throwable $jxN72521) {
+            $jcN72521 = \JR::caught($jxN72521);
+            if (($jcN72521 instanceof \java\lang\Exception)) {
+                $e = $jcN72521;
             if (\JV::contains_1(\org\allbinary\logic\communication\log\config\type\LogConfigTypes::$LOGGING, \org\allbinary\logic\communication\log\config\type\LogConfigTypeFactory::getInstance_0()->PRELOADERERROR)) {
                 \org\allbinary\logic\communication\log\PreLogUtil::putOE_4('error', 'InitInfo', 'set()', $e);
             }
             } else {
-                throw $jxN72468;
+                throw $jxN72521;
             }
         }
     }
@@ -93,16 +93,16 @@ class InitInfo extends \java\lang\Object_ {
             $this->testHtmlPath = null;
             $initInfoEntity = (new \org\allbinary\business\init\InitInfoEntity())->jinit_InitInfoEntity_0();
             $initInfoEntity->get_0();
-        } catch (\Throwable $jxN72929) {
-            $jcN72929 = \JR::caught($jxN72929);
-            if (($jcN72929 instanceof \java\lang\Exception)) {
-                $e = $jcN72929;
+        } catch (\Throwable $jxN72982) {
+            $jcN72982 = \JR::caught($jxN72982);
+            if (($jcN72982 instanceof \java\lang\Exception)) {
+                $e = $jcN72982;
             if (\JV::contains_1(\org\allbinary\logic\communication\log\config\type\LogConfigTypes::$LOGGING, \org\allbinary\logic\communication\log\config\type\LogConfigTypeFactory::getInstance_0()->PRELOADERERROR)) {
                 \org\allbinary\logic\communication\log\PreLogUtil::putOE_4('error', 'InitInfo', 'set()', $e);
             }
             return;
             } else {
-                throw $jxN72929;
+                throw $jxN72982;
             }
         }
     }
@@ -115,16 +115,16 @@ class InitInfo extends \java\lang\Object_ {
                 $this->hasRead = true;
                 $this->get_0();
             }
-        } catch (\Throwable $jxN73311) {
-            $jcN73311 = \JR::caught($jxN73311);
-            if (($jcN73311 instanceof \java\lang\Exception)) {
-                $e = $jcN73311;
+        } catch (\Throwable $jxN73364) {
+            $jcN73364 = \JR::caught($jxN73364);
+            if (($jcN73364 instanceof \java\lang\Exception)) {
+                $e = $jcN73364;
             if (\JV::contains_1(\org\allbinary\logic\communication\log\config\type\LogConfigTypes::$LOGGING, \org\allbinary\logic\communication\log\config\type\LogConfigTypeFactory::getInstance_0()->PRELOADERERROR)) {
                 \org\allbinary\logic\communication\log\PreLogUtil::putOE_4('error', 'InitInfo', 'updateIfNeeded()', $e);
             }
             return;
             } else {
-                throw $jxN73311;
+                throw $jxN73364;
             }
         }
     }
@@ -132,16 +132,16 @@ class InitInfo extends \java\lang\Object_ {
         try {
             $this->updateIfNeeded_0();
             return \org\allbinary\logic\java\bool\BooleanUtil::getInstance_0()->getFromString_1($this->testing);
-        } catch (\Throwable $jxN73557) {
-            $jcN73557 = \JR::caught($jxN73557);
-            if (($jcN73557 instanceof \java\lang\Exception)) {
-                $e = $jcN73557;
+        } catch (\Throwable $jxN73610) {
+            $jcN73610 = \JR::caught($jxN73610);
+            if (($jcN73610 instanceof \java\lang\Exception)) {
+                $e = $jcN73610;
             if (\JV::contains_1(\org\allbinary\logic\communication\log\config\type\LogConfigTypes::$LOGGING, \org\allbinary\logic\communication\log\config\type\LogConfigTypeFactory::getInstance_0()->PRELOADERERROR)) {
                 \org\allbinary\logic\communication\log\PreLogUtil::putOE_4('error', 'InitInfo', 'updateIfNeeded()', $e);
             }
             return false;
             } else {
-                throw $jxN73557;
+                throw $jxN73610;
             }
         }
     }

@@ -27,14 +27,14 @@ class CompleteMotionGestureInputEvent extends \org\allbinary\logic\util\event\Al
         $this->setName_1($name);
         try {
             $this->setMotionGestureInput_1($motionGestureInput);
-        } catch (\Throwable $jxN67966) {
-            $jcN67966 = \JR::caught($jxN67966);
-            if (($jcN67966 instanceof \java\lang\Exception)) {
-                $e = $jcN67966;
+        } catch (\Throwable $jxN67987) {
+            $jcN67987 = \JR::caught($jxN67987);
+            if (($jcN67987 instanceof \java\lang\Exception)) {
+                $e = $jcN67987;
             $commonStrings = \org\allbinary\string\CommonStrings::getInstance_0();
             $this->logUtil->put_4($commonStrings->EXCEPTION, $this, 'InputToGameKeyEventAction', $e);
             } else {
-                throw $jxN67966;
+                throw $jxN67987;
             }
         }
         return $this;

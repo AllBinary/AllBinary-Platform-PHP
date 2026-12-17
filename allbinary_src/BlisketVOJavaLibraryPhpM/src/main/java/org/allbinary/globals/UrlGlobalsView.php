@@ -22,7 +22,7 @@ class UrlGlobalsView extends \java\lang\Object_ implements \org\allbinary\data\t
     }
     public function toXmlNode_1($document) {
         $hashMap = \org\allbinary\logic\StdUtil::getInstance_0()->createHashMap_0();
-        $hashMap->put_2(\org\allbinary\globals\UrlGlobalsData::$WEBAPPPATH, static::$URLGLOBALS->getWebappPath_0());
+        $hashMap->put_2(\org\allbinary\globals\UrlGlobalsData::$WEBAPPPATH, \org\allbinary\globals\URLGLOBALS::getWebappPath_0());
         $node = \org\allbinary\data\tree\dom\ModDomHelper::createNameValueNodes_3($document, \org\allbinary\globals\UrlGlobalsData::$NAME, $hashMap);
         return $node;
     }

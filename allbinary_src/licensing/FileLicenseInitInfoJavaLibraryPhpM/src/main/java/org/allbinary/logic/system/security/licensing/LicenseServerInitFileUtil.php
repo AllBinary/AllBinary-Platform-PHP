@@ -36,13 +36,13 @@ class LicenseServerInitFileUtil extends \java\lang\Object_ {
             } else {
                 $this->write_0();
             }
-        } catch (\Throwable $jxN71246) {
-            $jcN71246 = \JR::caught($jxN71246);
-            if (($jcN71246 instanceof \java\lang\Exception)) {
-                $e = $jcN71246;
+        } catch (\Throwable $jxN72079) {
+            $jcN72079 = \JR::caught($jxN72079);
+            if (($jcN72079 instanceof \java\lang\Exception)) {
+                $e = $jcN72079;
             $this->logUtil->put_4($this->commonStrings->EXCEPTION, $this, $this->commonStrings->INIT, $e);
             } else {
-                throw $jxN71246;
+                throw $jxN72079;
             }
         }
     }
@@ -67,13 +67,13 @@ class LicenseServerInitFileUtil extends \java\lang\Object_ {
             }
             $this->logUtil->putF_3(('Wrote Bytes: ' . ($index)), $this, $this->commonStrings->INIT);
             $fileOutputStream->flush_0();
-        } catch (\Throwable $jxN71672) {
-            $jcN71672 = \JR::caught($jxN71672);
-            if (($jcN71672 instanceof \java\lang\Exception)) {
-                $e = $jcN71672;
+        } catch (\Throwable $jxN72505) {
+            $jcN72505 = \JR::caught($jxN72505);
+            if (($jcN72505 instanceof \java\lang\Exception)) {
+                $e = $jcN72505;
             $this->logUtil->put_4($this->commonStrings->EXCEPTION, $this, $this->commonStrings->INIT, $e);
             } else {
-                throw $jxN71672;
+                throw $jxN72505;
             }
         } finally {
             \org\allbinary\logic\io\StreamUtil::getInstance_0()->close_1($fileOutputStream);

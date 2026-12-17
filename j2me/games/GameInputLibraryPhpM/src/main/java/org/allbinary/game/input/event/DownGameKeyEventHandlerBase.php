@@ -47,13 +47,13 @@ class DownGameKeyEventHandlerBase extends \org\allbinary\logic\util\event\handle
             try {
                 $playerGameInput = $this->list->objectArray[$index];
                 $playerGameInput->onDownGameKeyEvent_1($eventObject);
-            } catch (\Throwable $jxN68268) {
-                $jcN68268 = \JR::caught($jxN68268);
-                if (($jcN68268 instanceof \java\lang\Exception)) {
-                    $e = $jcN68268;
+            } catch (\Throwable $jxN68294) {
+                $jcN68294 = \JR::caught($jxN68294);
+                if (($jcN68294 instanceof \java\lang\Exception)) {
+                    $e = $jcN68294;
                 $this->logUtil->put_4($this->commonStrings->EXCEPTION, $this, \org\allbinary\logic\util\event\EventStrings::getInstance_0()->FIRE_EVENT, $e);
                 } else {
-                    throw $jxN68268;
+                    throw $jxN68294;
                 }
             }
         }
@@ -76,13 +76,13 @@ class DownGameKeyEventHandlerBase extends \org\allbinary\logic\util\event\handle
                 $eventListenerInterface = $this->list->get_1($index);
                 $stringBuffer->append_1(self::$LISTENER_LABEL);
                 $stringBuffer->append_1($eventListenerInterface->toString_0());
-            } catch (\Throwable $jxN69209) {
-                $jcN69209 = \JR::caught($jxN69209);
-                if (($jcN69209 instanceof \java\lang\Exception)) {
-                    $e = $jcN69209;
+            } catch (\Throwable $jxN69235) {
+                $jcN69235 = \JR::caught($jxN69235);
+                if (($jcN69235 instanceof \java\lang\Exception)) {
+                    $e = $jcN69235;
                 $this->logUtil->put_4($this->commonStrings->EXCEPTION, $this, $this->commonStrings->TOSTRING, $e);
                 } else {
-                    throw $jxN69209;
+                    throw $jxN69235;
                 }
             }
             $index = \JR::i32($index + 1);

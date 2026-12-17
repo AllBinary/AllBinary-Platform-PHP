@@ -39,16 +39,16 @@ class MiniBasketView extends \views\business\context\modules\storefront\HttpStor
             $basketNode->appendChild_1($totalWeightNode);
             $basketNode->appendChild_1($subTotalNode);
             return $basketNode;
-        } catch (\Throwable $jxN70603) {
-            $jcN70603 = \JR::caught($jxN70603);
-            if (($jcN70603 instanceof \java\lang\Exception)) {
-                $e = $jcN70603;
+        } catch (\Throwable $jxN71777) {
+            $jcN71777 = \JR::caught($jxN71777);
+            if (($jcN71777 instanceof \java\lang\Exception)) {
+                $e = $jcN71777;
             if (\JV::contains_1(\org\allbinary\logic\communication\log\config\type\LogConfigTypes::$LOGGING, \org\allbinary\logic\communication\log\config\type\LogConfigTypeFactory::getInstance_0()->XSLLOGGINGERROR)) {
                 $this->logUtil->put_4($this->commonStrings->FAILURE, $this, 'toXmlNode', $e);
             }
             throw \JR::t($e);
             } else {
-                throw $jxN70603;
+                throw $jxN71777;
             }
         }
     }
@@ -59,16 +59,16 @@ class MiniBasketView extends \views\business\context\modules\storefront\HttpStor
         try {
             $this->addDomNodeInterfaces_0();
             return parent::view_0();
-        } catch (\Throwable $jxN71614) {
-            $jcN71614 = \JR::caught($jxN71614);
-            if (($jcN71614 instanceof \java\lang\Exception)) {
-                $e = $jcN71614;
+        } catch (\Throwable $jxN72788) {
+            $jcN72788 = \JR::caught($jxN72788);
+            if (($jcN72788 instanceof \java\lang\Exception)) {
+                $e = $jcN72788;
             if (\JV::contains_1(\org\allbinary\logic\communication\log\config\type\LogConfigTypes::$LOGGING, \org\allbinary\logic\communication\log\config\type\LogConfigTypeFactory::getInstance_0()->TAGHELPERERROR)) {
                 $this->logUtil->put_4($this->commonStrings->EXCEPTION, $this, 'view()', $e);
             }
             throw \JR::t($e);
             } else {
-                throw $jxN71614;
+                throw $jxN72788;
             }
         }
     }

@@ -25,14 +25,14 @@ class AdvancedRTSLayerFormFactory extends \org\allbinary\game\input\RTSLayerForm
         try {
             $items = $itemArrayFactoryInterface->getItems_0();
             $scrollSelectionForm = \org\allbinary\game\layer\RTSScrollSelectionFormFactory::getInstance_2($label, $items);
-        } catch (\Throwable $jxN80247) {
-            $jcN80247 = \JR::caught($jxN80247);
-            if (($jcN80247 instanceof \java\lang\Exception)) {
-                $e = $jcN80247;
+        } catch (\Throwable $jxN80445) {
+            $jcN80445 = \JR::caught($jxN80445);
+            if (($jcN80445 instanceof \java\lang\Exception)) {
+                $e = $jcN80445;
             $commonStrings = \org\allbinary\string\CommonStrings::getInstance_0();
             $this->logUtil->put_4($commonStrings->EXCEPTION, $this, $commonStrings->CONSTRUCTOR, $e);
             } else {
-                throw $jxN80247;
+                throw $jxN80445;
             }
         }
         $this->scrollSelectionForm = $scrollSelectionForm;

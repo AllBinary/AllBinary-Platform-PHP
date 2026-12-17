@@ -53,15 +53,15 @@ class VectorRotationGenerator extends \java\lang\Object_ {
             }
             $newPoints = $this->vectorAnimationUtil->toAnimationArrayFromListOfPointListWithPointsPerFrame_2($pointsBasicArrayList, $pointBasicArrayList->size_0());
             return $newPoints;
-        } catch (\Throwable $jxN69018) {
-            $jcN69018 = \JR::caught($jxN69018);
-            if (($jcN69018 instanceof \java\lang\Exception)) {
-                $e = $jcN69018;
+        } catch (\Throwable $jxN69050) {
+            $jcN69050 = \JR::caught($jxN69050);
+            if (($jcN69050 instanceof \java\lang\Exception)) {
+                $e = $jcN69050;
             $commonStrings = \org\allbinary\string\CommonStrings::getInstance_0();
             $this->logUtil->put_4($commonStrings->EXCEPTION, $this, $commonStrings->GET_INSTANCE, $e);
             return \org\allbinary\logic\NullUtil::getInstance_0()->NULL_INT_ARRAY_ARRAY_ARRAY;
             } else {
-                throw $jxN69018;
+                throw $jxN69050;
             }
         }
     }

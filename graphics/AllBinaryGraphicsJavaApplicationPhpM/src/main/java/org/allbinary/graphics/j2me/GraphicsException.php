@@ -25,12 +25,12 @@ class GraphicsException extends \java\lang\Exception {
         try {
             $this->guiLog->showDialog_1($msg);
             $this->logUtil->put_4($msg, $obj, $method, $this);
-        } catch (\Throwable $jxN67550) {
-            $jcN67550 = \JR::caught($jxN67550);
-            if (($jcN67550 instanceof \java\lang\Exception)) {
-                $e = $jcN67550;
+        } catch (\Throwable $jxN67565) {
+            $jcN67565 = \JR::caught($jxN67565);
+            if (($jcN67565 instanceof \java\lang\Exception)) {
+                $e = $jcN67565;
             } else {
-                throw $jxN67550;
+                throw $jxN67565;
             }
         }
         return $this;
@@ -41,12 +41,12 @@ class GraphicsException extends \java\lang\Exception {
         try {
             $this->guiLog->showDialog_1($msg);
             $this->logUtil->put_4($msg, $className, $method, $this);
-        } catch (\Throwable $jxN67768) {
-            $jcN67768 = \JR::caught($jxN67768);
-            if (($jcN67768 instanceof \java\lang\Exception)) {
-                $e = $jcN67768;
+        } catch (\Throwable $jxN67783) {
+            $jcN67783 = \JR::caught($jxN67783);
+            if (($jcN67783 instanceof \java\lang\Exception)) {
+                $e = $jcN67783;
             } else {
-                throw $jxN67768;
+                throw $jxN67783;
             }
         }
         return $this;

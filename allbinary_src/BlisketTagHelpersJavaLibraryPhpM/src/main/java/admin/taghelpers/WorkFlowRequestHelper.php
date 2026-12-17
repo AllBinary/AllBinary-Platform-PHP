@@ -35,31 +35,31 @@ class WorkFlowRequestHelper extends \admin\taghelpers\ModifyTable {
                 $this->logUtil->putF_3($success, $this, 'delete()');
             }
             return $success;
-        } catch (\Throwable $jxN70456) {
-            $jcN70456 = \JR::caught($jxN70456);
-            if (($jcN70456 instanceof \java\lang\Exception)) {
-                $e = $jcN70456;
+        } catch (\Throwable $jxN70501) {
+            $jcN70501 = \JR::caught($jxN70501);
+            if (($jcN70501 instanceof \java\lang\Exception)) {
+                $e = $jcN70501;
             try {
                 $error = (((('Failed to remove workflow with ' . \JR::s(\org\allbinary\logic\control\workflow\WorkFlowData::getInstance_0()->NAME)) . '= ') . \JR::s($this->workFlowInterface->getName_0())) . ' from ');
                 if (\JV::contains_1(\org\allbinary\logic\communication\log\config\type\LogConfigTypes::$LOGGING, \org\allbinary\logic\communication\log\config\type\LogConfigTypeFactory::getInstance_0()->SQLTAGSERROR)) {
                     $this->logUtil->put_4($this->commonStrings->EXCEPTION, $this, 'delete()', $e);
                 }
                 throw \JR::t((new \java\lang\Exception())->jinit_Exception_1($e));
-            } catch (\Throwable $jxN70825) {
-                $jcN70825 = \JR::caught($jxN70825);
-                if (($jcN70825 instanceof \java\lang\Exception)) {
-                    $e2 = $jcN70825;
+            } catch (\Throwable $jxN70870) {
+                $jcN70870 = \JR::caught($jxN70870);
+                if (($jcN70870 instanceof \java\lang\Exception)) {
+                    $e2 = $jcN70870;
                 $error = 'Failed to get data from workflowinterface to set error string';
                 if (\JV::contains_1(\org\allbinary\logic\communication\log\config\type\LogConfigTypes::$LOGGING, \org\allbinary\logic\communication\log\config\type\LogConfigTypeFactory::getInstance_0()->SQLTAGSERROR)) {
                     $this->logUtil->put_4($this->commonStrings->EXCEPTION, $this, 'delete()', $e2);
                 }
                 return $error;
                 } else {
-                    throw $jxN70825;
+                    throw $jxN70870;
                 }
             }
             } else {
-                throw $jxN70456;
+                throw $jxN70501;
             }
         }
     }
@@ -70,17 +70,17 @@ class WorkFlowRequestHelper extends \admin\taghelpers\ModifyTable {
                 $this->logUtil->putF_3($success, $this, 'add()');
             }
             return $success;
-        } catch (\Throwable $jxN71351) {
-            $jcN71351 = \JR::caught($jxN71351);
-            if (($jcN71351 instanceof \java\lang\Exception)) {
-                $e = $jcN71351;
+        } catch (\Throwable $jxN71396) {
+            $jcN71396 = \JR::caught($jxN71396);
+            if (($jcN71396 instanceof \java\lang\Exception)) {
+                $e = $jcN71396;
             $error = 'Failed to add User';
             if (\JV::contains_1(\org\allbinary\logic\communication\log\config\type\LogConfigTypes::$LOGGING, \org\allbinary\logic\communication\log\config\type\LogConfigTypeFactory::getInstance_0()->SQLTAGSERROR)) {
                 $this->logUtil->put_4($this->commonStrings->EXCEPTION, $this, 'add()', $e);
             }
             return $error;
             } else {
-                throw $jxN71351;
+                throw $jxN71396;
             }
         }
     }
@@ -91,17 +91,17 @@ class WorkFlowRequestHelper extends \admin\taghelpers\ModifyTable {
                 $this->logUtil->putF_3($success, $this, 'update()');
             }
             return $success;
-        } catch (\Throwable $jxN71739) {
-            $jcN71739 = \JR::caught($jxN71739);
-            if (($jcN71739 instanceof \java\lang\Exception)) {
-                $e = $jcN71739;
+        } catch (\Throwable $jxN71784) {
+            $jcN71784 = \JR::caught($jxN71784);
+            if (($jcN71784 instanceof \java\lang\Exception)) {
+                $e = $jcN71784;
             $error = 'Failed to update WorkFlow';
             if (\JV::contains_1(\org\allbinary\logic\communication\log\config\type\LogConfigTypes::$LOGGING, \org\allbinary\logic\communication\log\config\type\LogConfigTypeFactory::getInstance_0()->SQLTAGSERROR)) {
                 $this->logUtil->put_4($this->commonStrings->EXCEPTION, $this, 'update()', $e);
             }
             return $error;
             } else {
-                throw $jxN71739;
+                throw $jxN71784;
             }
         }
     }

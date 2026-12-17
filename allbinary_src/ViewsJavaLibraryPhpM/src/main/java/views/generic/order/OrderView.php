@@ -43,16 +43,16 @@ class OrderView extends \views\business\context\modules\storefront\HttpStoreComp
             $orderHistoryNode->appendChild_1($this->basketReview->toXmlNode_1($document));
             $node->appendChild_1($orderHistoryNode);
             return $node;
-        } catch (\Throwable $jxN72671) {
-            $jcN72671 = \JR::caught($jxN72671);
-            if (($jcN72671 instanceof \java\lang\Exception)) {
-                $e = $jcN72671;
+        } catch (\Throwable $jxN73856) {
+            $jcN73856 = \JR::caught($jxN73856);
+            if (($jcN73856 instanceof \java\lang\Exception)) {
+                $e = $jcN73856;
             if (\JV::contains_1(\org\allbinary\logic\communication\log\config\type\LogConfigTypes::$LOGGING, \org\allbinary\logic\communication\log\config\type\LogConfigTypeFactory::getInstance_0()->XSLLOGGINGERROR)) {
                 $this->logUtil->put_4($this->commonStrings->FAILURE, $this, 'toXmlNode', $e);
             }
             return null;
             } else {
-                throw $jxN72671;
+                throw $jxN73856;
             }
         }
     }
@@ -63,16 +63,16 @@ class OrderView extends \views\business\context\modules\storefront\HttpStoreComp
         try {
             $this->addDomNodeInterfaces_0();
             return parent::view_0();
-        } catch (\Throwable $jxN73170) {
-            $jcN73170 = \JR::caught($jxN73170);
-            if (($jcN73170 instanceof \java\lang\Exception)) {
-                $e = $jcN73170;
+        } catch (\Throwable $jxN74355) {
+            $jcN74355 = \JR::caught($jxN74355);
+            if (($jcN74355 instanceof \java\lang\Exception)) {
+                $e = $jcN74355;
             if (\JV::contains_1(\org\allbinary\logic\communication\log\config\type\LogConfigTypes::$LOGGING, \org\allbinary\logic\communication\log\config\type\LogConfigTypeFactory::getInstance_0()->TAGHELPERERROR)) {
                 $this->logUtil->put_4($this->commonStrings->EXCEPTION, $this, 'view()', $e);
             }
             throw \JR::t($e);
             } else {
-                throw $jxN73170;
+                throw $jxN74355;
             }
         }
     }

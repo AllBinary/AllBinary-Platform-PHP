@@ -42,14 +42,14 @@ class MotionGestureRecognizer extends \java\lang\Object_ {
             $motionGesturesHandler = \org\allbinary\input\motion\gesture\observer\BasicMotionGesturesHandler::getInstance_0();
             $movedMotionGesturesHandler = \org\allbinary\input\motion\gesture\observer\MovedMotionGesturesHandler::getInstance_0();
             $scrolledMotionGesturesHandler = \org\allbinary\input\motion\gesture\observer\ScrolledMotionGesturesHandler::getInstance_0();
-        } catch (\Throwable $jxN70082) {
-            $jcN70082 = \JR::caught($jxN70082);
-            if (($jcN70082 instanceof \java\lang\Exception)) {
-                $e = $jcN70082;
+        } catch (\Throwable $jxN71311) {
+            $jcN71311 = \JR::caught($jxN71311);
+            if (($jcN71311 instanceof \java\lang\Exception)) {
+                $e = $jcN71311;
             $commonStrings = \org\allbinary\string\CommonStrings::getInstance_0();
             $this->logUtil->put_4($commonStrings->EXCEPTION, $this, $commonStrings->CONSTRUCTOR, $e);
             } else {
-                throw $jxN70082;
+                throw $jxN71311;
             }
         }
         $this->motionGesturesHandler = $motionGesturesHandler;

@@ -156,13 +156,13 @@ class CanvasImageJPanel_CanvasImageJPanel_Anon_process_1 extends \java\lang\Thre
                 } else {
                     $canvasExpandUtil->process_4($this->jouter->getImageProcessorInput_0(), $leftReduction, $topReduction, $this->jouter);
                 }
-            } catch (\Throwable $jxN77434) {
-                $jcN77434 = \JR::caught($jxN77434);
-                if (($jcN77434 instanceof \java\lang\Exception)) {
-                    $e = $jcN77434;
+            } catch (\Throwable $jxN77476) {
+                $jcN77476 = \JR::caught($jxN77476);
+                if (($jcN77476 instanceof \java\lang\Exception)) {
+                    $e = $jcN77476;
                 $logUtil->put_4($this->jouter->commonStrings->EXCEPTION, $this, $this->jouter->commonStrings->RUN, $e);
                 } else {
-                    throw $jxN77434;
+                    throw $jxN77476;
                 }
             }
         }

@@ -31,14 +31,14 @@ class RTSTouchButtonsBuilder extends \org\allbinary\input\motion\button\BaseTouc
             $list->addAllList_1((new \org\allbinary\input\motion\button\BuildingScrollTouchButtonsBuilder())->jinit_BuildingScrollTouchButtonsBuilder_0()->getList_0());
             $list->addAllList_1((new \org\allbinary\input\motion\button\UpgradeDowngradeTouchButtonsBuilder())->jinit_UpgradeDowngradeTouchButtonsBuilder_0()->getList_0());
             return $list;
-        } catch (\Throwable $jxN67947) {
-            $jcN67947 = \JR::caught($jxN67947);
-            if (($jcN67947 instanceof \java\lang\Exception)) {
-                $e = $jcN67947;
+        } catch (\Throwable $jxN67970) {
+            $jcN67970 = \JR::caught($jxN67970);
+            if (($jcN67970 instanceof \java\lang\Exception)) {
+                $e = $jcN67970;
             $this->logUtil->put_4($this->commonStrings->EXCEPTION, $this, $this->commonStrings->CONSTRUCTOR, $e);
             return \org\allbinary\util\BasicArrayListUtil::getInstance_0()->getImmutableInstance_0();
             } else {
-                throw $jxN67947;
+                throw $jxN67970;
             }
         }
     }

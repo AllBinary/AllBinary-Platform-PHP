@@ -34,14 +34,14 @@ class RegistrationConfiguration extends \java\lang\Object_ {
             } else {
                 $this->write_0();
             }
-        } catch (\Throwable $jxN70792) {
-            $jcN70792 = \JR::caught($jxN70792);
-            if (($jcN70792 instanceof \java\lang\Exception)) {
-                $e = $jcN70792;
+        } catch (\Throwable $jxN70949) {
+            $jcN70949 = \JR::caught($jxN70949);
+            if (($jcN70949 instanceof \java\lang\Exception)) {
+                $e = $jcN70949;
             $commonStrings = \org\allbinary\string\CommonStrings::getInstance_0();
             $this->logUtil->put_4($commonStrings->EXCEPTION, $this, $commonStrings->CONSTRUCTOR, $e);
             } else {
-                throw $jxN70792;
+                throw $jxN70949;
             }
         }
         return $this;

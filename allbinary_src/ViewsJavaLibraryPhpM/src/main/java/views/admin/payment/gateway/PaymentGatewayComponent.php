@@ -34,17 +34,17 @@ class PaymentGatewayComponent extends \views\business\context\modules\storefront
         try {
             $this->addDomNodeInterfaces_0();
             return parent::view_0();
-        } catch (\Throwable $jxN70676) {
-            $jcN70676 = \JR::caught($jxN70676);
-            if (($jcN70676 instanceof \java\lang\Exception)) {
-                $e = $jcN70676;
+        } catch (\Throwable $jxN70819) {
+            $jcN70819 = \JR::caught($jxN70819);
+            if (($jcN70819 instanceof \java\lang\Exception)) {
+                $e = $jcN70819;
             $error = 'Failed to view payment gateway';
             if (\JV::contains_1(\org\allbinary\logic\communication\log\config\type\LogConfigTypes::$LOGGING, \org\allbinary\logic\communication\log\config\type\LogConfigTypeFactory::getInstance_0()->TAGHELPERERROR)) {
                 $this->logUtil->put_4($this->commonStrings->EXCEPTION, $this, 'view()', $e);
             }
             return $error;
             } else {
-                throw $jxN70676;
+                throw $jxN70819;
             }
         }
     }

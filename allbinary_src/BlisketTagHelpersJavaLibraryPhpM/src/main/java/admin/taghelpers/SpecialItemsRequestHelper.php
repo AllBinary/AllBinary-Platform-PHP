@@ -77,17 +77,17 @@ class SpecialItemsRequestHelper extends \admin\taghelpers\ModifyTable {
                 $this->logUtil->putF_3($success, $this, 'insert()');
             }
             return $success;
-        } catch (\Throwable $jxN72794) {
-            $jcN72794 = \JR::caught($jxN72794);
-            if (($jcN72794 instanceof \java\lang\Exception)) {
-                $e = $jcN72794;
+        } catch (\Throwable $jxN72846) {
+            $jcN72846 = \JR::caught($jxN72846);
+            if (($jcN72846 instanceof \java\lang\Exception)) {
+                $e = $jcN72846;
             $error = (('Failed to insert ' . \JR::s($this->id)) . ' into items table');
             if (\JV::contains_1(\org\allbinary\logic\communication\log\config\type\LogConfigTypes::$LOGGING, \org\allbinary\logic\communication\log\config\type\LogConfigTypeFactory::getInstance_0()->SQLTAGSERROR)) {
                 $this->logUtil->put_4($this->commonStrings->EXCEPTION, $this, 'inserts()', $e);
             }
             return $error;
             } else {
-                throw $jxN72794;
+                throw $jxN72846;
             }
         }
     }
@@ -99,17 +99,17 @@ class SpecialItemsRequestHelper extends \admin\taghelpers\ModifyTable {
                 $this->logUtil->putF_3($success, $this, 'delete()');
             }
             return $success;
-        } catch (\Throwable $jxN73704) {
-            $jcN73704 = \JR::caught($jxN73704);
-            if (($jcN73704 instanceof \java\lang\Exception)) {
-                $e = $jcN73704;
+        } catch (\Throwable $jxN73756) {
+            $jcN73756 = \JR::caught($jxN73756);
+            if (($jcN73756 instanceof \java\lang\Exception)) {
+                $e = $jcN73756;
             $error = 'Failed to delete';
             if (\JV::contains_1(\org\allbinary\logic\communication\log\config\type\LogConfigTypes::$LOGGING, \org\allbinary\logic\communication\log\config\type\LogConfigTypeFactory::getInstance_0()->SQLTAGSERROR)) {
                 $this->logUtil->put_4($this->commonStrings->EXCEPTION, $this, 'delete()', $e);
             }
             return $error;
             } else {
-                throw $jxN73704;
+                throw $jxN73756;
             }
         }
     }
@@ -122,17 +122,17 @@ class SpecialItemsRequestHelper extends \admin\taghelpers\ModifyTable {
                 $this->logUtil->putF_3((new \org\allbinary\logic\string\StringMaker())->jinit_StringMaker_0()->append_1($this->id)->append_1(\org\allbinary\string\CommonSeps::getInstance_0()->SPACE)->append_1($success)->toString_0(), $this, 'update()');
             }
             return $success;
-        } catch (\Throwable $jxN74138) {
-            $jcN74138 = \JR::caught($jxN74138);
-            if (($jcN74138 instanceof \java\lang\Exception)) {
-                $e = $jcN74138;
+        } catch (\Throwable $jxN74190) {
+            $jcN74190 = \JR::caught($jxN74190);
+            if (($jcN74190 instanceof \java\lang\Exception)) {
+                $e = $jcN74190;
             $error = ('Failed to update: ' . \JR::s($this->id));
             if (\JV::contains_1(\org\allbinary\logic\communication\log\config\type\LogConfigTypes::$LOGGING, \org\allbinary\logic\communication\log\config\type\LogConfigTypeFactory::getInstance_0()->SQLTAGSERROR)) {
                 $this->logUtil->put_4($this->commonStrings->EXCEPTION, $this, 'update()', $e);
             }
             return $error;
             } else {
-                throw $jxN74138;
+                throw $jxN74190;
             }
         }
     }

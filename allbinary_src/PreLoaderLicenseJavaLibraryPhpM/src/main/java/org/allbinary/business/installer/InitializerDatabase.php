@@ -76,13 +76,13 @@ class InitializerDatabase extends \java\lang\Object_ {
             $dbConnectionInfo->setServer_1($this->getAdminServer_0());
             $dbConnectionInfo->setPort_1($this->getAdminPort_0());
             $this->initDb = (new \org\allbinary\business\installer\DynamicInitDb())->jinit_DynamicInitDb_2($abeClientInformation, $dbConnectionInfo);
-        } catch (\Throwable $jxN72630) {
-            $jcN72630 = \JR::caught($jxN72630);
-            if (($jcN72630 instanceof \java\lang\Exception)) {
-                $e = $jcN72630;
+        } catch (\Throwable $jxN72676) {
+            $jcN72676 = \JR::caught($jxN72676);
+            if (($jcN72676 instanceof \java\lang\Exception)) {
+                $e = $jcN72676;
             $this->logUtil->put_4('Unable to get form data', $this, 'getFormData()', $e);
             } else {
-                throw $jxN72630;
+                throw $jxN72676;
             }
         }
     }
@@ -90,17 +90,17 @@ class InitializerDatabase extends \java\lang\Object_ {
         try {
             \java\lang\Class_::forName_1($jdbcDriverClassPathString)->newInstance_0();
             return true;
-        } catch (\Throwable $jxN73597) {
-            $jcN73597 = \JR::caught($jxN73597);
-            if (($jcN73597 instanceof \java\lang\Exception)) {
-                $e = $jcN73597;
+        } catch (\Throwable $jxN73643) {
+            $jcN73643 = \JR::caught($jxN73643);
+            if (($jcN73643 instanceof \java\lang\Exception)) {
+                $e = $jcN73643;
             if (\JV::contains_1(\org\allbinary\logic\communication\log\config\type\LogConfigTypes::$LOGGING, \org\allbinary\logic\communication\log\config\type\LogConfigTypeFactory::getInstance_0()->PRELOADERERROR)) {
                 $commonStrings = \org\allbinary\string\CommonStrings::getInstance_0();
                 $this->logUtil->put_4($commonStrings->EXCEPTION, $this, $commonStrings->IS_VALID, $e);
             }
             return false;
             } else {
-                throw $jxN73597;
+                throw $jxN73643;
             }
         }
     }
@@ -149,14 +149,14 @@ class InitializerDatabase extends \java\lang\Object_ {
         try {
             $this->initDb->addUsers_0();
             return true;
-        } catch (\Throwable $jxN75184) {
-            $jcN75184 = \JR::caught($jxN75184);
-            if (($jcN75184 instanceof \java\lang\Exception)) {
-                $e = $jcN75184;
+        } catch (\Throwable $jxN75230) {
+            $jcN75230 = \JR::caught($jxN75230);
+            if (($jcN75230 instanceof \java\lang\Exception)) {
+                $e = $jcN75230;
             $this->logUtil->put_4('Unable to Create Users', $this, 'createUsers()', $e);
             return false;
             } else {
-                throw $jxN75184;
+                throw $jxN75230;
             }
         }
     }
@@ -164,14 +164,14 @@ class InitializerDatabase extends \java\lang\Object_ {
         try {
             $this->initDb->addDatabases_0();
             return true;
-        } catch (\Throwable $jxN75341) {
-            $jcN75341 = \JR::caught($jxN75341);
-            if (($jcN75341 instanceof \java\lang\Exception)) {
-                $e = $jcN75341;
+        } catch (\Throwable $jxN75387) {
+            $jcN75387 = \JR::caught($jxN75387);
+            if (($jcN75387 instanceof \java\lang\Exception)) {
+                $e = $jcN75387;
             $this->logUtil->put_4('Unable to Create Databases', $this, 'createDatabases()', $e);
             return false;
             } else {
-                throw $jxN75341;
+                throw $jxN75387;
             }
         }
     }
@@ -179,14 +179,14 @@ class InitializerDatabase extends \java\lang\Object_ {
         try {
             $this->initDb->addTables_0();
             return true;
-        } catch (\Throwable $jxN75494) {
-            $jcN75494 = \JR::caught($jxN75494);
-            if (($jcN75494 instanceof \java\lang\Exception)) {
-                $e = $jcN75494;
+        } catch (\Throwable $jxN75540) {
+            $jcN75540 = \JR::caught($jxN75540);
+            if (($jcN75540 instanceof \java\lang\Exception)) {
+                $e = $jcN75540;
             $this->logUtil->put_4('Unable to Create Tables', $this, 'createTables()', $e);
             return false;
             } else {
-                throw $jxN75494;
+                throw $jxN75540;
             }
         }
     }

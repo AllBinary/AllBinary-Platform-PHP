@@ -35,13 +35,13 @@ class ScaleProcessor extends \org\allbinary\animation\image\ScaleBaseProcessor {
     public function update_8($originalImage, $originalImageArray, $ximageToShowArray, $unused, $scaleX, $scaleY, $maxScaleX, $maxScaleY) {
         try {
             $this->imageScaleUtil->scale2_8($originalImage, $originalImageArray, $ximageToShowArray, $unused, $scaleX, $scaleY, $maxScaleX, $maxScaleY);
-        } catch (\Throwable $jxN72485) {
-            $jcN72485 = \JR::caught($jxN72485);
-            if (($jcN72485 instanceof \java\lang\Exception)) {
-                $e = $jcN72485;
+        } catch (\Throwable $jxN72553) {
+            $jcN72553 = \JR::caught($jxN72553);
+            if (($jcN72553 instanceof \java\lang\Exception)) {
+                $e = $jcN72553;
             $this->logUtil->put_4($this->commonStrings->EXCEPTION, $this, $this->commonStrings->UPDATE, $e);
             } else {
-                throw $jxN72485;
+                throw $jxN72553;
             }
         }
     }

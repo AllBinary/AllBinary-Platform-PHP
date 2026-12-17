@@ -39,13 +39,13 @@ class AllBinarySensorManager extends \java\lang\Object_ {
         try {
             \org\allbinary\input\gyro\GyroSensorFactory::init_0();
             \org\allbinary\input\accelerometer\AccelerometerSensorFactory::init_0();
-        } catch (\Throwable $jxN68873) {
-            $jcN68873 = \JR::caught($jxN68873);
-            if (($jcN68873 instanceof \java\lang\Exception)) {
-                $e = $jcN68873;
+        } catch (\Throwable $jxN68899) {
+            $jcN68899 = \JR::caught($jxN68899);
+            if (($jcN68899 instanceof \java\lang\Exception)) {
+                $e = $jcN68899;
             $this->logUtil->put_4($this->commonStrings->EXCEPTION, $this, $this->commonStrings->CONSTRUCTOR, $e);
             } else {
-                throw $jxN68873;
+                throw $jxN68899;
             }
         }
         return $this;

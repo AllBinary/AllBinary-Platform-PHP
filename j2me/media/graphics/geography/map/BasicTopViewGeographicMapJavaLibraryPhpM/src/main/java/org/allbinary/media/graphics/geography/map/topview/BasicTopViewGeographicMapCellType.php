@@ -22,19 +22,19 @@ class BasicTopViewGeographicMapCellType extends \java\lang\Object_ {
     }
     public static function createType_3($name, $type, $cost) {
         $types = (new \org\allbinary\util\BasicArrayListS())->jinit_BasicArrayListS_1(1);
-        \JA::add_1($types, $type);
+        $types->add_1($type);
         return (new \org\allbinary\media\graphics\geography\map\topview\BasicTopViewGeographicMapCellType())->jinit_BasicTopViewGeographicMapCellType_3($name, $types, $cost);
     }
     public function jinit_BasicTopViewGeographicMapCellType_3($name, $types, $cost) {
         $this->jinit_Object_0();
         $this->initFields_BasicTopViewGeographicMapCellType();
-        $size = \JA::size_0($types);
+        $size = $types->size_0();
         $typeArray = \JR::newArray($size, 0);
         $typeAsInteger = null;
         $type = 0;
         $index = 0;
         for (; ($index < $size); $index = \JR::i32($index + 1)) {
-            $typeAsInteger = (\JA::get_1($types, $index));
+            $typeAsInteger = ($types->get_1($index));
             $type = \JN::intValue_0($typeAsInteger);
             if ((\org\allbinary\media\graphics\geography\map\GeographicMapCellTypeFactory::getInstance_0()->getGeographicMapCellTypeArray_0()[$type] === null)) {
                 (new \org\allbinary\media\graphics\geography\map\racetrack\RaceTrackGeographicMapCellType())->jinit_RaceTrackGeographicMapCellType_4($name, $type, $cost, 0);

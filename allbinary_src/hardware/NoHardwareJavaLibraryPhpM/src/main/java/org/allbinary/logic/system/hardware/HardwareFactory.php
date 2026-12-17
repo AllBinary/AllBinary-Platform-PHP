@@ -30,13 +30,13 @@ class HardwareFactory extends \java\lang\Object_ {
     public function getInstance_1($os) {
         try {
             return $this->SINGLETON;
-        } catch (\Throwable $jxN66932) {
-            $jcN66932 = \JR::caught($jxN66932);
-            if (($jcN66932 instanceof \java\lang\Exception)) {
-                $e = $jcN66932;
+        } catch (\Throwable $jxN66947) {
+            $jcN66947 = \JR::caught($jxN66947);
+            if (($jcN66947 instanceof \java\lang\Exception)) {
+                $e = $jcN66947;
             throw \JR::t($e);
             } else {
-                throw $jxN66932;
+                throw $jxN66947;
             }
         }
     }

@@ -35,20 +35,20 @@ class CategoryTag extends \admin\tags\TableTag {
             $method = $helperClass->getMethod_2('viewCategory', null);
             $result = $method->invoke_2($anyType, null);
             return $result;
-        } catch (\Throwable $jxN70197) {
-            $jcN70197 = \JR::caught($jxN70197);
-            if (($jcN70197 instanceof \org\allbinary\logic\system\security\licensing\LicensingException)) {
-                $e = $jcN70197;
+        } catch (\Throwable $jxN70254) {
+            $jcN70254 = \JR::caught($jxN70254);
+            if (($jcN70254 instanceof \org\allbinary\logic\system\security\licensing\LicensingException)) {
+                $e = $jcN70254;
             throw \JR::t($e);
-            } else if (($jcN70197 instanceof \java\lang\Exception)) {
-                $e = $jcN70197;
+            } else if (($jcN70254 instanceof \java\lang\Exception)) {
+                $e = $jcN70254;
             $error = 'Failed to view a Category';
             if (\JV::contains_1(\org\allbinary\logic\communication\log\config\type\LogConfigTypes::$LOGGING, \org\allbinary\logic\communication\log\config\type\LogConfigTypeFactory::getInstance_0()->SQLTAGSERROR)) {
                 $this->logUtil->put_4($this->commonStrings->EXCEPTION, $this, 'viewCategory()', $e);
             }
             return $error;
             } else {
-                throw $jxN70197;
+                throw $jxN70254;
             }
         }
     }
@@ -59,20 +59,20 @@ class CategoryTag extends \admin\tags\TableTag {
             $method = $helperClass->getMethod_2('viewCategories', null);
             $result = $method->invoke_2($anyType, null);
             return $result;
-        } catch (\Throwable $jxN70735) {
-            $jcN70735 = \JR::caught($jxN70735);
-            if (($jcN70735 instanceof \org\allbinary\logic\system\security\licensing\LicensingException)) {
-                $e = $jcN70735;
+        } catch (\Throwable $jxN70792) {
+            $jcN70792 = \JR::caught($jxN70792);
+            if (($jcN70792 instanceof \org\allbinary\logic\system\security\licensing\LicensingException)) {
+                $e = $jcN70792;
             throw \JR::t($e);
-            } else if (($jcN70735 instanceof \java\lang\Exception)) {
-                $e = $jcN70735;
+            } else if (($jcN70792 instanceof \java\lang\Exception)) {
+                $e = $jcN70792;
             $error = 'Failed to view a Categories';
             if (\JV::contains_1(\org\allbinary\logic\communication\log\config\type\LogConfigTypes::$LOGGING, \org\allbinary\logic\communication\log\config\type\LogConfigTypeFactory::getInstance_0()->SQLTAGSERROR)) {
                 $this->logUtil->put_4($this->commonStrings->EXCEPTION, $this, 'viewCategories()', $e);
             }
             return $error;
             } else {
-                throw $jxN70735;
+                throw $jxN70792;
             }
         }
     }
@@ -97,18 +97,18 @@ class CategoryTag extends \admin\tags\TableTag {
                 }
             }
             return static::$SKIP_BODY;
-        } catch (\Throwable $jxN71273) {
-            $jcN71273 = \JR::caught($jxN71273);
-            if (($jcN71273 instanceof \org\allbinary\logic\system\security\licensing\LicensingException)) {
-                $e = $jcN71273;
+        } catch (\Throwable $jxN71330) {
+            $jcN71330 = \JR::caught($jxN71330);
+            if (($jcN71330 instanceof \org\allbinary\logic\system\security\licensing\LicensingException)) {
+                $e = $jcN71330;
             \org\allbinary\logic\communication\http\request\AbResponseHandler::sendJspTagLicensingRedirect_2($this->pageContext, $e);
             return static::$SKIP_BODY;
-            } else if (($jcN71273 instanceof \java\lang\Exception)) {
-                $e = $jcN71273;
+            } else if (($jcN71330 instanceof \java\lang\Exception)) {
+                $e = $jcN71330;
             \org\allbinary\logic\communication\http\request\AbResponseHandler::sendJspTagRedirect_2($this->pageContext, $e);
             return static::$SKIP_BODY;
             } else {
-                throw $jxN71273;
+                throw $jxN71330;
             }
         }
     }

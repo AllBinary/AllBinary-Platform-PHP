@@ -77,13 +77,13 @@ class ImageUnifierJPanel extends \javax\swing\JPanel implements \org\allbinary\m
             }
             $this->imageJList->setModel_1($defaultListModel);
             $this->updateOnPropertiesChange_0();
-        } catch (\Throwable $jxN76265) {
-            $jcN76265 = \JR::caught($jxN76265);
-            if (($jcN76265 instanceof \java\lang\Exception)) {
-                $e = $jcN76265;
+        } catch (\Throwable $jxN76319) {
+            $jcN76319 = \JR::caught($jxN76319);
+            if (($jcN76319 instanceof \java\lang\Exception)) {
+                $e = $jcN76319;
             $this->logUtil->put_4($this->commonStrings->EXCEPTION, $this, $this->commonStrings->INIT, $e);
             } else {
-                throw $jxN76265;
+                throw $jxN76319;
             }
         }
     }
@@ -111,13 +111,13 @@ class ImageUnifierJPanel extends \javax\swing\JPanel implements \org\allbinary\m
                 }
             }
             $this->updateImage_1($tempBufferedImageArray);
-        } catch (\Throwable $jxN77214) {
-            $jcN77214 = \JR::caught($jxN77214);
-            if (($jcN77214 instanceof \java\lang\Exception)) {
-                $e = $jcN77214;
+        } catch (\Throwable $jxN77268) {
+            $jcN77268 = \JR::caught($jxN77268);
+            if (($jcN77268 instanceof \java\lang\Exception)) {
+                $e = $jcN77268;
             $this->logUtil->put_4($this->commonStrings->EXCEPTION, $this, 'updateImage', $e);
             } else {
-                throw $jxN77214;
+                throw $jxN77268;
             }
         }
     }
@@ -135,13 +135,13 @@ class ImageUnifierJPanel extends \javax\swing\JPanel implements \org\allbinary\m
             $averageRatio = $this->imagesRatioUtil->getAverage_2($tempBufferedImageArray, $totalImages);
             $fudgedBufferedImageArray = $this->imagesRatioUtil->fudge_3($tempBufferedImageArray, $totalImages, $averageRatio);
             $this->updateImage_1($fudgedBufferedImageArray);
-        } catch (\Throwable $jxN78293) {
-            $jcN78293 = \JR::caught($jxN78293);
-            if (($jcN78293 instanceof \java\lang\Exception)) {
-                $e = $jcN78293;
+        } catch (\Throwable $jxN78347) {
+            $jcN78347 = \JR::caught($jxN78347);
+            if (($jcN78347 instanceof \java\lang\Exception)) {
+                $e = $jcN78347;
             $this->logUtil->put_4($this->commonStrings->EXCEPTION, $this, 'updateImageWithFudgedImages', $e);
             } else {
-                throw $jxN78293;
+                throw $jxN78347;
             }
         }
     }
@@ -269,13 +269,13 @@ class ImageUnifierJPanel extends \javax\swing\JPanel implements \org\allbinary\m
             $this->logUtil->putF_3(('New File Path: ' . \JR::s($filePath)), $this, \org\allbinary\logic\string\StringUtil::getInstance_0()->EMPTY_STRING);
             $outputFile = (new \java\io\File())->jinit_File_1($filePath);
             \org\allbinary\media\image\ImagePersistanceUtil::getInstance_0()->saveWithBatik_2(\org\allbinary\logic\io\file\FileWrapperUtil::wrapFile_1($outputFile), $this->result);
-        } catch (\Throwable $jxN87001) {
-            $jcN87001 = \JR::caught($jxN87001);
-            if (($jcN87001 instanceof \java\lang\Exception)) {
-                $e = $jcN87001;
+        } catch (\Throwable $jxN87055) {
+            $jcN87055 = \JR::caught($jxN87055);
+            if (($jcN87055 instanceof \java\lang\Exception)) {
+                $e = $jcN87055;
             $this->logUtil->put_4($this->commonStrings->EXCEPTION, $this, 'jButton1ActionPerformed', $e);
             } else {
-                throw $jxN87001;
+                throw $jxN87055;
             }
         }
     }

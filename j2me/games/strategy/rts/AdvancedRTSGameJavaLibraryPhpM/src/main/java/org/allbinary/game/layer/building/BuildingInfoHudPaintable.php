@@ -49,14 +49,14 @@ class BuildingInfoHudPaintable extends \org\allbinary\game\layer\SelectionHudPai
             $efficiencyHud = (new \org\allbinary\game\layer\building\BuildingInfoHudPaintable_BuildingNumberHud())->jinit_BuildingInfoHudPaintable_BuildingNumberHud_9('Efficiency:', 999, $basicHudFactory, $basicColor, $textX, $y, 2, 0, false);
             $healthHud = (new \org\allbinary\game\layer\building\BuildingInfoHudPaintable_BuildingNumberHud())->jinit_BuildingInfoHudPaintable_BuildingNumberHud_9($this->HEALTH, 99999, $basicHudFactory, $basicColor, $textX, $y, 3, 0, true);
             $maxHealthHud = (new \org\allbinary\game\layer\building\BuildingInfoHudPaintable_BuildingNumberHud())->jinit_BuildingInfoHudPaintable_BuildingNumberHud_9('/ ', 99999, $basicHudFactory, $basicColor, $textX, $y, 3, \JR::i32(\JS::length_0($this->HEALTH) + 1), false);
-        } catch (\Throwable $jxN79821) {
-            $jcN79821 = \JR::caught($jxN79821);
-            if (($jcN79821 instanceof \java\lang\Exception)) {
-                $e = $jcN79821;
+        } catch (\Throwable $jxN79977) {
+            $jcN79977 = \JR::caught($jxN79977);
+            if (($jcN79977 instanceof \java\lang\Exception)) {
+                $e = $jcN79977;
             $commonStrings = \org\allbinary\string\CommonStrings::getInstance_0();
             $this->logUtil->put_4($commonStrings->EXCEPTION, $this, $commonStrings->CONSTRUCTOR, $e);
             } else {
-                throw $jxN79821;
+                throw $jxN79977;
             }
         }
         $this->productivityHud = $productivityHud;

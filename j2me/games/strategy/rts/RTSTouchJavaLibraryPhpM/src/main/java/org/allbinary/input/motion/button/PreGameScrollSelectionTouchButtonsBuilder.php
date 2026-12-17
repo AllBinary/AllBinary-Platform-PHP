@@ -37,14 +37,14 @@ class PreGameScrollSelectionTouchButtonsBuilder extends \org\allbinary\input\mot
             $list->add_1($RIGHT);
             $list->add_1($START);
             return $list;
-        } catch (\Throwable $jxN69206) {
-            $jcN69206 = \JR::caught($jxN69206);
-            if (($jcN69206 instanceof \java\lang\Exception)) {
-                $e = $jcN69206;
+        } catch (\Throwable $jxN69277) {
+            $jcN69277 = \JR::caught($jxN69277);
+            if (($jcN69277 instanceof \java\lang\Exception)) {
+                $e = $jcN69277;
             $this->logUtil->put_4($this->commonStrings->EXCEPTION, $this, $this->commonStrings->GET_LIST, $e);
             return \org\allbinary\util\BasicArrayListUtil::getInstance_0()->getImmutableInstance_0();
             } else {
-                throw $jxN69206;
+                throw $jxN69277;
             }
         }
     }

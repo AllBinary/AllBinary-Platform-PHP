@@ -43,23 +43,23 @@ class AllBinaryMediaManager extends \java\lang\Object_ {
         \org\allbinary\TsUtil::getInstance_0()->gc_0();
     }
     public static function createPlayer_1($resource) {
-        if (\JS::startsWith_1($resource, \javax\microedition\media\Manager::$TONE_DEVICE_LOCATOR)) {
+        if (((($resource !== null) && (\javax\microedition\media\Manager::$TONE_DEVICE_LOCATOR !== null)) && \JS::startsWith_1($resource, \javax\microedition\media\Manager::$TONE_DEVICE_LOCATOR))) {
             return \org\allbinary\media\audio\AllBinaryMediaManager::createPlayerFromInputStream_2((new \java\io\ByteArrayInputStream())->jinit_ByteArrayInputStream_1(\org\allbinary\logic\NullUtil::getInstance_0()->NULL_BYTE_ARRAY), \org\allbinary\audio\AudioContentTypeDataFactory::getInstance_0()->MIME_AUDIO_TONE->getName_0());
         } else if (\org\allbinary\game\configuration\feature\Features::getInstance_0()->isFeature_1(\org\allbinary\game\configuration\feature\GameFeatureFactory::getInstance_0()->SOUND)) {
             try {
                 $inputStream = \org\allbinary\data\resource\ResourceUtil::getInstance_0()->getResourceAsStream_1($resource);
                 $bufferedInputStream = (new \java\io\BufferedInputStream())->jinit_BufferedInputStream_1($inputStream);
                 return (new \org\allbinary\media\audio\PCClipWavPlayer())->jinit_PCClipWavPlayer_1($bufferedInputStream);
-            } catch (\Throwable $jxN76899) {
-                $jcN76899 = \JR::caught($jxN76899);
-                if (($jcN76899 instanceof \java\lang\Exception)) {
-                    $e = $jcN76899;
+            } catch (\Throwable $jxN77140) {
+                $jcN77140 = \JR::caught($jxN77140);
+                if (($jcN77140 instanceof \java\lang\Exception)) {
+                    $e = $jcN77140;
                 $logUtil = \org\allbinary\logic\communication\log\LogUtil::getInstance_0();
                 $commonString = \org\allbinary\string\CommonStrings::getInstance_0();
                 $logUtil->put_4($commonString->EXCEPTION, self::$THIS, self::$CREATE_PLAYER, $e);
                 return \org\allbinary\media\audio\NoPlayer::$NO_PLAYER;
                 } else {
-                    throw $jxN76899;
+                    throw $jxN77140;
                 }
             }
         } else {

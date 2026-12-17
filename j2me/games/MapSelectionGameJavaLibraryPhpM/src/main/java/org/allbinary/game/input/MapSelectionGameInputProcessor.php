@@ -23,7 +23,7 @@ class MapSelectionGameInputProcessor extends \org\allbinary\canvas\Processor imp
     public function initFields_MapSelectionGameInputProcessor() {
         $this->logUtil = \org\allbinary\logic\communication\log\LogUtil::getInstance_0();
         $this->inputTimeHelper = (new \org\allbinary\time\TimeDelayHelper())->jinit_TimeDelayHelper_1(650);
-        $this->abRunnable = (new \org\allbinary\game\input\MapSelectionGameInputProcessor_MapSelectionRunnable())->jinit_MapSelectionGameInputProcessor_MapSelectionRunnable_1($this);
+        $this->abRunnable = (new \org\allbinary\game\input\MapSelectionGameInputProcessor_MapSelectionRunnable())->jinit_MapSelectionGameInputProcessor_MapSelectionRunnable_1($this, $this);
         return $this;
     }
     public function jinit_MapSelectionGameInputProcessor_4($gameCanvas, $raceTrackGeographicMapInterfaceFactoryInterface, $mapSelectorPaintable, $lockedIndex) {
@@ -79,6 +79,7 @@ class MapSelectionGameInputProcessor extends \org\allbinary\canvas\Processor imp
 }
 
 class MapSelectionGameInputProcessor_MapSelectionRunnable extends \org\allbinary\thread\ABRunnable {
+    public $jouter = null;
     public $inputProcessor = null;
     public static $jci_MapSelectionGameInputProcessor_MapSelectionRunnable = false;
 
@@ -92,7 +93,8 @@ class MapSelectionGameInputProcessor_MapSelectionRunnable extends \org\allbinary
     public function initFields_MapSelectionGameInputProcessor_MapSelectionRunnable() {
         return $this;
     }
-        public function jinit_MapSelectionGameInputProcessor_MapSelectionRunnable_1($inputProcessor) {
+        public function jinit_MapSelectionGameInputProcessor_MapSelectionRunnable_1($jouter, $inputProcessor) {
+            $this->jouter = $jouter;
             $this->jinit_ABRunnable_0();
             $this->initFields_MapSelectionGameInputProcessor_MapSelectionRunnable();
             $this->inputProcessor = $inputProcessor;
@@ -108,16 +110,16 @@ class MapSelectionGameInputProcessor_MapSelectionRunnable extends \org\allbinary
                 $this->inputProcessor->gameCanvas->buildGameInit_1(false);
                 \org\allbinary\game\input\event\GameKeyEventHandler::getInstance_0()->removeListener_1($this->inputProcessor->getPlayerGameInput_0());
                 $this->setRunning_1(false);
-            } catch (\Throwable $jxN84904) {
-                $jcN84904 = \JR::caught($jxN84904);
-                if (($jcN84904 instanceof \java\lang\Exception)) {
-                    $e = $jcN84904;
+            } catch (\Throwable $jxN85096) {
+                $jcN85096 = \JR::caught($jxN85096);
+                if (($jcN85096 instanceof \java\lang\Exception)) {
+                    $e = $jcN85096;
                 $this->setRunning_1(false);
                 $logUtil = \org\allbinary\logic\communication\log\LogUtil::getInstance_0();
                 $commonStrings = \org\allbinary\string\CommonStrings::getInstance_0();
                 $logUtil->put_4($commonStrings->EXCEPTION, $this, $commonStrings->RUN, $e);
                 } else {
-                    throw $jxN84904;
+                    throw $jxN85096;
                 }
             }
         }

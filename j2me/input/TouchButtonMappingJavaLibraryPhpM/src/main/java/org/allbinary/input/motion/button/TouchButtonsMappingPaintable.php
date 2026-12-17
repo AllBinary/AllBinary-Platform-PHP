@@ -32,14 +32,14 @@ class TouchButtonsMappingPaintable extends \org\allbinary\graphics\paint\Paintab
     public function init_0() {
         try {
             $this->paintableTable = $this->createPaintableTable_0();
-        } catch (\Throwable $jxN69928) {
-            $jcN69928 = \JR::caught($jxN69928);
-            if (($jcN69928 instanceof \java\lang\Exception)) {
-                $e = $jcN69928;
+        } catch (\Throwable $jxN69996) {
+            $jcN69996 = \JR::caught($jxN69996);
+            if (($jcN69996 instanceof \java\lang\Exception)) {
+                $e = $jcN69996;
             $commonStrings = \org\allbinary\string\CommonStrings::getInstance_0();
             $this->logUtil->put_4($commonStrings->EXCEPTION, $this, 'updateRectangle', $e);
             } else {
-                throw $jxN69928;
+                throw $jxN69996;
             }
         }
     }

@@ -37,14 +37,14 @@ class UsersTag extends \tags\StoreValidationTransformTag {
                 return parent::doStartTag_0();
             }
             throw \JR::t((new \java\lang\Exception())->jinit_Exception_1('Command Null'));
-        } catch (\Throwable $jxN67540) {
-            $jcN67540 = \JR::caught($jxN67540);
-            if (($jcN67540 instanceof \java\lang\Exception)) {
-                $e = $jcN67540;
+        } catch (\Throwable $jxN67561) {
+            $jcN67561 = \JR::caught($jxN67561);
+            if (($jcN67561 instanceof \java\lang\Exception)) {
+                $e = $jcN67561;
             \org\allbinary\logic\communication\http\request\AbResponseHandler::sendJspTagRedirect_2($this->pageContext, $e);
             return static::$SKIP_BODY;
             } else {
-                throw $jxN67540;
+                throw $jxN67561;
             }
         }
     }

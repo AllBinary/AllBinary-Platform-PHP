@@ -40,7 +40,7 @@ class MusicManager extends \java\lang\Object_ {
         $this->gameTickTimeDelayHelper = \org\allbinary\time\GameTickTimeDelayHelperFactory::getInstance_0();
         $this->playerStateUtil = \org\allbinary\media\audio\PlayerStateUtil::getInstance_0();
         $this->timeDelayHelper = (new \org\allbinary\time\TimeDelayHelper())->jinit_TimeDelayHelper_1(0);
-        $this->playerListener = (new \org\allbinary\media\audio\music\MusicManager_MusicManagerPlayerListener())->jinit_MusicManager_MusicManagerPlayerListener_1($this);
+        $this->playerListener = (new \org\allbinary\media\audio\music\MusicManager_MusicManagerPlayerListener())->jinit_MusicManager_MusicManagerPlayerListener_1($this, $this);
         $this->PLAY = 'Play ';
         $this->SONG = ' for: ';
         $this->NEXT_SONG = (\JR::s(\org\allbinary\string\CommonLabels::getInstance_0()->NEXT) . ' Song: ');
@@ -129,17 +129,17 @@ class MusicManager extends \java\lang\Object_ {
                     $this->currentSongSound->getPlayerP_0()->start_0();
                 }
             }
-        } catch (\Throwable $jxN75621) {
-            $jcN75621 = \JR::caught($jxN75621);
-            if (($jcN75621 instanceof \java\lang\Exception)) {
-                $e = $jcN75621;
+        } catch (\Throwable $jxN75673) {
+            $jcN75673 = \JR::caught($jxN75673);
+            if (($jcN75673 instanceof \java\lang\Exception)) {
+                $e = $jcN75673;
             $resource = \org\allbinary\logic\string\StringUtil::getInstance_0()->EMPTY_STRING;
             if ((!\JR::same($this->currentSongSound, \org\allbinary\media\audio\NoSound::getInstance_0()))) {
                 $resource = $this->currentSongSound->getResource_0();
             }
             \org\allbinary\logic\communication\log\PreLogUtil::putOE_4((\JR::s($this->commonStrings->EXCEPTION_LABEL) . \JR::s($resource)), $this, $this->commonStrings->PROCESS, $e);
             } else {
-                throw $jxN75621;
+                throw $jxN75673;
             }
         }
     }
@@ -161,23 +161,24 @@ class MusicManager extends \java\lang\Object_ {
             }
             $this->timeDelayHelper->setStartTime_1(0);
             \org\allbinary\logic\communication\log\PreLogUtil::put_3((new \org\allbinary\logic\string\StringMaker())->jinit_StringMaker_0()->append_1($this->commonStrings->END)->append_1(\org\allbinary\logic\string\StringUtil::getInstance_0()->toString_1($currentSongSound))->toString_0(), $this, $this->commonStrings->END);
-        } catch (\Throwable $jxN78450) {
-            $jcN78450 = \JR::caught($jxN78450);
-            if (($jcN78450 instanceof \java\lang\Exception)) {
-                $e = $jcN78450;
+        } catch (\Throwable $jxN78502) {
+            $jcN78502 = \JR::caught($jxN78502);
+            if (($jcN78502 instanceof \java\lang\Exception)) {
+                $e = $jcN78502;
             $resource = \org\allbinary\logic\string\StringUtil::getInstance_0()->EMPTY_STRING;
-            if ((!\JR::same($currentSongSound, \org\allbinary\media\audio\NoSound::getInstance_0()))) {
-                $resource = $currentSongSound->getResource_0();
+            if ((!\JR::same($this->currentSongSound, \org\allbinary\media\audio\NoSound::getInstance_0()))) {
+                $resource = $this->currentSongSound->getResource_0();
             }
             \org\allbinary\logic\communication\log\PreLogUtil::putOE_4((\JR::s($this->commonStrings->EXCEPTION_LABEL) . \JR::s($resource)), $this, $this->commonStrings->END, $e);
             } else {
-                throw $jxN78450;
+                throw $jxN78502;
             }
         }
     }
 }
 
 class MusicManager_MusicManagerPlayerListener extends \java\lang\Object_ implements \javax\microedition\media\PlayerListener {
+    public $jouter = null;
     public $musicManager = null;
     public static $jci_MusicManager_MusicManagerPlayerListener = false;
 
@@ -191,7 +192,8 @@ class MusicManager_MusicManagerPlayerListener extends \java\lang\Object_ impleme
     public function initFields_MusicManager_MusicManagerPlayerListener() {
         return $this;
     }
-        public function jinit_MusicManager_MusicManagerPlayerListener_1($musicManager) {
+        public function jinit_MusicManager_MusicManagerPlayerListener_1($jouter, $musicManager) {
+            $this->jouter = $jouter;
             $this->jinit_Object_0();
             $this->initFields_MusicManager_MusicManagerPlayerListener();
             $this->musicManager = $musicManager;

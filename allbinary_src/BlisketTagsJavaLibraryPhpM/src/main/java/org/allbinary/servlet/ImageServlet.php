@@ -36,15 +36,15 @@ class ImageServlet extends \javax\servlet\http\HttpServlet {
             $byteArray = \org\allbinary\logic\io\StreamUtil::getInstance_0()->getByteArray_3($inputStream, $outputStream, \JR::newArray(16384, 0));
             $response->setContentType_1('image/jpeg;charset=utf-8');
             $response->getOutputStream_0()->write_1($byteArray);
-        } catch (\Throwable $jxN71280) {
-            $jcN71280 = \JR::caught($jxN71280);
-            if (($jcN71280 instanceof \java\lang\Exception)) {
-                $e = $jcN71280;
+        } catch (\Throwable $jxN71319) {
+            $jcN71319 = \JR::caught($jxN71319);
+            if (($jcN71319 instanceof \java\lang\Exception)) {
+                $e = $jcN71319;
             if (\JV::contains_1(\org\allbinary\logic\communication\log\config\type\LogConfigTypes::$LOGGING, \org\allbinary\logic\communication\log\config\type\LogConfigTypeFactory::getInstance_0()->VIEWERROR)) {
                 $this->logUtil->put_4($this->commonStrings->EXCEPTION, $this, 'processRequest()', $e);
             }
             } else {
-                throw $jxN71280;
+                throw $jxN71319;
             }
         } finally {
             \org\allbinary\logic\io\StreamUtil::getInstance_0()->close_1($response->getOutputStream_0());

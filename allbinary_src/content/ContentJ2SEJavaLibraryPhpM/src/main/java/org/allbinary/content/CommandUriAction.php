@@ -37,13 +37,13 @@ class CommandUriAction extends \java\lang\Object_ {
     }
     public function process_1($command) {
         try {
-        } catch (\Throwable $jxN71005) {
-            $jcN71005 = \JR::caught($jxN71005);
-            if (($jcN71005 instanceof \java\lang\Exception)) {
-                $e = $jcN71005;
+        } catch (\Throwable $jxN71172) {
+            $jcN71172 = \JR::caught($jxN71172);
+            if (($jcN71172 instanceof \java\lang\Exception)) {
+                $e = $jcN71172;
             $this->logUtil->put_4($this->commonStrings->EXCEPTION, $this, $this->commonStrings->PROCESS, $e);
             } else {
-                throw $jxN71005;
+                throw $jxN71172;
             }
         }
     }

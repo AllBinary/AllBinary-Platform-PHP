@@ -30,17 +30,17 @@ class CategoryEntityFactory extends \java\lang\Object_ {
     public function getCategoryEntityInstance_0() {
         try {
             return (new \org\allbinary\data\tables\category\CategoryEntity())->jinit_CategoryEntity_0();
-        } catch (\Throwable $jxN71125) {
-            $jcN71125 = \JR::caught($jxN71125);
-            if (($jcN71125 instanceof \java\lang\Exception)) {
-                $e = $jcN71125;
+        } catch (\Throwable $jxN71174) {
+            $jcN71174 = \JR::caught($jxN71174);
+            if (($jcN71174 instanceof \java\lang\Exception)) {
+                $e = $jcN71174;
             $commonStrings = \org\allbinary\string\CommonStrings::getInstance_0();
             if (\JV::contains_1(\org\allbinary\logic\communication\log\config\type\LogConfigTypes::$LOGGING, \org\allbinary\logic\communication\log\config\type\LogConfigTypeFactory::getInstance_0()->ENTITYFACTORYERROR)) {
                 $this->logUtil->put_4($commonStrings->EXCEPTION, $this, 'getCategoryEntityInstance()', $e);
             }
             return null;
             } else {
-                throw $jxN71125;
+                throw $jxN71174;
             }
         }
     }

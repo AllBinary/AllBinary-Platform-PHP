@@ -46,10 +46,10 @@ class StoreTagWorkFlowFactory extends \java\lang\Object_ {
             $params[0] = $propertiesHashMap;
             $params[1] = $pageContext;
             return \org\allbinary\logic\system\loader\AbeFactory::getInstance_0()->getInstance_4($abeClientInformation, $workFlowClassName, $classes, $params);
-        } catch (\Throwable $jxN69691) {
-            $jcN69691 = \JR::caught($jxN69691);
-            if (($jcN69691 instanceof \org\allbinary\logic\system\security\licensing\LicensingException)) {
-                $e = $jcN69691;
+        } catch (\Throwable $jxN69726) {
+            $jcN69726 = \JR::caught($jxN69726);
+            if (($jcN69726 instanceof \org\allbinary\logic\system\security\licensing\LicensingException)) {
+                $e = $jcN69726;
             if (\JV::contains_1(\org\allbinary\logic\communication\log\config\type\LogConfigTypes::$LOGGING, \org\allbinary\logic\communication\log\config\type\LogConfigTypeFactory::getInstance_0()->TAGHELPERFACTORYERROR)) {
                 $workFlowClassName = $propertiesHashMap->get_1(\org\allbinary\business\DynamicObjectData::$NAME);
                 $stringBuffer = (new \org\allbinary\logic\string\StringMaker())->jinit_StringMaker_0();
@@ -61,8 +61,8 @@ class StoreTagWorkFlowFactory extends \java\lang\Object_ {
                 $this->logUtil->put_4($stringBuffer->toString_0(), $this, $commonStrings->GET_INSTANCE, $e);
             }
             throw \JR::t($e);
-            } else if (($jcN69691 instanceof \java\lang\Exception)) {
-                $e = $jcN69691;
+            } else if (($jcN69726 instanceof \java\lang\Exception)) {
+                $e = $jcN69726;
             if (\JV::contains_1(\org\allbinary\logic\communication\log\config\type\LogConfigTypes::$LOGGING, \org\allbinary\logic\communication\log\config\type\LogConfigTypeFactory::getInstance_0()->TAGHELPERFACTORYERROR)) {
                 $workFlowClassName = $propertiesHashMap->get_1(\org\allbinary\business\DynamicObjectData::$NAME);
                 $stringBuffer = (new \org\allbinary\logic\string\StringMaker())->jinit_StringMaker_0();
@@ -75,7 +75,7 @@ class StoreTagWorkFlowFactory extends \java\lang\Object_ {
             }
             throw \JR::t($e);
             } else {
-                throw $jxN69691;
+                throw $jxN69726;
             }
         }
     }

@@ -31,14 +31,14 @@ class ReleaseTouchInputToGameKeyEventAction extends \org\allbinary\game\input\mo
         try {
             $this->setGameKey_1($this->NONE);
             $this->setGameKeyEvent_1(\org\allbinary\game\input\event\GameKeyEventFactory::getInstance_0()->getInstanceForInput_2($this, $this->NONE));
-        } catch (\Throwable $jxN68238) {
-            $jcN68238 = \JR::caught($jxN68238);
-            if (($jcN68238 instanceof \java\lang\Exception)) {
-                $e = $jcN68238;
+        } catch (\Throwable $jxN68265) {
+            $jcN68265 = \JR::caught($jxN68265);
+            if (($jcN68265 instanceof \java\lang\Exception)) {
+                $e = $jcN68265;
             $commonStrings = \org\allbinary\string\CommonStrings::getInstance_0();
             $this->logUtil->put_4($commonStrings->EXCEPTION, $this, $commonStrings->CONSTRUCTOR, $e);
             } else {
-                throw $jxN68238;
+                throw $jxN68265;
             }
         }
         return $this;

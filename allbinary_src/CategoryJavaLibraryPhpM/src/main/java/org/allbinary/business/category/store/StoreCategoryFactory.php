@@ -31,16 +31,16 @@ class StoreCategoryFactory extends \org\allbinary\business\category\CategoryAbst
         try {
             $categoryPropertiesFactoryInterface = (new \org\allbinary\business\category\properties\root\store\RootStoreCategoryPropertiesFactory())->jinit_RootStoreCategoryPropertiesFactory_1($this->transformInfoInterface);
             return (new \org\allbinary\business\category\Category())->jinit_Category_1($categoryPropertiesFactoryInterface);
-        } catch (\Throwable $jxN70953) {
-            $jcN70953 = \JR::caught($jxN70953);
-            if (($jcN70953 instanceof \java\lang\Exception)) {
-                $e = $jcN70953;
+        } catch (\Throwable $jxN72132) {
+            $jcN72132 = \JR::caught($jxN72132);
+            if (($jcN72132 instanceof \java\lang\Exception)) {
+                $e = $jcN72132;
             if (\JV::contains_1(\org\allbinary\logic\communication\log\config\type\LogConfigTypes::$LOGGING, \org\allbinary\logic\communication\log\config\type\LogConfigTypeFactory::getInstance_0()->ENTITYFACTORYERROR)) {
                 $this->logUtil->put_4($this->commonStrings->EXCEPTION, $this, 'getInstance(String, int)', $e);
             }
             return null;
             } else {
-                throw $jxN70953;
+                throw $jxN72132;
             }
         }
     }
@@ -49,16 +49,16 @@ class StoreCategoryFactory extends \org\allbinary\business\category\CategoryAbst
             $level = \org\allbinary\business\category\CategoryUtil::getPathLevel_1($categoryPath);
             $categoryPropertiesFactoryInterface = (new \org\allbinary\business\category\properties\root\store\RootStoreCategoryPropertiesFactory())->jinit_RootStoreCategoryPropertiesFactory_2($this->transformInfoInterface, $categoryPath);
             return (new \org\allbinary\business\category\Category())->jinit_Category_2($categoryPropertiesFactoryInterface, $level);
-        } catch (\Throwable $jxN71263) {
-            $jcN71263 = \JR::caught($jxN71263);
-            if (($jcN71263 instanceof \java\lang\Exception)) {
-                $e = $jcN71263;
+        } catch (\Throwable $jxN72442) {
+            $jcN72442 = \JR::caught($jxN72442);
+            if (($jcN72442 instanceof \java\lang\Exception)) {
+                $e = $jcN72442;
             if (\JV::contains_1(\org\allbinary\logic\communication\log\config\type\LogConfigTypes::$LOGGING, \org\allbinary\logic\communication\log\config\type\LogConfigTypeFactory::getInstance_0()->ENTITYFACTORYERROR)) {
                 $this->logUtil->put_4($this->commonStrings->EXCEPTION, $this, 'getInstance(String, int)', $e);
             }
             return null;
             } else {
-                throw $jxN71263;
+                throw $jxN72442;
             }
         }
     }
@@ -68,16 +68,16 @@ class StoreCategoryFactory extends \org\allbinary\business\category\CategoryAbst
             $categoryPath = (new \org\allbinary\logic\io\path\AbPath())->jinit_AbPath_2(\org\allbinary\business\category\CategoryUtil::getNameFromNode_1($node), \org\allbinary\logic\string\StringUtil::getInstance_0()->EMPTY_STRING);
             $level = \org\allbinary\business\category\CategoryUtil::getPathLevel_1($categoryPath);
             return (new \org\allbinary\business\category\Category())->jinit_Category_2($categoryPropertiesFactoryInterface, $level);
-        } catch (\Throwable $jxN71656) {
-            $jcN71656 = \JR::caught($jxN71656);
-            if (($jcN71656 instanceof \java\lang\Exception)) {
-                $e = $jcN71656;
+        } catch (\Throwable $jxN72835) {
+            $jcN72835 = \JR::caught($jxN72835);
+            if (($jcN72835 instanceof \java\lang\Exception)) {
+                $e = $jcN72835;
             if (\JV::contains_1(\org\allbinary\logic\communication\log\config\type\LogConfigTypes::$LOGGING, \org\allbinary\logic\communication\log\config\type\LogConfigTypeFactory::getInstance_0()->ENTITYFACTORYERROR)) {
                 $this->logUtil->put_4($this->commonStrings->EXCEPTION, $this, 'getInstance(String, int)', $e);
             }
             return null;
             } else {
-                throw $jxN71656;
+                throw $jxN72835;
             }
         }
     }

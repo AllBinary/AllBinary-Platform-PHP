@@ -61,16 +61,16 @@ class BasketRequestHelper extends \admin\taghelpers\TagHelper {
                 $this->logUtil->putF_3('Successfully added item to Basket', $this, 'addItemToBasket()');
             }
             return true;
-        } catch (\Throwable $jxN73011) {
-            $jcN73011 = \JR::caught($jxN73011);
-            if (($jcN73011 instanceof \java\lang\Exception)) {
-                $e = $jcN73011;
+        } catch (\Throwable $jxN73062) {
+            $jcN73062 = \JR::caught($jxN73062);
+            if (($jcN73062 instanceof \java\lang\Exception)) {
+                $e = $jcN73062;
             if (\JV::contains_1(\org\allbinary\logic\communication\log\config\type\LogConfigTypes::$LOGGING, \org\allbinary\logic\communication\log\config\type\LogConfigTypeFactory::getInstance_0()->SQLTAGSERROR)) {
                 $this->logUtil->put_4($this->commonStrings->EXCEPTION, $this, 'addItemToBasket()', $e);
             }
             return false;
             } else {
-                throw $jxN73011;
+                throw $jxN73062;
             }
         }
     }
@@ -84,16 +84,16 @@ class BasketRequestHelper extends \admin\taghelpers\TagHelper {
                 $this->logUtil->putF_3('Successfully removed item from Basket', $this, 'removeItemFromBasket()');
             }
             return true;
-        } catch (\Throwable $jxN73580) {
-            $jcN73580 = \JR::caught($jxN73580);
-            if (($jcN73580 instanceof \java\lang\Exception)) {
-                $e = $jcN73580;
+        } catch (\Throwable $jxN73631) {
+            $jcN73631 = \JR::caught($jxN73631);
+            if (($jcN73631 instanceof \java\lang\Exception)) {
+                $e = $jcN73631;
             if (\JV::contains_1(\org\allbinary\logic\communication\log\config\type\LogConfigTypes::$LOGGING, \org\allbinary\logic\communication\log\config\type\LogConfigTypeFactory::getInstance_0()->SQLTAGSERROR)) {
                 $this->logUtil->put_4($this->commonStrings->EXCEPTION, $this, 'removeItemFromBasket()', $e);
             }
             return false;
             } else {
-                throw $jxN73580;
+                throw $jxN73631;
             }
         }
     }
@@ -107,16 +107,16 @@ class BasketRequestHelper extends \admin\taghelpers\TagHelper {
                 $this->logUtil->putF_3('Successfull Adjusted Basket', $this, 'adjustBasket()');
             }
             return true;
-        } catch (\Throwable $jxN74032) {
-            $jcN74032 = \JR::caught($jxN74032);
-            if (($jcN74032 instanceof \java\lang\Exception)) {
-                $e = $jcN74032;
+        } catch (\Throwable $jxN74083) {
+            $jcN74083 = \JR::caught($jxN74083);
+            if (($jcN74083 instanceof \java\lang\Exception)) {
+                $e = $jcN74083;
             if (\JV::contains_1(\org\allbinary\logic\communication\log\config\type\LogConfigTypes::$LOGGING, \org\allbinary\logic\communication\log\config\type\LogConfigTypeFactory::getInstance_0()->SQLTAGSERROR)) {
                 $this->logUtil->put_4($this->commonStrings->EXCEPTION, $this, 'adjustBasket()', $e);
             }
             return false;
             } else {
-                throw $jxN74032;
+                throw $jxN74083;
             }
         }
     }

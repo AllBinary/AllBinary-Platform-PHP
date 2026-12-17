@@ -19,10 +19,10 @@ class AndroidTitleProgressBar extends \org\allbinary\graphics\canvas\transition\
     }
 
     public function initFields_AndroidTitleProgressBar() {
-        $this->showTitleProgressBarRunnable = (new \org\allbinary\graphics\canvas\transition\progress\AndroidTitleProgressBar_ShowTitleProgressBarRunnable())->jinit_AndroidTitleProgressBar_ShowTitleProgressBarRunnable_1($this);
-        $this->dismissTitleProgressBarRunnable = (new \org\allbinary\graphics\canvas\transition\progress\AndroidTitleProgressBar_DismissTitleProgressBarRunnable())->jinit_AndroidTitleProgressBar_DismissTitleProgressBarRunnable_1($this);
-        $this->progressDialogPortionSetProgressRunnable = (new \org\allbinary\graphics\canvas\transition\progress\AndroidTitleProgressBar_TitleProgressBarPortionSetProgressRunnable())->jinit_AndroidTitleProgressBar_TitleProgressBarPortionSetProgressRunnable_1($this);
-        $this->progressDialogSetProgressRunnable = (new \org\allbinary\graphics\canvas\transition\progress\AndroidTitleProgressBar_TitleProgressBarSetProgressRunnable())->jinit_AndroidTitleProgressBar_TitleProgressBarSetProgressRunnable_1($this);
+        $this->showTitleProgressBarRunnable = (new \org\allbinary\graphics\canvas\transition\progress\AndroidTitleProgressBar_ShowTitleProgressBarRunnable())->jinit_AndroidTitleProgressBar_ShowTitleProgressBarRunnable_1($this, $this);
+        $this->dismissTitleProgressBarRunnable = (new \org\allbinary\graphics\canvas\transition\progress\AndroidTitleProgressBar_DismissTitleProgressBarRunnable())->jinit_AndroidTitleProgressBar_DismissTitleProgressBarRunnable_1($this, $this);
+        $this->progressDialogPortionSetProgressRunnable = (new \org\allbinary\graphics\canvas\transition\progress\AndroidTitleProgressBar_TitleProgressBarPortionSetProgressRunnable())->jinit_AndroidTitleProgressBar_TitleProgressBarPortionSetProgressRunnable_1($this, $this);
+        $this->progressDialogSetProgressRunnable = (new \org\allbinary\graphics\canvas\transition\progress\AndroidTitleProgressBar_TitleProgressBarSetProgressRunnable())->jinit_AndroidTitleProgressBar_TitleProgressBarSetProgressRunnable_1($this, $this);
         $this->progressActivity = \org\allbinary\android\activity\NullProgressActivity::$NULL_PROGRESS_ACTIVITY;
         $this->portion = 0;
         return $this;
@@ -47,13 +47,13 @@ class AndroidTitleProgressBar extends \org\allbinary\graphics\canvas\transition\
             $this->logUtil->putF_3($this->commonStrings->START, $this, $this->commonStrings->START_METHOD_NAME);
             parent::start_0();
             $this->progressActivity->runOnUiThread_1($this->showTitleProgressBarRunnable);
-        } catch (\Throwable $jxN82315) {
-            $jcN82315 = \JR::caught($jxN82315);
-            if (($jcN82315 instanceof \java\lang\Exception)) {
-                $e = $jcN82315;
+        } catch (\Throwable $jxN82489) {
+            $jcN82489 = \JR::caught($jxN82489);
+            if (($jcN82489 instanceof \java\lang\Exception)) {
+                $e = $jcN82489;
             $this->logUtil->put_4($this->commonStrings->EXCEPTION, $this, $this->commonStrings->START_METHOD_NAME, $e);
             } else {
-                throw $jxN82315;
+                throw $jxN82489;
             }
         }
     }
@@ -62,13 +62,13 @@ class AndroidTitleProgressBar extends \org\allbinary\graphics\canvas\transition\
             $this->logUtil->putF_3($this->commonStrings->START, $this, $this->commonStrings->END_METHOD_NAME);
             $this->progressActivity->runOnUiThread_1($this->dismissTitleProgressBarRunnable);
             parent::end_0();
-        } catch (\Throwable $jxN82592) {
-            $jcN82592 = \JR::caught($jxN82592);
-            if (($jcN82592 instanceof \java\lang\Exception)) {
-                $e = $jcN82592;
+        } catch (\Throwable $jxN82766) {
+            $jcN82766 = \JR::caught($jxN82766);
+            if (($jcN82766 instanceof \java\lang\Exception)) {
+                $e = $jcN82766;
             $this->logUtil->put_4($this->commonStrings->EXCEPTION, $this, $this->commonStrings->END_METHOD_NAME, $e);
             } else {
-                throw $jxN82592;
+                throw $jxN82766;
             }
         }
     }
@@ -77,13 +77,13 @@ class AndroidTitleProgressBar extends \org\allbinary\graphics\canvas\transition\
             parent::addPortion_3($value, $text, $index);
             $this->portion = $value;
             $this->progressActivity->runOnUiThread_1($this->progressDialogPortionSetProgressRunnable);
-        } catch (\Throwable $jxN82869) {
-            $jcN82869 = \JR::caught($jxN82869);
-            if (($jcN82869 instanceof \java\lang\Exception)) {
-                $e = $jcN82869;
+        } catch (\Throwable $jxN83043) {
+            $jcN83043 = \JR::caught($jxN83043);
+            if (($jcN83043 instanceof \java\lang\Exception)) {
+                $e = $jcN83043;
             $this->logUtil->put_4($this->commonStrings->EXCEPTION, $this, $this->ADD_PORTION, $e);
             } else {
-                throw $jxN82869;
+                throw $jxN83043;
             }
         }
     }
@@ -92,13 +92,13 @@ class AndroidTitleProgressBar extends \org\allbinary\graphics\canvas\transition\
             parent::addNormalPortion_2($value, $text);
             $this->portion = $value;
             $this->progressActivity->runOnUiThread_1($this->progressDialogPortionSetProgressRunnable);
-        } catch (\Throwable $jxN83172) {
-            $jcN83172 = \JR::caught($jxN83172);
-            if (($jcN83172 instanceof \java\lang\Exception)) {
-                $e = $jcN83172;
+        } catch (\Throwable $jxN83346) {
+            $jcN83346 = \JR::caught($jxN83346);
+            if (($jcN83346 instanceof \java\lang\Exception)) {
+                $e = $jcN83346;
             $this->logUtil->put_4($this->commonStrings->EXCEPTION, $this, $this->ADD_PORTION, $e);
             } else {
-                throw $jxN83172;
+                throw $jxN83346;
             }
         }
     }
@@ -106,13 +106,13 @@ class AndroidTitleProgressBar extends \org\allbinary\graphics\canvas\transition\
         try {
             parent::setValue_1($value);
             $this->progressActivity->runOnUiThread_1($this->progressDialogSetProgressRunnable);
-        } catch (\Throwable $jxN83454) {
-            $jcN83454 = \JR::caught($jxN83454);
-            if (($jcN83454 instanceof \java\lang\Exception)) {
-                $e = $jcN83454;
+        } catch (\Throwable $jxN83628) {
+            $jcN83628 = \JR::caught($jxN83628);
+            if (($jcN83628 instanceof \java\lang\Exception)) {
+                $e = $jcN83628;
             $this->logUtil->put_4($this->commonStrings->EXCEPTION, $this, 'setValue', $e);
             } else {
-                throw $jxN83454;
+                throw $jxN83628;
             }
         }
     }
@@ -135,6 +135,7 @@ class AndroidTitleProgressBar extends \org\allbinary\graphics\canvas\transition\
 }
 
 class AndroidTitleProgressBar_TitleProgressBarSetProgressRunnable extends \java\lang\Object_ implements \java\lang\Runnable {
+    public $jouter = null;
     public $androidTitleProgressBar = null;
     public static $jci_AndroidTitleProgressBar_TitleProgressBarSetProgressRunnable = false;
 
@@ -148,7 +149,8 @@ class AndroidTitleProgressBar_TitleProgressBarSetProgressRunnable extends \java\
     public function initFields_AndroidTitleProgressBar_TitleProgressBarSetProgressRunnable() {
         return $this;
     }
-        public function jinit_AndroidTitleProgressBar_TitleProgressBarSetProgressRunnable_1($androidTitleProgressBar) {
+        public function jinit_AndroidTitleProgressBar_TitleProgressBarSetProgressRunnable_1($jouter, $androidTitleProgressBar) {
+            $this->jouter = $jouter;
             $this->jinit_Object_0();
             $this->initFields_AndroidTitleProgressBar_TitleProgressBarSetProgressRunnable();
             $this->androidTitleProgressBar = $androidTitleProgressBar;
@@ -160,19 +162,20 @@ class AndroidTitleProgressBar_TitleProgressBarSetProgressRunnable extends \java\
             try {
                 $value = \JR::d2i($this->androidTitleProgressBar->getValue_0());
                 $this->androidTitleProgressBar->progressActivity->onTitleProgressBarSetProgress_1($value);
-            } catch (\Throwable $jxN80088) {
-                $jcN80088 = \JR::caught($jxN80088);
-                if (($jcN80088 instanceof \java\lang\Exception)) {
-                    $e = $jcN80088;
+            } catch (\Throwable $jxN80262) {
+                $jcN80262 = \JR::caught($jxN80262);
+                if (($jcN80262 instanceof \java\lang\Exception)) {
+                    $e = $jcN80262;
                 $logUtil->put_4($commonStrings->EXCEPTION, $this, $commonStrings->RUN, $e);
                 } else {
-                    throw $jxN80088;
+                    throw $jxN80262;
                 }
             }
         }
 }
 
 class AndroidTitleProgressBar_TitleProgressBarPortionSetProgressRunnable extends \java\lang\Object_ implements \java\lang\Runnable {
+    public $jouter = null;
     public $androidTitleProgressBar = null;
     public static $jci_AndroidTitleProgressBar_TitleProgressBarPortionSetProgressRunnable = false;
 
@@ -186,7 +189,8 @@ class AndroidTitleProgressBar_TitleProgressBarPortionSetProgressRunnable extends
     public function initFields_AndroidTitleProgressBar_TitleProgressBarPortionSetProgressRunnable() {
         return $this;
     }
-        public function jinit_AndroidTitleProgressBar_TitleProgressBarPortionSetProgressRunnable_1($androidTitleProgressBar) {
+        public function jinit_AndroidTitleProgressBar_TitleProgressBarPortionSetProgressRunnable_1($jouter, $androidTitleProgressBar) {
+            $this->jouter = $jouter;
             $this->jinit_Object_0();
             $this->initFields_AndroidTitleProgressBar_TitleProgressBarPortionSetProgressRunnable();
             $this->androidTitleProgressBar = $androidTitleProgressBar;
@@ -198,19 +202,20 @@ class AndroidTitleProgressBar_TitleProgressBarPortionSetProgressRunnable extends
             try {
                 $value = \JR::d2i((($this->androidTitleProgressBar->getValue_0() + \JR::ddiv($this->androidTitleProgressBar->getMaxValue_0(), $this->androidTitleProgressBar->portion))));
                 $this->androidTitleProgressBar->progressActivity->onTitleProgressBarSetProgress_1($value);
-            } catch (\Throwable $jxN80560) {
-                $jcN80560 = \JR::caught($jxN80560);
-                if (($jcN80560 instanceof \java\lang\Exception)) {
-                    $e = $jcN80560;
+            } catch (\Throwable $jxN80734) {
+                $jcN80734 = \JR::caught($jxN80734);
+                if (($jcN80734 instanceof \java\lang\Exception)) {
+                    $e = $jcN80734;
                 $logUtil->put_4($commonStrings->EXCEPTION, $this, $commonStrings->RUN, $e);
                 } else {
-                    throw $jxN80560;
+                    throw $jxN80734;
                 }
             }
         }
 }
 
 class AndroidTitleProgressBar_ShowTitleProgressBarRunnable extends \java\lang\Object_ implements \java\lang\Runnable {
+    public $jouter = null;
     public $androidTitleProgressBar = null;
     public static $jci_AndroidTitleProgressBar_ShowTitleProgressBarRunnable = false;
 
@@ -224,7 +229,8 @@ class AndroidTitleProgressBar_ShowTitleProgressBarRunnable extends \java\lang\Ob
     public function initFields_AndroidTitleProgressBar_ShowTitleProgressBarRunnable() {
         return $this;
     }
-        public function jinit_AndroidTitleProgressBar_ShowTitleProgressBarRunnable_1($androidTitleProgressBar) {
+        public function jinit_AndroidTitleProgressBar_ShowTitleProgressBarRunnable_1($jouter, $androidTitleProgressBar) {
+            $this->jouter = $jouter;
             $this->jinit_Object_0();
             $this->initFields_AndroidTitleProgressBar_ShowTitleProgressBarRunnable();
             $this->androidTitleProgressBar = $androidTitleProgressBar;
@@ -236,19 +242,20 @@ class AndroidTitleProgressBar_ShowTitleProgressBarRunnable extends \java\lang\Ob
             try {
                 $maxValue = \JR::d2i($this->androidTitleProgressBar->getMaxValue_0());
                 $this->androidTitleProgressBar->progressActivity->onShowTitleProgressBar_2($maxValue, false);
-            } catch (\Throwable $jxN81084) {
-                $jcN81084 = \JR::caught($jxN81084);
-                if (($jcN81084 instanceof \java\lang\Exception)) {
-                    $e = $jcN81084;
+            } catch (\Throwable $jxN81258) {
+                $jcN81258 = \JR::caught($jxN81258);
+                if (($jcN81258 instanceof \java\lang\Exception)) {
+                    $e = $jcN81258;
                 $logUtil->put_4($commonStrings->EXCEPTION, $this, $commonStrings->RUN, $e);
                 } else {
-                    throw $jxN81084;
+                    throw $jxN81258;
                 }
             }
         }
 }
 
 class AndroidTitleProgressBar_DismissTitleProgressBarRunnable extends \java\lang\Object_ implements \java\lang\Runnable {
+    public $jouter = null;
     public $androidTitleProgressBar = null;
     public static $jci_AndroidTitleProgressBar_DismissTitleProgressBarRunnable = false;
 
@@ -262,7 +269,8 @@ class AndroidTitleProgressBar_DismissTitleProgressBarRunnable extends \java\lang
     public function initFields_AndroidTitleProgressBar_DismissTitleProgressBarRunnable() {
         return $this;
     }
-        public function jinit_AndroidTitleProgressBar_DismissTitleProgressBarRunnable_1($androidTitleProgressBar) {
+        public function jinit_AndroidTitleProgressBar_DismissTitleProgressBarRunnable_1($jouter, $androidTitleProgressBar) {
+            $this->jouter = $jouter;
             $this->jinit_Object_0();
             $this->initFields_AndroidTitleProgressBar_DismissTitleProgressBarRunnable();
             $this->androidTitleProgressBar = $androidTitleProgressBar;
@@ -273,13 +281,13 @@ class AndroidTitleProgressBar_DismissTitleProgressBarRunnable extends \java\lang
             $commonStrings = \org\allbinary\string\CommonStrings::getInstance_0();
             try {
                 $this->androidTitleProgressBar->progressActivity->onDismissTitleProgressBar_0();
-            } catch (\Throwable $jxN81560) {
-                $jcN81560 = \JR::caught($jxN81560);
-                if (($jcN81560 instanceof \java\lang\Exception)) {
-                    $e = $jcN81560;
+            } catch (\Throwable $jxN81734) {
+                $jcN81734 = \JR::caught($jxN81734);
+                if (($jcN81734 instanceof \java\lang\Exception)) {
+                    $e = $jcN81734;
                 $logUtil->put_4($commonStrings->EXCEPTION, $this, $commonStrings->RUN, $e);
                 } else {
-                    throw $jxN81560;
+                    throw $jxN81734;
                 }
             }
         }

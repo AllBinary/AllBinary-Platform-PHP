@@ -36,16 +36,16 @@ class GeneratorStoreFrontContextView extends \views\business\context\modules\sto
     public function view_0() {
         try {
             return $this->view_1(\org\allbinary\logic\visual\transform\info\TransformInfosData::getInstance_0()->ALL);
-        } catch (\Throwable $jxN70184) {
-            $jcN70184 = \JR::caught($jxN70184);
-            if (($jcN70184 instanceof \java\lang\Exception)) {
-                $e = $jcN70184;
+        } catch (\Throwable $jxN70325) {
+            $jcN70325 = \JR::caught($jxN70325);
+            if (($jcN70325 instanceof \java\lang\Exception)) {
+                $e = $jcN70325;
             if (\JV::contains_1(\org\allbinary\logic\communication\log\config\type\LogConfigTypes::$LOGGING, \org\allbinary\logic\communication\log\config\type\LogConfigTypeFactory::getInstance_0()->TAGHELPERERROR)) {
                 $this->logUtil->put_4($this->commonStrings->EXCEPTION, $this, 'view()', $e);
             }
             throw \JR::t($e);
             } else {
-                throw $jxN70184;
+                throw $jxN70325;
             }
         }
     }

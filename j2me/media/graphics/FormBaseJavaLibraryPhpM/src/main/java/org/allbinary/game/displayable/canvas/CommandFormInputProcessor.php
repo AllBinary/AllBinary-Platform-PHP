@@ -91,14 +91,14 @@ class CommandFormInputProcessor extends \org\allbinary\game\displayable\canvas\B
             } else {
                 return -1;
             }
-        } catch (\Throwable $jxN83328) {
-            $jcN83328 = \JR::caught($jxN83328);
-            if (($jcN83328 instanceof \java\lang\Exception)) {
-                $e = $jcN83328;
+        } catch (\Throwable $jxN83564) {
+            $jcN83564 = \JR::caught($jxN83564);
+            if (($jcN83564 instanceof \java\lang\Exception)) {
+                $e = $jcN83564;
             $this->logUtil->put_4($this->commonStrings->EXCEPTION, $this, $this->gameInputStrings->PROCESS_INPUT, $e);
             return -1;
             } else {
-                throw $jxN83328;
+                throw $jxN83564;
             }
         }
     }

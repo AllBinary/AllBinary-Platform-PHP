@@ -18,13 +18,13 @@ class ColorCacheFactory extends \java\lang\Object_ {
             $logUtil->putF_3($commonStrings->START, \JR::classOf('\org\allbinary\graphics\color\ColorCacheFactory'), $STATIC_BLOCK);
             self::$cacheInterface = \org\allbinary\logic\util\cache\AutomaticCacheInterfaceFactory::getInstance_3((new \org\allbinary\graphics\color\ColorCacheableFactory())->jinit_ColorCacheableFactory_0(), \org\allbinary\logic\util\cache\CacheTypeFactory::getInstance_0()->CACHE, \org\allbinary\logic\util\cache\CachePolicyFactory::getInstance_0()->THIRTY_MINUTES_TEN_THOUSAND_MAX);
             $logUtil->putF_3($commonStrings->END, \JR::classOf('\org\allbinary\graphics\color\ColorCacheFactory'), $STATIC_BLOCK);
-        } catch (\Throwable $jxN67866) {
-            $jcN67866 = \JR::caught($jxN67866);
-            if (($jcN67866 instanceof \java\lang\Exception)) {
-                $e = $jcN67866;
+        } catch (\Throwable $jxN67889) {
+            $jcN67889 = \JR::caught($jxN67889);
+            if (($jcN67889 instanceof \java\lang\Exception)) {
+                $e = $jcN67889;
             $logUtil->put_4($commonStrings->EXCEPTION, \JR::classOf('\org\allbinary\graphics\color\ColorCacheFactory'), $STATIC_BLOCK, $e);
             } else {
-                throw $jxN67866;
+                throw $jxN67889;
             }
         }
     }

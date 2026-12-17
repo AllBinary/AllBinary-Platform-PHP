@@ -54,17 +54,17 @@ class UploadFileServlet extends \javax\servlet\http\HttpServlet {
                 $isError = true;
                 $response->sendError_2(\javax\servlet\http\HttpServletResponse::$SC_UNAUTHORIZED, 'Please Login');
             }
-        } catch (\Throwable $jxN73398) {
-            $jcN73398 = \JR::caught($jxN73398);
-            if (($jcN73398 instanceof \java\lang\Exception)) {
-                $e = $jcN73398;
+        } catch (\Throwable $jxN73563) {
+            $jcN73563 = \JR::caught($jxN73563);
+            if (($jcN73563 instanceof \java\lang\Exception)) {
+                $e = $jcN73563;
             if (\JV::contains_1(\org\allbinary\logic\communication\log\config\type\LogConfigTypes::$LOGGING, \org\allbinary\logic\communication\log\config\type\LogConfigTypeFactory::getInstance_0()->VIEWERROR)) {
                 $this->logUtil->put_4($this->commonStrings->EXCEPTION, $this, 'processRequest()', $e);
             }
             $isError = true;
             $response->sendError_1(\javax\servlet\http\HttpServletResponse::$SC_NOT_FOUND);
             } else {
-                throw $jxN73398;
+                throw $jxN73563;
             }
         } finally {
             if ((!$isError)) {

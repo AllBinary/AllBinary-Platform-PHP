@@ -39,17 +39,17 @@ class AdminConfigurationRequestHelper extends \admin\taghelpers\ModifyTable {
                 $this->logUtil->putF_3($success, $this, 'insert()');
             }
             return $success;
-        } catch (\Throwable $jxN68735) {
-            $jcN68735 = \JR::caught($jxN68735);
-            if (($jcN68735 instanceof \java\lang\Exception)) {
-                $e = $jcN68735;
+        } catch (\Throwable $jxN68758) {
+            $jcN68758 = \JR::caught($jxN68758);
+            if (($jcN68758 instanceof \java\lang\Exception)) {
+                $e = $jcN68758;
             $error = 'Failed to created AdminConfiguration';
             if (\JV::contains_1(\org\allbinary\logic\communication\log\config\type\LogConfigTypes::$LOGGING, \org\allbinary\logic\communication\log\config\type\LogConfigTypeFactory::getInstance_0()->SQLTAGSERROR)) {
                 $this->logUtil->put_4($this->commonStrings->EXCEPTION, $this, 'insert()', $e);
             }
             return $error;
             } else {
-                throw $jxN68735;
+                throw $jxN68758;
             }
         }
     }
@@ -60,17 +60,17 @@ class AdminConfigurationRequestHelper extends \admin\taghelpers\ModifyTable {
                 $this->logUtil->putF_3($success, $this, 'delete()');
             }
             return $success;
-        } catch (\Throwable $jxN69318) {
-            $jcN69318 = \JR::caught($jxN69318);
-            if (($jcN69318 instanceof \java\lang\Exception)) {
-                $e = $jcN69318;
+        } catch (\Throwable $jxN69341) {
+            $jcN69341 = \JR::caught($jxN69341);
+            if (($jcN69341 instanceof \java\lang\Exception)) {
+                $e = $jcN69341;
             $error = 'Failed to delete';
             if (\JV::contains_1(\org\allbinary\logic\communication\log\config\type\LogConfigTypes::$LOGGING, \org\allbinary\logic\communication\log\config\type\LogConfigTypeFactory::getInstance_0()->SQLTAGSERROR)) {
                 $this->logUtil->put_4($this->commonStrings->EXCEPTION, $this, 'delete()', $e);
             }
             return $error;
             } else {
-                throw $jxN69318;
+                throw $jxN69341;
             }
         }
     }
@@ -82,17 +82,17 @@ class AdminConfigurationRequestHelper extends \admin\taghelpers\ModifyTable {
                 $this->logUtil->putF_3($success, $this, 'update()');
             }
             return $success;
-        } catch (\Throwable $jxN69702) {
-            $jcN69702 = \JR::caught($jxN69702);
-            if (($jcN69702 instanceof \java\lang\Exception)) {
-                $e = $jcN69702;
+        } catch (\Throwable $jxN69725) {
+            $jcN69725 = \JR::caught($jxN69725);
+            if (($jcN69725 instanceof \java\lang\Exception)) {
+                $e = $jcN69725;
             $error = 'Failed to update';
             if (\JV::contains_1(\org\allbinary\logic\communication\log\config\type\LogConfigTypes::$LOGGING, \org\allbinary\logic\communication\log\config\type\LogConfigTypeFactory::getInstance_0()->SQLTAGSERROR)) {
                 $this->logUtil->put_4($this->commonStrings->EXCEPTION, $this, 'update()', $e);
             }
             return $error;
             } else {
-                throw $jxN69702;
+                throw $jxN69725;
             }
         }
     }

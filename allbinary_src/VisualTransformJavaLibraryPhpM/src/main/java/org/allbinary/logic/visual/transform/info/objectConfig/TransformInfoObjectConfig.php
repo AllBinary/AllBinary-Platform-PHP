@@ -250,16 +250,16 @@ class TransformInfoObjectConfig extends \java\lang\Object_ implements \org\allbi
             } else {
                 return null;
             }
-        } catch (\Throwable $jxN77972) {
-            $jcN77972 = \JR::caught($jxN77972);
-            if (($jcN77972 instanceof \java\lang\Exception)) {
-                $e = $jcN77972;
+        } catch (\Throwable $jxN79147) {
+            $jcN79147 = \JR::caught($jxN79147);
+            if (($jcN79147 instanceof \java\lang\Exception)) {
+                $e = $jcN79147;
             if (\JV::contains_1(\org\allbinary\logic\communication\log\config\type\LogConfigTypes::$LOGGING, \org\allbinary\logic\communication\log\config\type\LogConfigTypeFactory::getInstance_0()->VIEWERROR)) {
                 $this->logUtil->putF_3('DOM Document error', $this, $this->commonStrings->TOSTRING);
             }
             return null;
             } else {
-                throw $jxN77972;
+                throw $jxN79147;
             }
         }
     }

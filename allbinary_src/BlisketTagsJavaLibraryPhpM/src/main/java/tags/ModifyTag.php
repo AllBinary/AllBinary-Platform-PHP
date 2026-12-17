@@ -31,17 +31,17 @@ class ModifyTag extends \tags\HelperTag {
             $method = $helperClass->getMethod_2('insert', null);
             $result = $method->invoke_2($this->getHelper_0(), null);
             return $result;
-        } catch (\Throwable $jxN69700) {
-            $jcN69700 = \JR::caught($jxN69700);
-            if (($jcN69700 instanceof \java\lang\Exception)) {
-                $e = $jcN69700;
+        } catch (\Throwable $jxN69752) {
+            $jcN69752 = \JR::caught($jxN69752);
+            if (($jcN69752 instanceof \java\lang\Exception)) {
+                $e = $jcN69752;
             $error = 'Failed to insert';
             if (\JV::contains_1(\org\allbinary\logic\communication\log\config\type\LogConfigTypes::$LOGGING, \org\allbinary\logic\communication\log\config\type\LogConfigTypeFactory::getInstance_0()->SQLTAGSERROR)) {
                 $this->logUtil->put_4($this->commonStrings->EXCEPTION, $this, 'insert()', $e);
             }
             return $error;
             } else {
-                throw $jxN69700;
+                throw $jxN69752;
             }
         }
     }
@@ -51,17 +51,17 @@ class ModifyTag extends \tags\HelperTag {
             $method = $helperClass->getMethod_2($this->commonStrings->delete, null);
             $result = $method->invoke_2($this->getHelper_0(), null);
             return $result;
-        } catch (\Throwable $jxN70132) {
-            $jcN70132 = \JR::caught($jxN70132);
-            if (($jcN70132 instanceof \java\lang\Exception)) {
-                $e = $jcN70132;
+        } catch (\Throwable $jxN70184) {
+            $jcN70184 = \JR::caught($jxN70184);
+            if (($jcN70184 instanceof \java\lang\Exception)) {
+                $e = $jcN70184;
             $error = 'Failed to delete';
             if (\JV::contains_1(\org\allbinary\logic\communication\log\config\type\LogConfigTypes::$LOGGING, \org\allbinary\logic\communication\log\config\type\LogConfigTypeFactory::getInstance_0()->SQLTAGSERROR)) {
                 $this->logUtil->put_4($this->commonStrings->EXCEPTION, $this, 'delete()', $e);
             }
             return $error;
             } else {
-                throw $jxN70132;
+                throw $jxN70184;
             }
         }
     }
@@ -71,17 +71,17 @@ class ModifyTag extends \tags\HelperTag {
             $method = $helperClass->getMethod_2('update', null);
             $result = $method->invoke_2($this->getHelper_0(), null);
             return $result;
-        } catch (\Throwable $jxN70576) {
-            $jcN70576 = \JR::caught($jxN70576);
-            if (($jcN70576 instanceof \java\lang\Exception)) {
-                $e = $jcN70576;
+        } catch (\Throwable $jxN70628) {
+            $jcN70628 = \JR::caught($jxN70628);
+            if (($jcN70628 instanceof \java\lang\Exception)) {
+                $e = $jcN70628;
             $error = 'Failed to update';
             if (\JV::contains_1(\org\allbinary\logic\communication\log\config\type\LogConfigTypes::$LOGGING, \org\allbinary\logic\communication\log\config\type\LogConfigTypeFactory::getInstance_0()->SQLTAGSERROR)) {
                 $this->logUtil->put_4($this->commonStrings->EXCEPTION, $this, 'update()', $e);
             }
             return $error;
             } else {
-                throw $jxN70576;
+                throw $jxN70628;
             }
         }
     }
@@ -119,18 +119,18 @@ class ModifyTag extends \tags\HelperTag {
                 }
             }
             return $this->EVAL_BODY_INCLUDE;
-        } catch (\Throwable $jxN71008) {
-            $jcN71008 = \JR::caught($jxN71008);
-            if (($jcN71008 instanceof \org\allbinary\logic\system\security\licensing\LicensingException)) {
-                $e = $jcN71008;
+        } catch (\Throwable $jxN71060) {
+            $jcN71060 = \JR::caught($jxN71060);
+            if (($jcN71060 instanceof \org\allbinary\logic\system\security\licensing\LicensingException)) {
+                $e = $jcN71060;
             \org\allbinary\logic\communication\http\request\AbResponseHandler::sendJspTagLicensingRedirect_2($this->pageContext, $e);
             return static::$SKIP_BODY;
-            } else if (($jcN71008 instanceof \java\lang\Exception)) {
-                $e = $jcN71008;
+            } else if (($jcN71060 instanceof \java\lang\Exception)) {
+                $e = $jcN71060;
             \org\allbinary\logic\communication\http\request\AbResponseHandler::sendJspTagRedirect_2($this->pageContext, $e);
             return static::$SKIP_BODY;
             } else {
-                throw $jxN71008;
+                throw $jxN71060;
             }
         }
     }

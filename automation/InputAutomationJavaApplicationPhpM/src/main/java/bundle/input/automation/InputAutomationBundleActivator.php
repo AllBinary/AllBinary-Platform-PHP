@@ -37,14 +37,14 @@ class InputAutomationBundleActivator extends \java\lang\Object_ implements \org\
             self::$moduleManagementThread = (new \java\lang\Thread())->jinit_Thread_1((new \org\allbinary\input\automation\module\osgi\InputAutomationNewBundleRunnable())->jinit_InputAutomationNewBundleRunnable_1($this));
             self::$moduleManagementThread->start_0();
             \org\allbinary\input\automation\InputAutomationJFrame::create_1($this);
-        } catch (\Throwable $jxN70734) {
-            $jcN70734 = \JR::caught($jxN70734);
-            if (($jcN70734 instanceof \java\lang\Exception)) {
-                $e = $jcN70734;
+        } catch (\Throwable $jxN70783) {
+            $jcN70783 = \JR::caught($jxN70783);
+            if (($jcN70783 instanceof \java\lang\Exception)) {
+                $e = $jcN70783;
             $this->logUtil->put_4($this->commonStrings->EXCEPTION, $this, $this->commonStrings->START, $e);
             throw \JR::t($e);
             } else {
-                throw $jxN70734;
+                throw $jxN70783;
             }
         }
     }

@@ -32,13 +32,13 @@ class CustomLoaderHelper extends \java\lang\Object_ {
     public function getWebappPath_0() {
         try {
             return \org\allbinary\globals\URLGLOBALS::getWebappPath_0();
-        } catch (\Throwable $jxN68492) {
-            $jcN68492 = \JR::caught($jxN68492);
-            if (($jcN68492 instanceof \java\lang\Exception)) {
-                $e = $jcN68492;
+        } catch (\Throwable $jxN68513) {
+            $jcN68513 = \JR::caught($jxN68513);
+            if (($jcN68513 instanceof \java\lang\Exception)) {
+                $e = $jcN68513;
             return null;
             } else {
-                throw $jxN68492;
+                throw $jxN68513;
             }
         }
     }
@@ -47,15 +47,15 @@ class CustomLoaderHelper extends \java\lang\Object_ {
             $urlGlobals = (new \org\allbinary\globals\AppUrlGlobals())->jinit_AppUrlGlobals_0();
             $urlGlobals->setWebappPath_1($path);
             \org\allbinary\globals\URLGLOBALS::init_1($urlGlobals);
-        } catch (\Throwable $jxN68607) {
-            $jcN68607 = \JR::caught($jxN68607);
-            if (($jcN68607 instanceof \java\lang\Exception)) {
-                $e = $jcN68607;
+        } catch (\Throwable $jxN68628) {
+            $jcN68628 = \JR::caught($jxN68628);
+            if (($jcN68628 instanceof \java\lang\Exception)) {
+                $e = $jcN68628;
             if (\JV::contains_1(\org\allbinary\logic\communication\log\config\type\LogConfigTypes::$LOGGING, \org\allbinary\logic\communication\log\config\type\LogConfigTypeFactory::getInstance_0()->TAGHELPERERROR)) {
                 $this->logUtil->put_4($this->commonStrings->EXCEPTION, $this, 'setWebappPath()', $e);
             }
             } else {
-                throw $jxN68607;
+                throw $jxN68628;
             }
         }
     }

@@ -55,15 +55,15 @@ class CellPositionFactory extends \java\lang\Object_ {
     public function getInstanceColRow_2($i_column, $i_row) {
         try {
             return $this->cellPositionArray[$i_column][$i_row];
-        } catch (\Throwable $jxN68401) {
-            $jcN68401 = \JR::caught($jxN68401);
-            if (($jcN68401 instanceof \java\lang\Exception)) {
-                $e = $jcN68401;
+        } catch (\Throwable $jxN68416) {
+            $jcN68416 = \JR::caught($jxN68416);
+            if (($jcN68416 instanceof \java\lang\Exception)) {
+                $e = $jcN68416;
             $commonStrings = \org\allbinary\string\CommonStrings::getInstance_0();
             $this->logUtil->put_4((new \org\allbinary\logic\string\StringMaker())->jinit_StringMaker_0()->append_1('columns: ')->appendint_1($this->getColumns_0())->append_1(' rows: ')->appendint_1($this->getRows_0())->append_1(' col: ')->appendint_1($i_column)->append_1(' row: ')->appendint_1($i_row)->toString_0(), $this, $commonStrings->GET_INSTANCE, $e);
             return $this->NONE;
             } else {
-                throw $jxN68401;
+                throw $jxN68416;
             }
         }
     }

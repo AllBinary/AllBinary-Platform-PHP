@@ -91,15 +91,15 @@ class BasePathFindingInfoFactory_RaceTrackGeographicMapCellPositionFactoryInitVi
                         \org\allbinary\media\graphics\geography\map\racetrack\RaceTrackRoadsGeographicMapCellHistoryFactory::getInstance_0()->track_1($cellPosition);
                     } else {
                     }
-                } catch (\Throwable $jxN71387) {
-                    $jcN71387 = \JR::caught($jxN71387);
-                    if (($jcN71387 instanceof \java\lang\Exception)) {
-                        $e = $jcN71387;
+                } catch (\Throwable $jxN71439) {
+                    $jcN71439 = \JR::caught($jxN71439);
+                    if (($jcN71439 instanceof \java\lang\Exception)) {
+                        $e = $jcN71439;
                     $commonSeps = \org\allbinary\string\CommonSeps::getInstance_0();
                     $this->pathFindingInfoFactory->logUtil->put_4((new \org\allbinary\logic\string\StringMaker())->jinit_StringMaker_0()->append_1($commonSeps->BRACKET_OPEN)->appendint_1($row)->append_1($commonSeps->BRACKET_CLOSE)->append_1($commonSeps->BRACKET_OPEN)->appendint_1($column)->append_1('] in [')->appendint_1(\count($this->mapArray))->append_1($commonSeps->BRACKET_CLOSE)->append_1($commonSeps->BRACKET_OPEN)->appendint_1(\count($this->mapArray[0]))->append_1($commonSeps->BRACKET_CLOSE)->toString_0(), $this, 'visit', $e);
                     throw \JR::t($e);
                     } else {
-                        throw $jxN71387;
+                        throw $jxN71439;
                     }
                 }
             }

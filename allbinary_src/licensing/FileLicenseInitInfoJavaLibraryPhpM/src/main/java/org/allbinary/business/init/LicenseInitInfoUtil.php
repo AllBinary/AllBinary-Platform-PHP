@@ -58,15 +58,15 @@ class LicenseInitInfoUtil extends \java\lang\Object_ {
                 $licenseServerCrypted = $tsUtil->getByteArray_1((new \org\allbinary\logic\system\security\crypt\WeakCrypt())->jinit_WeakCrypt_1(3)->encrypt_1($initData->getServer_1($index)));
                 $dataOutputStream->writeUTF_1(\org\allbinary\logic\system\security\crypt\DatabaseEncoder::encode_1($licenseServerCrypted));
             }
-        } catch (\Throwable $jxN71135) {
-            $jcN71135 = \JR::caught($jxN71135);
-            if (($jcN71135 instanceof \java\lang\Exception)) {
-                $e = $jcN71135;
+        } catch (\Throwable $jxN71299) {
+            $jcN71299 = \JR::caught($jxN71299);
+            if (($jcN71299 instanceof \java\lang\Exception)) {
+                $e = $jcN71299;
             $this->logUtil->put_4(('Command Failed: ' . \JR::s($this->INITFILENAME)), $this, 'write', $e);
             \org\allbinary\logic\io\FileStreamFactory::getInstance_0()->delete_2($this->filePath, $this->INITFILENAME);
             throw \JR::t($e);
             } else {
-                throw $jxN71135;
+                throw $jxN71299;
             }
         }
     }
@@ -102,24 +102,24 @@ class LicenseInitInfoUtil extends \java\lang\Object_ {
             } else {
                 throw \JR::t((new \java\lang\Exception())->jinit_Exception_1(('Could Not Load License InitInfo: ' . \JR::s($this->INITFILENAME))));
             }
-        } catch (\Throwable $jxN72194) {
-            $jcN72194 = \JR::caught($jxN72194);
-            if (($jcN72194 instanceof \java\lang\Exception)) {
-                $e = $jcN72194;
+        } catch (\Throwable $jxN72358) {
+            $jcN72358 = \JR::caught($jxN72358);
+            if (($jcN72358 instanceof \java\lang\Exception)) {
+                $e = $jcN72358;
             try {
                 $this->logUtil->put_4(('Command Failed: ' . \JR::s($this->INITFILENAME)), $this, $METHOD_NAME, $e);
-            } catch (\Throwable $jxN73259) {
-                $jcN73259 = \JR::caught($jxN73259);
-                if (($jcN73259 instanceof \java\lang\Exception)) {
-                    $e2 = $jcN73259;
+            } catch (\Throwable $jxN73423) {
+                $jcN73423 = \JR::caught($jxN73423);
+                if (($jcN73423 instanceof \java\lang\Exception)) {
+                    $e2 = $jcN73423;
                 $this->logUtil->put_4(('LicenseInitInfo Read Retry: ' . \JR::s($this->INITFILENAME)), $this, 'readAgain()', $e2);
                 } else {
-                    throw $jxN73259;
+                    throw $jxN73423;
                 }
             }
             throw \JR::t((new \java\lang\Exception())->jinit_Exception_1(('LicenseInitInfo Read Error: ' . \JR::s($this->INITFILENAME))));
             } else {
-                throw $jxN72194;
+                throw $jxN72358;
             }
         }
     }

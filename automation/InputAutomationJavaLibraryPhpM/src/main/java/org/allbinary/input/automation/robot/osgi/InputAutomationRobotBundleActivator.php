@@ -57,13 +57,13 @@ class InputAutomationRobotBundleActivator extends \java\lang\Object_ implements 
                     $inputAutomationRobotChangeListener->onAdd_1($inputAutomationRobotChangeEvent);
                 }
             }
-        } catch (\Throwable $jxN69289) {
-            $jcN69289 = \JR::caught($jxN69289);
-            if (($jcN69289 instanceof \java\lang\Exception)) {
-                $e = $jcN69289;
+        } catch (\Throwable $jxN69326) {
+            $jcN69326 = \JR::caught($jxN69326);
+            if (($jcN69326 instanceof \java\lang\Exception)) {
+                $e = $jcN69326;
             $this->logUtil->putF_3($this->commonStrings->EXCEPTION, $this, 'addModules');
             } else {
-                throw $jxN69289;
+                throw $jxN69326;
             }
         }
     }
@@ -78,13 +78,13 @@ class InputAutomationRobotBundleActivator extends \java\lang\Object_ implements 
                     $inputAutomationRobotChangeListener->onRemove_1($inputAutomationRobotChangeEvent);
                 }
             }
-        } catch (\Throwable $jxN69742) {
-            $jcN69742 = \JR::caught($jxN69742);
-            if (($jcN69742 instanceof \java\lang\Exception)) {
-                $e = $jcN69742;
+        } catch (\Throwable $jxN69779) {
+            $jcN69779 = \JR::caught($jxN69779);
+            if (($jcN69779 instanceof \java\lang\Exception)) {
+                $e = $jcN69779;
             $this->logUtil->putF_3($this->commonStrings->EXCEPTION, $this, 'removeRobots');
             } else {
-                throw $jxN69742;
+                throw $jxN69779;
             }
         }
     }

@@ -63,15 +63,15 @@ class BasicGeographicMapCellPositionFactory extends \java\lang\Object_ {
                     $geographicMapCelPositionFactoryInitVisitorInterface->visit_2($tiledLayer, $cellPosition);
                 }
             }
-        } catch (\Throwable $jxN70938) {
-            $jcN70938 = \JR::caught($jxN70938);
-            if (($jcN70938 instanceof \java\lang\Exception)) {
-                $e = $jcN70938;
+        } catch (\Throwable $jxN70977) {
+            $jcN70977 = \JR::caught($jxN70977);
+            if (($jcN70977 instanceof \java\lang\Exception)) {
+                $e = $jcN70977;
             $commonSeps = \org\allbinary\string\CommonSeps::getInstance_0();
             $this->logUtil->put_4((new \org\allbinary\logic\string\StringMaker())->jinit_StringMaker_0()->append_1($commonSeps->BRACKET_OPEN)->appendint_1($rows)->append_1($commonSeps->BRACKET_CLOSE)->append_1($commonSeps->BRACKET_OPEN)->appendint_1($columns)->append_1($commonSeps->BRACKET_CLOSE)->toString_0(), $this, 'visit', $e);
             throw \JR::t($e);
             } else {
-                throw $jxN70938;
+                throw $jxN70977;
             }
         }
     }

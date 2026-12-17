@@ -33,16 +33,16 @@ class RootContextView extends \views\business\context\modules\storefront\HttpSto
             $viewName = $this->getName_0();
             $componentInterface = \org\allbinary\logic\visual\transform\TransformFactory::getInstance_0()->getInstance_3($this->abeClientInformation, $viewName, $this->getTransformInfoInterface_0());
             return $componentInterface->view_0();
-        } catch (\Throwable $jxN70886) {
-            $jcN70886 = \JR::caught($jxN70886);
-            if (($jcN70886 instanceof \java\lang\Exception)) {
-                $e = $jcN70886;
+        } catch (\Throwable $jxN71035) {
+            $jcN71035 = \JR::caught($jxN71035);
+            if (($jcN71035 instanceof \java\lang\Exception)) {
+                $e = $jcN71035;
             if (\JV::contains_1(\org\allbinary\logic\communication\log\config\type\LogConfigTypes::$LOGGING, \org\allbinary\logic\communication\log\config\type\LogConfigTypeFactory::getInstance_0()->TAGHELPERERROR)) {
                 $this->logUtil->put_4($this->commonStrings->EXCEPTION, $this, 'view()', $e);
             }
             throw \JR::t($e);
             } else {
-                throw $jxN70886;
+                throw $jxN71035;
             }
         }
     }
@@ -65,16 +65,16 @@ class RootContextView extends \views\business\context\modules\storefront\HttpSto
                 throw \JR::t((new \java\lang\Exception())->jinit_Exception_1('Template View Not Set - No View Name'));
             }
             return $viewName;
-        } catch (\Throwable $jxN71373) {
-            $jcN71373 = \JR::caught($jxN71373);
-            if (($jcN71373 instanceof \java\lang\Exception)) {
-                $e = $jcN71373;
+        } catch (\Throwable $jxN71522) {
+            $jcN71522 = \JR::caught($jxN71522);
+            if (($jcN71522 instanceof \java\lang\Exception)) {
+                $e = $jcN71522;
             if (\JV::contains_1(\org\allbinary\logic\communication\log\config\type\LogConfigTypes::$LOGGING, \org\allbinary\logic\communication\log\config\type\LogConfigTypeFactory::getInstance_0()->VIEWERROR)) {
                 $this->logUtil->put_4($this->commonStrings->EXCEPTION, $this, 'getName()', $e);
             }
             throw \JR::t($e);
             } else {
-                throw $jxN71373;
+                throw $jxN71522;
             }
         }
     }

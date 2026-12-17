@@ -25,16 +25,16 @@ class ShippingHelperFactory extends \admin\taghelpers\TagHelperFactory {
     public function getInstance_2($hashMap, $pageContext) {
         try {
             return (new \admin\taghelpers\ShippingHelper())->jinit_ShippingHelper_2($hashMap, $pageContext);
-        } catch (\Throwable $jxN69208) {
-            $jcN69208 = \JR::caught($jxN69208);
-            if (($jcN69208 instanceof \java\lang\Exception)) {
-                $e = $jcN69208;
+        } catch (\Throwable $jxN69237) {
+            $jcN69237 = \JR::caught($jxN69237);
+            if (($jcN69237 instanceof \java\lang\Exception)) {
+                $e = $jcN69237;
             if (\JV::contains_1(\org\allbinary\logic\communication\log\config\type\LogConfigTypes::$LOGGING, \org\allbinary\logic\communication\log\config\type\LogConfigTypeFactory::getInstance_0()->TAGHELPERFACTORYERROR)) {
                 $this->logUtil->put_4($this->commonStrings->EXCEPTION, $this, $this->commonStrings->GET_INSTANCE, $e);
             }
             return null;
             } else {
-                throw $jxN69208;
+                throw $jxN69237;
             }
         }
     }

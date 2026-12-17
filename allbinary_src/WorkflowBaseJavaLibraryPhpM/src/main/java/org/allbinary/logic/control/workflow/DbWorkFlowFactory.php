@@ -36,24 +36,24 @@ class DbWorkFlowFactory extends \java\lang\Object_ {
             $params[0] = $hashMap;
             $anyType = \org\allbinary\logic\system\loader\AbeFactory::getInstance_0()->getInstance_4($abeClientInformation, $className, $classes, $params);
             return (new \org\allbinary\logic\control\workflow\WorkFlowWrapper())->jinit_WorkFlowWrapper_1($anyType);
-        } catch (\Throwable $jxN69672) {
-            $jcN69672 = \JR::caught($jxN69672);
-            if (($jcN69672 instanceof \org\allbinary\logic\system\security\licensing\LicensingException)) {
-                $e = $jcN69672;
+        } catch (\Throwable $jxN69707) {
+            $jcN69707 = \JR::caught($jxN69707);
+            if (($jcN69707 instanceof \org\allbinary\logic\system\security\licensing\LicensingException)) {
+                $e = $jcN69707;
             if (\JV::contains_1(\org\allbinary\logic\communication\log\config\type\LogConfigTypes::$LOGGING, \org\allbinary\logic\communication\log\config\type\LogConfigTypeFactory::getInstance_0()->TAGHELPERFACTORYERROR)) {
                 $commonStrings = \org\allbinary\string\CommonStrings::getInstance_0();
                 $this->logUtil->put_4($commonStrings->EXCEPTION, $this, 'getInstance(HashMap)', $e);
             }
             throw \JR::t($e);
-            } else if (($jcN69672 instanceof \java\lang\Exception)) {
-                $e = $jcN69672;
+            } else if (($jcN69707 instanceof \java\lang\Exception)) {
+                $e = $jcN69707;
             if (\JV::contains_1(\org\allbinary\logic\communication\log\config\type\LogConfigTypes::$LOGGING, \org\allbinary\logic\communication\log\config\type\LogConfigTypeFactory::getInstance_0()->TAGHELPERFACTORYERROR)) {
                 $commonStrings = \org\allbinary\string\CommonStrings::getInstance_0();
                 $this->logUtil->put_4($commonStrings->EXCEPTION, $this, 'getInstance(HashMap)', $e);
             }
             throw \JR::t($e);
             } else {
-                throw $jxN69672;
+                throw $jxN69707;
             }
         }
     }

@@ -37,16 +37,16 @@ class EditValidationUserView extends \views\admin\user\UserView implements \org\
                 return false;
             }
             return $this->user->isValid_0();
-        } catch (\Throwable $jxN71744) {
-            $jcN71744 = \JR::caught($jxN71744);
-            if (($jcN71744 instanceof \java\lang\Exception)) {
-                $e = $jcN71744;
+        } catch (\Throwable $jxN72930) {
+            $jcN72930 = \JR::caught($jxN72930);
+            if (($jcN72930 instanceof \java\lang\Exception)) {
+                $e = $jcN72930;
             if (\JV::contains_1(\org\allbinary\logic\communication\log\config\type\LogConfigTypes::$LOGGING, \org\allbinary\logic\communication\log\config\type\LogConfigTypeFactory::getInstance_0()->VIEWERROR)) {
                 $this->logUtil->put_4('Failed to validate form', $this, $this->commonStrings->IS_VALID, $e);
             }
             return false;
             } else {
-                throw $jxN71744;
+                throw $jxN72930;
             }
         }
     }
@@ -74,16 +74,16 @@ class EditValidationUserView extends \views\admin\user\UserView implements \org\
                 $stringBuffer->append_1($this->user->validationInfo_0());
             }
             return $stringBuffer->toString_0();
-        } catch (\Throwable $jxN72187) {
-            $jcN72187 = \JR::caught($jxN72187);
-            if (($jcN72187 instanceof \java\lang\Exception)) {
-                $e = $jcN72187;
+        } catch (\Throwable $jxN73373) {
+            $jcN73373 = \JR::caught($jxN73373);
+            if (($jcN73373 instanceof \java\lang\Exception)) {
+                $e = $jcN73373;
             if (\JV::contains_1(\org\allbinary\logic\communication\log\config\type\LogConfigTypes::$LOGGING, \org\allbinary\logic\communication\log\config\type\LogConfigTypeFactory::getInstance_0()->VIEWERROR)) {
                 $this->logUtil->put_4('Failed to generate validation error info', $this, 'validationInfo()', $e);
             }
             return 'Error Validating Form';
             } else {
-                throw $jxN72187;
+                throw $jxN73373;
             }
         }
     }

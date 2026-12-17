@@ -93,16 +93,16 @@ class LogoValidation extends \org\allbinary\logic\control\validate\Validation im
                 $this->logUtil->putF_3(('Logo Validation: ' . \JR::str($valid)), $this, $this->commonStrings->IS_VALID);
             }
             return $valid;
-        } catch (\Throwable $jxN72461) {
-            $jcN72461 = \JR::caught($jxN72461);
-            if (($jcN72461 instanceof \java\lang\Exception)) {
-                $e = $jcN72461;
+        } catch (\Throwable $jxN73813) {
+            $jcN73813 = \JR::caught($jxN73813);
+            if (($jcN73813 instanceof \java\lang\Exception)) {
+                $e = $jcN73813;
             if (\JV::contains_1(\org\allbinary\logic\communication\log\config\type\LogConfigTypes::$LOGGING, \org\allbinary\logic\communication\log\config\type\LogConfigTypeFactory::getInstance_0()->SQLTAGSERROR)) {
                 $this->logUtil->put_4('Failed to validate form', $this, $this->commonStrings->IS_VALID, $e);
             }
             return false;
             } else {
-                throw $jxN72461;
+                throw $jxN73813;
             }
         }
     }
@@ -111,16 +111,16 @@ class LogoValidation extends \org\allbinary\logic\control\validate\Validation im
             $stringBuffer = (new \org\allbinary\logic\string\StringMaker())->jinit_StringMaker_0();
             $stringBuffer->append_1('Logo is not valid.');
             return $stringBuffer->toString_0();
-        } catch (\Throwable $jxN73836) {
-            $jcN73836 = \JR::caught($jxN73836);
-            if (($jcN73836 instanceof \java\lang\Exception)) {
-                $e = $jcN73836;
+        } catch (\Throwable $jxN75188) {
+            $jcN75188 = \JR::caught($jxN75188);
+            if (($jcN75188 instanceof \java\lang\Exception)) {
+                $e = $jcN75188;
             if (\JV::contains_1(\org\allbinary\logic\communication\log\config\type\LogConfigTypes::$LOGGING, \org\allbinary\logic\communication\log\config\type\LogConfigTypeFactory::getInstance_0()->SQLTAGSERROR)) {
                 $this->logUtil->put_4('Failed to generate validation error info', $this, 'validationInfo()', $e);
             }
             return 'Error Validating Form';
             } else {
-                throw $jxN73836;
+                throw $jxN75188;
             }
         }
     }

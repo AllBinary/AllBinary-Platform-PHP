@@ -34,16 +34,16 @@ class PaymentView extends \views\business\context\modules\storefront\HttpStoreCo
                 $paymentNode->appendChild_1($payment->toXmlNode_1($document));
             }
             return $paymentNode;
-        } catch (\Throwable $jxN71588) {
-            $jcN71588 = \JR::caught($jxN71588);
-            if (($jcN71588 instanceof \java\lang\Exception)) {
-                $e = $jcN71588;
+        } catch (\Throwable $jxN72773) {
+            $jcN72773 = \JR::caught($jxN72773);
+            if (($jcN72773 instanceof \java\lang\Exception)) {
+                $e = $jcN72773;
             if (\JV::contains_1(\org\allbinary\logic\communication\log\config\type\LogConfigTypes::$LOGGING, \org\allbinary\logic\communication\log\config\type\LogConfigTypeFactory::getInstance_0()->SQLLOGGING)) {
                 $this->logUtil->put_4($this->commonStrings->FAILURE, $this, 'toXmlNode', $e);
             }
             throw \JR::t($e);
             } else {
-                throw $jxN71588;
+                throw $jxN72773;
             }
         }
     }
@@ -54,17 +54,17 @@ class PaymentView extends \views\business\context\modules\storefront\HttpStoreCo
         try {
             $this->addDomNodeInterfaces_0();
             return parent::view_0();
-        } catch (\Throwable $jxN72300) {
-            $jcN72300 = \JR::caught($jxN72300);
-            if (($jcN72300 instanceof \java\lang\Exception)) {
-                $e = $jcN72300;
+        } catch (\Throwable $jxN73485) {
+            $jcN73485 = \JR::caught($jxN73485);
+            if (($jcN73485 instanceof \java\lang\Exception)) {
+                $e = $jcN73485;
             $error = 'Failed to view Payment';
             if (\JV::contains_1(\org\allbinary\logic\communication\log\config\type\LogConfigTypes::$LOGGING, \org\allbinary\logic\communication\log\config\type\LogConfigTypeFactory::getInstance_0()->TAGHELPERERROR)) {
                 $this->logUtil->put_4($this->commonStrings->EXCEPTION, $this, 'view()', $e);
             }
             return $error;
             } else {
-                throw $jxN72300;
+                throw $jxN73485;
             }
         }
     }

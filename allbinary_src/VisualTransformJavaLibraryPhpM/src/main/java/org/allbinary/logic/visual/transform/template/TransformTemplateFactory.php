@@ -32,17 +32,17 @@ class TransformTemplateFactory extends \java\lang\Object_ {
             $transformInfoEntity = \org\allbinary\data\tables\transform\info\TransformInfoEntityBuilder::getInstance_0();
             $transformInfoInterface = $transformInfoEntity->get_3($templateName, $propertiesHashMap, $pageContext);
             return \org\allbinary\logic\visual\transform\info\TransformInfoObjectFactory::getInstance_0()->getInstance_2($abeClientInformation, $transformInfoInterface);
-        } catch (\Throwable $jxN72695) {
-            $jcN72695 = \JR::caught($jxN72695);
-            if (($jcN72695 instanceof \java\lang\Exception)) {
-                $e = $jcN72695;
+        } catch (\Throwable $jxN72867) {
+            $jcN72867 = \JR::caught($jxN72867);
+            if (($jcN72867 instanceof \java\lang\Exception)) {
+                $e = $jcN72867;
             $error = 'Failed To Get Instance';
             if (\JV::contains_1(\org\allbinary\logic\communication\log\config\type\LogConfigTypes::$LOGGING, \org\allbinary\logic\communication\log\config\type\LogConfigTypeFactory::getInstance_0()->TAGHELPERFACTORYERROR)) {
                 $this->logUtil->put_4(((\JR::s($error) . \JR::s($templateName)) . '->TemplateFactory'), $this, 'getInstance(viewName, HashMap, PageContext)', $e);
             }
             throw \JR::t($e);
             } else {
-                throw $jxN72695;
+                throw $jxN72867;
             }
         }
     }

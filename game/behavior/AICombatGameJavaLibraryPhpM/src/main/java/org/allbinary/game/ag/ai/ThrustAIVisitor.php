@@ -28,14 +28,14 @@ class ThrustAIVisitor extends \org\allbinary\logic\util\visitor\Visitor {
         try {
             $basicAI = $anyType;
             $basicAI->processKeyAI_1(\javax\microedition\lcdui\Canvas::$UP);
-        } catch (\Throwable $jxN75422) {
-            $jcN75422 = \JR::caught($jxN75422);
-            if (($jcN75422 instanceof \java\lang\Exception)) {
-                $e = $jcN75422;
+        } catch (\Throwable $jxN75560) {
+            $jcN75560 = \JR::caught($jxN75560);
+            if (($jcN75560 instanceof \java\lang\Exception)) {
+                $e = $jcN75560;
             $commonStrings = \org\allbinary\string\CommonStrings::getInstance_0();
             $this->logUtil->put_4($commonStrings->EXCEPTION, $this, $commonStrings->VISIT, $e);
             } else {
-                throw $jxN75422;
+                throw $jxN75560;
             }
         }
         return $this->TRUE;

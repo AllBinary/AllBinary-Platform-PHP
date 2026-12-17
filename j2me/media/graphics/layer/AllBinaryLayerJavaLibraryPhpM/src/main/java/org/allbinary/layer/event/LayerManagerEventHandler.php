@@ -50,13 +50,13 @@ class LayerManagerEventHandler extends \org\allbinary\logic\util\event\handler\B
             try {
                 $layerManagerEventListener = $this->list->objectArray[$index];
                 $layerManagerEventListener->onCreateLayerManagerEvent_1($eventObject);
-            } catch (\Throwable $jxN68392) {
-                $jcN68392 = \JR::caught($jxN68392);
-                if (($jcN68392 instanceof \java\lang\Exception)) {
-                    $e = $jcN68392;
+            } catch (\Throwable $jxN68418) {
+                $jcN68418 = \JR::caught($jxN68418);
+                if (($jcN68418 instanceof \java\lang\Exception)) {
+                    $e = $jcN68418;
                 $this->logUtil->put_4($this->commonStrings->EXCEPTION, $this, \org\allbinary\logic\util\event\EventStrings::getInstance_0()->FIRE_EVENT, $e);
                 } else {
-                    throw $jxN68392;
+                    throw $jxN68418;
                 }
             }
         }
@@ -68,13 +68,13 @@ class LayerManagerEventHandler extends \org\allbinary\logic\util\event\handler\B
             try {
                 $layerManagerEventListener = $this->list->objectArray[$index];
                 $layerManagerEventListener->onDeleteLayerManagerEvent_1($eventObject);
-            } catch (\Throwable $jxN68885) {
-                $jcN68885 = \JR::caught($jxN68885);
-                if (($jcN68885 instanceof \java\lang\Exception)) {
-                    $e = $jcN68885;
+            } catch (\Throwable $jxN68911) {
+                $jcN68911 = \JR::caught($jxN68911);
+                if (($jcN68911 instanceof \java\lang\Exception)) {
+                    $e = $jcN68911;
                 $this->logUtil->put_4($this->commonStrings->EXCEPTION, $this, \org\allbinary\logic\util\event\EventStrings::getInstance_0()->FIRE_EVENT, $e);
                 } else {
-                    throw $jxN68885;
+                    throw $jxN68911;
                 }
             }
         }
@@ -87,13 +87,13 @@ class LayerManagerEventHandler extends \org\allbinary\logic\util\event\handler\B
                 $eventListenerInterface = $eventListenerInterfaceList->objectArray[$listenerIndex];
                 $layerManagerEventListenerInterface = ($eventListenerInterface);
                 $layerManagerEventListenerInterface->onDeleteLayerManagerEvent_1($eventObject);
-            } catch (\Throwable $jxN69327) {
-                $jcN69327 = \JR::caught($jxN69327);
-                if (($jcN69327 instanceof \java\lang\Exception)) {
-                    $e = $jcN69327;
+            } catch (\Throwable $jxN69353) {
+                $jcN69353 = \JR::caught($jxN69353);
+                if (($jcN69353 instanceof \java\lang\Exception)) {
+                    $e = $jcN69353;
                 $this->logUtil->put_4($this->commonStrings->EXCEPTION, $this, \org\allbinary\logic\util\event\EventStrings::getInstance_0()->FIRE_EVENT, $e);
                 } else {
-                    throw $jxN69327;
+                    throw $jxN69353;
                 }
             }
             $listenerIndex = \JR::i32($listenerIndex + 1);

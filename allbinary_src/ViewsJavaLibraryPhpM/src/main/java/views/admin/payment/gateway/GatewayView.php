@@ -32,16 +32,16 @@ class GatewayView extends \views\admin\payment\gateway\PaymentGatewayViewAbstrac
         try {
             $paymentGatewayInterface = \org\allbinary\data\tables\user\commerce\money\payment\gateway\PaymentGatewayEntityFactory::getInstance_0()->getPaymentGatewayInterface_2($this->getPaymentGatewayPrimaryKey_0()->getStoreName_0(), \org\allbinary\business\user\commerce\money\payment\types\BasicPaymentTypeUtil::getInstance_0()->get_1($this->getPaymentGatewayPrimaryKey_0()->getName_0()));
             return (new \views\admin\payment\gateway\PaymentGatewayComponent())->jinit_PaymentGatewayComponent_2($this->getTransformInfoInterface_0(), $paymentGatewayInterface)->view_0();
-        } catch (\Throwable $jxN71465) {
-            $jcN71465 = \JR::caught($jxN71465);
-            if (($jcN71465 instanceof \java\lang\Exception)) {
-                $e = $jcN71465;
+        } catch (\Throwable $jxN71622) {
+            $jcN71622 = \JR::caught($jxN71622);
+            if (($jcN71622 instanceof \java\lang\Exception)) {
+                $e = $jcN71622;
             if (\JV::contains_1(\org\allbinary\logic\communication\log\config\type\LogConfigTypes::$LOGGING, \org\allbinary\logic\communication\log\config\type\LogConfigTypeFactory::getInstance_0()->VIEWERROR)) {
                 $this->logUtil->put_4($this->commonStrings->EXCEPTION, $this, 'edit()', $e);
             }
             throw \JR::t($e);
             } else {
-                throw $jxN71465;
+                throw $jxN71622;
             }
         }
     }

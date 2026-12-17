@@ -47,16 +47,16 @@ class AddTaxValidationView extends \views\generic\address\shipping\ShippingAddre
                 }
             }
             return true;
-        } catch (\Throwable $jxN75153) {
-            $jcN75153 = \JR::caught($jxN75153);
-            if (($jcN75153 instanceof \java\lang\Exception)) {
-                $e = $jcN75153;
+        } catch (\Throwable $jxN76371) {
+            $jcN76371 = \JR::caught($jxN76371);
+            if (($jcN76371 instanceof \java\lang\Exception)) {
+                $e = $jcN76371;
             if (\JV::contains_1(\org\allbinary\logic\communication\log\config\type\LogConfigTypes::$LOGGING, \org\allbinary\logic\communication\log\config\type\LogConfigTypeFactory::getInstance_0()->VIEWERROR)) {
                 $this->logUtil->put_4('Failed to validate', $this, $this->commonStrings->IS_VALID, $e);
             }
             return false;
             } else {
-                throw $jxN75153;
+                throw $jxN76371;
             }
         }
     }
@@ -83,16 +83,16 @@ class AddTaxValidationView extends \views\generic\address\shipping\ShippingAddre
                 }
             }
             return $stringBuffer->toString_0();
-        } catch (\Throwable $jxN76144) {
-            $jcN76144 = \JR::caught($jxN76144);
-            if (($jcN76144 instanceof \java\lang\Exception)) {
-                $e = $jcN76144;
+        } catch (\Throwable $jxN77362) {
+            $jcN77362 = \JR::caught($jxN77362);
+            if (($jcN77362 instanceof \java\lang\Exception)) {
+                $e = $jcN77362;
             if (\JV::contains_1(\org\allbinary\logic\communication\log\config\type\LogConfigTypes::$LOGGING, \org\allbinary\logic\communication\log\config\type\LogConfigTypeFactory::getInstance_0()->VIEWERROR)) {
                 $this->logUtil->put_4('Failed to create validateInfo', $this, 'validationInfo()', $e);
             }
             return 'Error Creating ValidationInfo';
             } else {
-                throw $jxN76144;
+                throw $jxN77362;
             }
         }
     }

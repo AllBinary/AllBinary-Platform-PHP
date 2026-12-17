@@ -57,13 +57,13 @@ class ImageComparisonSearchWorker extends \org\allbinary\logic\util\event\handle
             $this->logUtil->putF_3((\JR::s(\org\allbinary\string\CommonLabels::getInstance_0()->ELAPSED) . ($timeHelper->getElapsedTNT_0())), $this, $this->commonStrings->RUN);
             $this->setRunning_1(false);
             $this->logUtil->putF_3($this->commonStrings->END, $this, $this->commonStrings->RUN);
-        } catch (\Throwable $jxN70161) {
-            $jcN70161 = \JR::caught($jxN70161);
-            if (($jcN70161 instanceof \java\lang\Exception)) {
-                $e = $jcN70161;
+        } catch (\Throwable $jxN70201) {
+            $jcN70201 = \JR::caught($jxN70201);
+            if (($jcN70201 instanceof \java\lang\Exception)) {
+                $e = $jcN70201;
             $this->logUtil->put_4($this->commonStrings->EXCEPTION, $this, $this->commonStrings->RUN, $e);
             } else {
-                throw $jxN70161;
+                throw $jxN70201;
             }
         }
     }

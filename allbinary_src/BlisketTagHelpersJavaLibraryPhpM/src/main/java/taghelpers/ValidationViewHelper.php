@@ -33,64 +33,64 @@ class ValidationViewHelper extends \taghelpers\ViewHelper implements \org\allbin
                 $this->logUtil->putF_3('Started', $this, $this->commonStrings->IS_VALID);
             }
             return $this->viewInterface->isValid_0();
-        } catch (\Throwable $jxN69628) {
-            $jcN69628 = \JR::caught($jxN69628);
-            if (($jcN69628 instanceof \java\lang\Exception)) {
-                $e = $jcN69628;
+        } catch (\Throwable $jxN70792) {
+            $jcN70792 = \JR::caught($jxN70792);
+            if (($jcN70792 instanceof \java\lang\Exception)) {
+                $e = $jcN70792;
             if (\JV::contains_1(\org\allbinary\logic\communication\log\config\type\LogConfigTypes::$LOGGING, \org\allbinary\logic\communication\log\config\type\LogConfigTypeFactory::getInstance_0()->SQLTAGSERROR)) {
                 $this->logUtil->put_4($this->commonStrings->EXCEPTION, $this, $this->commonStrings->IS_VALID, $e);
             }
             return false;
             } else {
-                throw $jxN69628;
+                throw $jxN70792;
             }
         }
     }
     public function validationInfo_0() {
         try {
             return $this->viewInterface->validationInfo_0();
-        } catch (\Throwable $jxN69999) {
-            $jcN69999 = \JR::caught($jxN69999);
-            if (($jcN69999 instanceof \java\lang\Exception)) {
-                $e = $jcN69999;
+        } catch (\Throwable $jxN71163) {
+            $jcN71163 = \JR::caught($jxN71163);
+            if (($jcN71163 instanceof \java\lang\Exception)) {
+                $e = $jcN71163;
             if (\JV::contains_1(\org\allbinary\logic\communication\log\config\type\LogConfigTypes::$LOGGING, \org\allbinary\logic\communication\log\config\type\LogConfigTypeFactory::getInstance_0()->SQLTAGSERROR)) {
                 $this->logUtil->put_4($this->commonStrings->EXCEPTION, $this, 'validationInfo()', $e);
             }
             return 'Unknown Validation Error';
             } else {
-                throw $jxN69999;
+                throw $jxN71163;
             }
         }
     }
     public function toValidationInfoDoc_0() {
         try {
             return $this->viewInterface->toValidationInfoDoc_0();
-        } catch (\Throwable $jxN70229) {
-            $jcN70229 = \JR::caught($jxN70229);
-            if (($jcN70229 instanceof \java\lang\Exception)) {
-                $e = $jcN70229;
+        } catch (\Throwable $jxN71393) {
+            $jcN71393 = \JR::caught($jxN71393);
+            if (($jcN71393 instanceof \java\lang\Exception)) {
+                $e = $jcN71393;
             if (\JV::contains_1(\org\allbinary\logic\communication\log\config\type\LogConfigTypes::$LOGGING, \org\allbinary\logic\communication\log\config\type\LogConfigTypeFactory::getInstance_0()->SQLTAGSERROR)) {
                 $this->logUtil->put_4($this->commonStrings->EXCEPTION, $this, 'toValidationInfoDoc()', $e);
             }
             return null;
             } else {
-                throw $jxN70229;
+                throw $jxN71393;
             }
         }
     }
     public function toValidationInfoNode_1($document) {
         try {
             return $this->viewInterface->toValidationInfoNode_1($document);
-        } catch (\Throwable $jxN70458) {
-            $jcN70458 = \JR::caught($jxN70458);
-            if (($jcN70458 instanceof \java\lang\Exception)) {
-                $e = $jcN70458;
+        } catch (\Throwable $jxN71622) {
+            $jcN71622 = \JR::caught($jxN71622);
+            if (($jcN71622 instanceof \java\lang\Exception)) {
+                $e = $jcN71622;
             if (\JV::contains_1(\org\allbinary\logic\communication\log\config\type\LogConfigTypes::$LOGGING, \org\allbinary\logic\communication\log\config\type\LogConfigTypeFactory::getInstance_0()->SQLTAGSERROR)) {
                 $this->logUtil->put_4($this->commonStrings->EXCEPTION, $this, 'toValidationInfoNode()', $e);
             }
             return null;
             } else {
-                throw $jxN70458;
+                throw $jxN71622;
             }
         }
     }

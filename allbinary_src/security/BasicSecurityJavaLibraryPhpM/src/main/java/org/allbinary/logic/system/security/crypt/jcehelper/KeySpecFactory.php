@@ -41,15 +41,15 @@ class KeySpecFactory extends \java\lang\Object_ {
             } else {
                 throw \JR::t((new \java\lang\RuntimeException())->jinit_RuntimeException_0());
             }
-        } catch (\Throwable $jxN66864) {
-            $jcN66864 = \JR::caught($jxN66864);
-            if (($jcN66864 instanceof \java\lang\Exception)) {
-                $e = $jcN66864;
+        } catch (\Throwable $jxN66874) {
+            $jcN66874 = \JR::caught($jxN66874);
+            if (($jcN66874 instanceof \java\lang\Exception)) {
+                $e = $jcN66874;
             $commonStrings = \org\allbinary\string\CommonStrings::getInstance_0();
             \org\allbinary\logic\communication\log\PreLogUtil::putOE_4($commonStrings->EXCEPTION, $this, $commonStrings->GET_INSTANCE, $e);
             throw \JR::t((new \java\lang\RuntimeException())->jinit_RuntimeException_0());
             } else {
-                throw $jxN66864;
+                throw $jxN66874;
             }
         }
     }

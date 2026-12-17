@@ -31,14 +31,14 @@ class GameFeatureItemCommandListener extends \java\lang\Object_ implements \java
             if (($item instanceof \org\allbinary\game\configuration\GameConfigurationGauge)) {
                 \org\allbinary\game\configuration\GameConfigurationUtil::getInstance_0()->change_2($this->gameOptionsForm, $item);
             }
-        } catch (\Throwable $jxN76949) {
-            $jcN76949 = \JR::caught($jxN76949);
-            if (($jcN76949 instanceof \java\lang\Exception)) {
-                $e = $jcN76949;
+        } catch (\Throwable $jxN77857) {
+            $jcN77857 = \JR::caught($jxN77857);
+            if (($jcN77857 instanceof \java\lang\Exception)) {
+                $e = $jcN77857;
             $commonStrings = \org\allbinary\string\CommonStrings::getInstance_0();
             $this->logUtil->put_4($commonStrings->EXCEPTION, $this, \org\allbinary\midlet\MidletStrings::getInstance_0()->COMMAND_ACTION, $e);
             } else {
-                throw $jxN76949;
+                throw $jxN77857;
             }
         }
     }

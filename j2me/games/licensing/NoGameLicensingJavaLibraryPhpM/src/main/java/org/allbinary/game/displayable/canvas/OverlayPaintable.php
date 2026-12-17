@@ -24,14 +24,14 @@ class OverlayPaintable extends \org\allbinary\graphics\paint\InitUpdatePaintable
     }
     public function update_0() {
         try {
-        } catch (\Throwable $jxN68616) {
-            $jcN68616 = \JR::caught($jxN68616);
-            if (($jcN68616 instanceof \java\lang\Exception)) {
-                $e = $jcN68616;
+        } catch (\Throwable $jxN68645) {
+            $jcN68645 = \JR::caught($jxN68645);
+            if (($jcN68645 instanceof \java\lang\Exception)) {
+                $e = $jcN68645;
             $commonStrings = \org\allbinary\string\CommonStrings::getInstance_0();
             $this->logUtil->put_4($commonStrings->EXCEPTION, $this, $commonStrings->UPDATE, $e);
             } else {
-                throw $jxN68616;
+                throw $jxN68645;
             }
         }
     }

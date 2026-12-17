@@ -21,7 +21,7 @@ class AllBinaryGameLayer extends \org\allbinary\layer\AllBinaryLayer implements 
         $this->commonStrings = \org\allbinary\string\CommonStrings::getInstance_0();
         $this->basicSetColorUtil = \org\allbinary\graphics\color\BasicColorSetUtil::getInstance_0();
         $this->RED = \org\allbinary\graphics\color\BasicColorFactory::getInstance_0()->RED;
-        $this->paintable = $this->createPaintable_0();
+        $this->paintable = \org\allbinary\game\layer\AllBinaryGameLayer::createPaintable_0();
         $this->gameKeyEventList = (new \org\allbinary\util\BasicArrayListD())->jinit_BasicArrayListD_0();
         return $this;
     }

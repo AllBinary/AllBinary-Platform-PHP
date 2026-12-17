@@ -44,17 +44,17 @@ class PaymentHelper extends \admin\taghelpers\Table {
                 $this->logUtil->putF_3($success, $this, 'addPayment()');
             }
             return $success;
-        } catch (\Throwable $jxN89694) {
-            $jcN89694 = \JR::caught($jxN89694);
-            if (($jcN89694 instanceof \java\lang\Exception)) {
-                $e = $jcN89694;
+        } catch (\Throwable $jxN90710) {
+            $jcN90710 = \JR::caught($jxN90710);
+            if (($jcN90710 instanceof \java\lang\Exception)) {
+                $e = $jcN90710;
             $error = 'Failed to add Payment';
             if (\JV::contains_1(\org\allbinary\logic\communication\log\config\type\LogConfigTypes::$LOGGING, \org\allbinary\logic\communication\log\config\type\LogConfigTypeFactory::getInstance_0()->SQLTAGSERROR)) {
                 $this->logUtil->put_4($this->commonStrings->EXCEPTION, $this, 'addPayment()', $e);
             }
             return $error;
             } else {
-                throw $jxN89694;
+                throw $jxN90710;
             }
         }
     }
@@ -67,17 +67,17 @@ class PaymentHelper extends \admin\taghelpers\Table {
                 $this->logUtil->putF_3($success, $this, 'selectPayment()');
             }
             return $success;
-        } catch (\Throwable $jxN90331) {
-            $jcN90331 = \JR::caught($jxN90331);
-            if (($jcN90331 instanceof \java\lang\Exception)) {
-                $e = $jcN90331;
+        } catch (\Throwable $jxN91347) {
+            $jcN91347 = \JR::caught($jxN91347);
+            if (($jcN91347 instanceof \java\lang\Exception)) {
+                $e = $jcN91347;
             $error = 'Failed to select Payment';
             if (\JV::contains_1(\org\allbinary\logic\communication\log\config\type\LogConfigTypes::$LOGGING, \org\allbinary\logic\communication\log\config\type\LogConfigTypeFactory::getInstance_0()->SQLTAGSERROR)) {
                 $this->logUtil->put_4($this->commonStrings->EXCEPTION, $this, 'selectPayment()', $e);
             }
             return $error;
             } else {
-                throw $jxN90331;
+                throw $jxN91347;
             }
         }
     }
@@ -94,17 +94,17 @@ class PaymentHelper extends \admin\taghelpers\Table {
                 $this->logUtil->putF_3($success, $this, 'removePayment()');
             }
             return $success;
-        } catch (\Throwable $jxN90834) {
-            $jcN90834 = \JR::caught($jxN90834);
-            if (($jcN90834 instanceof \java\lang\Exception)) {
-                $e = $jcN90834;
+        } catch (\Throwable $jxN91850) {
+            $jcN91850 = \JR::caught($jxN91850);
+            if (($jcN91850 instanceof \java\lang\Exception)) {
+                $e = $jcN91850;
             $error = 'Failed to remove Payment';
             if (\JV::contains_1(\org\allbinary\logic\communication\log\config\type\LogConfigTypes::$LOGGING, \org\allbinary\logic\communication\log\config\type\LogConfigTypeFactory::getInstance_0()->SQLTAGSERROR)) {
                 $this->logUtil->put_4($this->commonStrings->EXCEPTION, $this, 'removePayment()', $e);
             }
             return $error;
             } else {
-                throw $jxN90834;
+                throw $jxN91850;
             }
         }
     }
@@ -116,17 +116,17 @@ class PaymentHelper extends \admin\taghelpers\Table {
                 $this->logUtil->putF_3($success, $this, $this->commonStrings->DROP);
             }
             return $success;
-        } catch (\Throwable $jxN91524) {
-            $jcN91524 = \JR::caught($jxN91524);
-            if (($jcN91524 instanceof \java\lang\Exception)) {
-                $e = $jcN91524;
+        } catch (\Throwable $jxN92540) {
+            $jcN92540 = \JR::caught($jxN92540);
+            if (($jcN92540 instanceof \java\lang\Exception)) {
+                $e = $jcN92540;
             $error = 'Failed to drop Admin table';
             if (\JV::contains_1(\org\allbinary\logic\communication\log\config\type\LogConfigTypes::$LOGGING, \org\allbinary\logic\communication\log\config\type\LogConfigTypeFactory::getInstance_0()->SQLTAGSERROR)) {
                 $this->logUtil->put_4($this->commonStrings->EXCEPTION, $this, $this->commonStrings->DROP, $e);
             }
             return $error;
             } else {
-                throw $jxN91524;
+                throw $jxN92540;
             }
         }
     }
@@ -138,17 +138,17 @@ class PaymentHelper extends \admin\taghelpers\Table {
                 $this->logUtil->putF_3($success, $this, 'create()');
             }
             return $success;
-        } catch (\Throwable $jxN92001) {
-            $jcN92001 = \JR::caught($jxN92001);
-            if (($jcN92001 instanceof \java\lang\Exception)) {
-                $e = $jcN92001;
+        } catch (\Throwable $jxN93017) {
+            $jcN93017 = \JR::caught($jxN93017);
+            if (($jcN93017 instanceof \java\lang\Exception)) {
+                $e = $jcN93017;
             $error = 'Failed to create user table';
             if (\JV::contains_1(\org\allbinary\logic\communication\log\config\type\LogConfigTypes::$LOGGING, \org\allbinary\logic\communication\log\config\type\LogConfigTypeFactory::getInstance_0()->SQLTAGSERROR)) {
                 $this->logUtil->put_4($this->commonStrings->EXCEPTION, $this, 'create()', $e);
             }
             return $error;
             } else {
-                throw $jxN92001;
+                throw $jxN93017;
             }
         }
     }
@@ -160,17 +160,17 @@ class PaymentHelper extends \admin\taghelpers\Table {
                 $this->logUtil->putF_3($success, $this, 'restore()');
             }
             return $result;
-        } catch (\Throwable $jxN92448) {
-            $jcN92448 = \JR::caught($jxN92448);
-            if (($jcN92448 instanceof \java\lang\Exception)) {
-                $e = $jcN92448;
+        } catch (\Throwable $jxN93464) {
+            $jcN93464 = \JR::caught($jxN93464);
+            if (($jcN93464 instanceof \java\lang\Exception)) {
+                $e = $jcN93464;
             $error = 'Failed to restore backup';
             if (\JV::contains_1(\org\allbinary\logic\communication\log\config\type\LogConfigTypes::$LOGGING, \org\allbinary\logic\communication\log\config\type\LogConfigTypeFactory::getInstance_0()->SQLTAGSERROR)) {
                 $this->logUtil->put_4($this->commonStrings->EXCEPTION, $this, 'restore()', $e);
             }
             return $error;
             } else {
-                throw $jxN92448;
+                throw $jxN93464;
             }
         }
     }
@@ -182,17 +182,17 @@ class PaymentHelper extends \admin\taghelpers\Table {
                 $this->logUtil->putF_3($success, $this, 'backup()');
             }
             return $result;
-        } catch (\Throwable $jxN92932) {
-            $jcN92932 = \JR::caught($jxN92932);
-            if (($jcN92932 instanceof \java\lang\Exception)) {
-                $e = $jcN92932;
+        } catch (\Throwable $jxN93948) {
+            $jcN93948 = \JR::caught($jxN93948);
+            if (($jcN93948 instanceof \java\lang\Exception)) {
+                $e = $jcN93948;
             $error = 'Failed to make backup';
             if (\JV::contains_1(\org\allbinary\logic\communication\log\config\type\LogConfigTypes::$LOGGING, \org\allbinary\logic\communication\log\config\type\LogConfigTypeFactory::getInstance_0()->SQLTAGSERROR)) {
                 $this->logUtil->put_4($this->commonStrings->EXCEPTION, $this, 'backup()', $e);
             }
             return $error;
             } else {
-                throw $jxN92932;
+                throw $jxN93948;
             }
         }
     }

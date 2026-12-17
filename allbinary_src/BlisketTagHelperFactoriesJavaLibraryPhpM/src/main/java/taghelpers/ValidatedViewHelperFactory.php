@@ -25,16 +25,16 @@ class ValidatedViewHelperFactory extends \admin\taghelpers\TagHelperFactory {
     public function getInstance_2($hashMap, $pageContext) {
         try {
             return (new \taghelpers\ValidationViewHelper())->jinit_ValidationViewHelper_2($hashMap, $pageContext);
-        } catch (\Throwable $jxN69084) {
-            $jcN69084 = \JR::caught($jxN69084);
-            if (($jcN69084 instanceof \java\lang\Exception)) {
-                $e = $jcN69084;
+        } catch (\Throwable $jxN69222) {
+            $jcN69222 = \JR::caught($jxN69222);
+            if (($jcN69222 instanceof \java\lang\Exception)) {
+                $e = $jcN69222;
             if (\JV::contains_1(\org\allbinary\logic\communication\log\config\type\LogConfigTypes::$LOGGING, \org\allbinary\logic\communication\log\config\type\LogConfigTypeFactory::getInstance_0()->TAGHELPERFACTORYERROR)) {
                 $this->logUtil->put_4($this->commonStrings->EXCEPTION, $this, $this->commonStrings->GET_INSTANCE, $e);
             }
             return null;
             } else {
-                throw $jxN69084;
+                throw $jxN69222;
             }
         }
     }

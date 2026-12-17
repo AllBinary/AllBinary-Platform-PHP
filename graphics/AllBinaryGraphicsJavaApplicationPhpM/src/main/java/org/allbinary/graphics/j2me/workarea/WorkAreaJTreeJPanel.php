@@ -166,13 +166,13 @@ class WorkAreaJTreeJPanel extends \javax\swing\JPanel {
             $this->updateTree_0();
             $this->expand_0();
             $this->repaint_0();
-        } catch (\Throwable $jxN77221) {
-            $jcN77221 = \JR::caught($jxN77221);
-            if (($jcN77221 instanceof \java\lang\Exception)) {
-                $e = $jcN77221;
+        } catch (\Throwable $jxN77263) {
+            $jcN77263 = \JR::caught($jxN77263);
+            if (($jcN77263 instanceof \java\lang\Exception)) {
+                $e = $jcN77263;
             $this->logUtil->put_4($this->commonStrings->EXCEPTION, $this, 'rotateJMenuItemMousePressed', $e);
             } else {
-                throw $jxN77221;
+                throw $jxN77263;
             }
         }
     }
@@ -205,13 +205,13 @@ class WorkAreaJTreeJPanel extends \javax\swing\JPanel {
                     }
                 }
             }
-        } catch (\Throwable $jxN77512) {
-            $jcN77512 = \JR::caught($jxN77512);
-            if (($jcN77512 instanceof \java\lang\Exception)) {
-                $e = $jcN77512;
+        } catch (\Throwable $jxN77554) {
+            $jcN77554 = \JR::caught($jxN77554);
+            if (($jcN77554 instanceof \java\lang\Exception)) {
+                $e = $jcN77554;
             $this->logUtil->put_4($this->commonStrings->EXCEPTION, $this, 'workAreaJTreeMousePressed', $e);
             } else {
-                throw $jxN77512;
+                throw $jxN77554;
             }
         }
     }
@@ -222,13 +222,13 @@ class WorkAreaJTreeJPanel extends \javax\swing\JPanel {
     public function copyJMenuItemMousePressed_1($evt) {
         try {
             $this->copy_0();
-        } catch (\Throwable $jxN78724) {
-            $jcN78724 = \JR::caught($jxN78724);
-            if (($jcN78724 instanceof \java\lang\Exception)) {
-                $e = $jcN78724;
+        } catch (\Throwable $jxN78766) {
+            $jcN78766 = \JR::caught($jxN78766);
+            if (($jcN78766 instanceof \java\lang\Exception)) {
+                $e = $jcN78766;
             $this->logUtil->put_4($this->commonStrings->EXCEPTION, $this, 'copyJMenuItemMousePressed', $e);
             } else {
-                throw $jxN78724;
+                throw $jxN78766;
             }
         }
     }
@@ -243,13 +243,13 @@ class WorkAreaJTreeJPanel extends \javax\swing\JPanel {
                 $this->expand_0();
                 $this->repaint_0();
             }
-        } catch (\Throwable $jxN78909) {
-            $jcN78909 = \JR::caught($jxN78909);
-            if (($jcN78909 instanceof \java\lang\Exception)) {
-                $e = $jcN78909;
+        } catch (\Throwable $jxN78951) {
+            $jcN78951 = \JR::caught($jxN78951);
+            if (($jcN78951 instanceof \java\lang\Exception)) {
+                $e = $jcN78951;
             $this->logUtil->put_4($this->commonStrings->EXCEPTION, $this, 'deleteJMenuItemMousePressed', $e);
             } else {
-                throw $jxN78909;
+                throw $jxN78951;
             }
         }
     }

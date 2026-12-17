@@ -38,14 +38,14 @@ class UserTag extends \admin\tags\TableTag {
                 return parent::doStartTag_0();
             }
             return static::$SKIP_BODY;
-        } catch (\Throwable $jxN67543) {
-            $jcN67543 = \JR::caught($jxN67543);
-            if (($jcN67543 instanceof \java\lang\Exception)) {
-                $e = $jcN67543;
+        } catch (\Throwable $jxN67562) {
+            $jcN67562 = \JR::caught($jxN67562);
+            if (($jcN67562 instanceof \java\lang\Exception)) {
+                $e = $jcN67562;
             \org\allbinary\logic\communication\http\request\AbResponseHandler::sendJspTagRedirect_2($this->pageContext, $e);
             return static::$SKIP_BODY;
             } else {
-                throw $jxN67543;
+                throw $jxN67562;
             }
         }
     }

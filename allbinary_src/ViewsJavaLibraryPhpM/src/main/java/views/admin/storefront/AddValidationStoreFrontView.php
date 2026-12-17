@@ -40,16 +40,16 @@ class AddValidationStoreFrontView extends \views\business\context\HttpContextVie
                 $valid = false;
             }
             return $valid;
-        } catch (\Throwable $jxN73175) {
-            $jcN73175 = \JR::caught($jxN73175);
-            if (($jcN73175 instanceof \java\lang\Exception)) {
-                $e = $jcN73175;
+        } catch (\Throwable $jxN74537) {
+            $jcN74537 = \JR::caught($jxN74537);
+            if (($jcN74537 instanceof \java\lang\Exception)) {
+                $e = $jcN74537;
             if (\JV::contains_1(\org\allbinary\logic\communication\log\config\type\LogConfigTypes::$LOGGING, \org\allbinary\logic\communication\log\config\type\LogConfigTypeFactory::getInstance_0()->VIEWERROR)) {
                 $this->logUtil->put_4('Failed to validate form', $this, $this->commonStrings->IS_VALID, $e);
             }
             return false;
             } else {
-                throw $jxN73175;
+                throw $jxN74537;
             }
         }
     }
@@ -73,16 +73,16 @@ class AddValidationStoreFrontView extends \views\business\context\HttpContextVie
                 $stringBuffer->append_1('Store name clashes with template name<br/>');
             }
             return $stringBuffer->toString_0();
-        } catch (\Throwable $jxN73969) {
-            $jcN73969 = \JR::caught($jxN73969);
-            if (($jcN73969 instanceof \java\lang\Exception)) {
-                $e = $jcN73969;
+        } catch (\Throwable $jxN75331) {
+            $jcN75331 = \JR::caught($jxN75331);
+            if (($jcN75331 instanceof \java\lang\Exception)) {
+                $e = $jcN75331;
             if (\JV::contains_1(\org\allbinary\logic\communication\log\config\type\LogConfigTypes::$LOGGING, \org\allbinary\logic\communication\log\config\type\LogConfigTypeFactory::getInstance_0()->VIEWERROR)) {
                 $this->logUtil->put_4('Failed to generate validation error info', $this, 'validationInfo()', $e);
             }
             return 'Error Validating Form';
             } else {
-                throw $jxN73969;
+                throw $jxN75331;
             }
         }
     }

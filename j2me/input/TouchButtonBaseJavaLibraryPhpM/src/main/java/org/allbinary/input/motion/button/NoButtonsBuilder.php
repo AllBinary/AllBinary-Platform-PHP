@@ -28,14 +28,14 @@ class NoButtonsBuilder extends \org\allbinary\input\motion\button\BaseTouchInput
             $this->logUtil->putF_3($this->commonStrings->START, $this, $this->commonStrings->CONSTRUCTOR);
             $list = \org\allbinary\util\BasicArrayListUtil::getInstance_0()->getImmutableInstance_0();
             return $list;
-        } catch (\Throwable $jxN67832) {
-            $jcN67832 = \JR::caught($jxN67832);
-            if (($jcN67832 instanceof \java\lang\Exception)) {
-                $e = $jcN67832;
+        } catch (\Throwable $jxN67850) {
+            $jcN67850 = \JR::caught($jxN67850);
+            if (($jcN67850 instanceof \java\lang\Exception)) {
+                $e = $jcN67850;
             $this->logUtil->put_4($this->commonStrings->EXCEPTION, $this, $this->commonStrings->GET_LIST, $e);
             return \org\allbinary\util\BasicArrayListUtil::getInstance_0()->getImmutableInstance_0();
             } else {
-                throw $jxN67832;
+                throw $jxN67850;
             }
         }
     }

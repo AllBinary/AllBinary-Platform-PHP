@@ -61,26 +61,26 @@ class PlayerComposite extends \java\lang\Object_ implements \javax\microedition\
     public function prefetch_0() {
         try {
             $this->player->prefetch_0();
-        } catch (\Throwable $jxN80623) {
-            $jcN80623 = \JR::caught($jxN80623);
-            if (($jcN80623 instanceof \java\lang\Exception)) {
-                $e = $jcN80623;
+        } catch (\Throwable $jxN80725) {
+            $jcN80725 = \JR::caught($jxN80725);
+            if (($jcN80725 instanceof \java\lang\Exception)) {
+                $e = $jcN80725;
             $this->logUtil->put_4($this->commonStrings->EXCEPTION, $this, 'prefetch', $e);
             } else {
-                throw $jxN80623;
+                throw $jxN80725;
             }
         }
     }
     public function realize_0() {
         try {
             $this->player->realize_0();
-        } catch (\Throwable $jxN80774) {
-            $jcN80774 = \JR::caught($jxN80774);
-            if (($jcN80774 instanceof \java\lang\Exception)) {
-                $e = $jcN80774;
+        } catch (\Throwable $jxN80876) {
+            $jcN80876 = \JR::caught($jxN80876);
+            if (($jcN80876 instanceof \java\lang\Exception)) {
+                $e = $jcN80876;
             $this->logUtil->put_4($this->commonStrings->EXCEPTION, $this, 'realize', $e);
             } else {
-                throw $jxN80774;
+                throw $jxN80876;
             }
         }
     }
@@ -93,14 +93,14 @@ class PlayerComposite extends \java\lang\Object_ implements \javax\microedition\
     public function setMediaTime_1($now) {
         try {
             return $this->player->setMediaTime_1($now);
-        } catch (\Throwable $jxN81051) {
-            $jcN81051 = \JR::caught($jxN81051);
-            if (($jcN81051 instanceof \java\lang\Exception)) {
-                $e = $jcN81051;
+        } catch (\Throwable $jxN81153) {
+            $jcN81153 = \JR::caught($jxN81153);
+            if (($jcN81153 instanceof \java\lang\Exception)) {
+                $e = $jcN81153;
             $this->logUtil->put_4($this->commonStrings->EXCEPTION, $this, 'setMediaTime', $e);
             return -1;
             } else {
-                throw $jxN81051;
+                throw $jxN81153;
             }
         }
     }
@@ -109,26 +109,26 @@ class PlayerComposite extends \java\lang\Object_ implements \javax\microedition\
             if ($this->timeElapsedHelper->isTime_1($this->gameTickTimeDelayHelper->startTime)) {
                 $this->player->start_0();
             }
-        } catch (\Throwable $jxN81297) {
-            $jcN81297 = \JR::caught($jxN81297);
-            if (($jcN81297 instanceof \java\lang\Exception)) {
-                $e = $jcN81297;
+        } catch (\Throwable $jxN81399) {
+            $jcN81399 = \JR::caught($jxN81399);
+            if (($jcN81399 instanceof \java\lang\Exception)) {
+                $e = $jcN81399;
             $this->logUtil->put_4($this->commonStrings->EXCEPTION, $this, $this->commonStrings->START_METHOD_NAME, $e);
             } else {
-                throw $jxN81297;
+                throw $jxN81399;
             }
         }
     }
     public function stop_0() {
         try {
             $this->player->stop_0();
-        } catch (\Throwable $jxN81519) {
-            $jcN81519 = \JR::caught($jxN81519);
-            if (($jcN81519 instanceof \java\lang\Exception)) {
-                $e = $jcN81519;
+        } catch (\Throwable $jxN81621) {
+            $jcN81621 = \JR::caught($jxN81621);
+            if (($jcN81621 instanceof \java\lang\Exception)) {
+                $e = $jcN81621;
             $this->logUtil->put_4($this->commonStrings->EXCEPTION, $this, 'stop', $e);
             } else {
-                throw $jxN81519;
+                throw $jxN81621;
             }
         }
     }

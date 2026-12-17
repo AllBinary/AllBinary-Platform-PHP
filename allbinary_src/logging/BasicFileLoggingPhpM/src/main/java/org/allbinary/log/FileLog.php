@@ -50,14 +50,14 @@ class FileLog extends \java\lang\Object_ {
             }
             $canWrite = self::$logFile->canWrite_0();
             return $canWrite;
-        } catch (\Throwable $jxN68468) {
-            $jcN68468 = \JR::caught($jxN68468);
-            if (($jcN68468 instanceof \java\lang\Exception)) {
-                $e = $jcN68468;
+        } catch (\Throwable $jxN68490) {
+            $jcN68490 = \JR::caught($jxN68490);
+            if (($jcN68490 instanceof \java\lang\Exception)) {
+                $e = $jcN68490;
             \java\lang\System::$out->println_1(('Error Creating Log: ' . \JR::str($e)));
             return false;
             } else {
-                throw $jxN68468;
+                throw $jxN68490;
             }
         }
     }
@@ -83,14 +83,14 @@ class FileLog extends \java\lang\Object_ {
             $tmpIn->close_0();
             self::$logFile->delete_0();
             return true;
-        } catch (\Throwable $jxN69011) {
-            $jcN69011 = \JR::caught($jxN69011);
-            if (($jcN69011 instanceof \java\lang\Exception)) {
-                $e = $jcN69011;
+        } catch (\Throwable $jxN69033) {
+            $jcN69033 = \JR::caught($jxN69033);
+            if (($jcN69033 instanceof \java\lang\Exception)) {
+                $e = $jcN69033;
             \java\lang\System::$out->println_1(('Error Creating Backup: ' . \JR::str($e)));
             return false;
             } else {
-                throw $jxN69011;
+                throw $jxN69033;
             }
         }
     }
@@ -126,13 +126,13 @@ class FileLog extends \java\lang\Object_ {
             self::$fileOut->newLine_0();
             self::$fileOut->flush_0();
             return \JR::newString((\JR::s(self::$ORG_ALLBINARY) . \JR::s($message)));
-        } catch (\Throwable $jxN70118) {
-            $jcN70118 = \JR::caught($jxN70118);
-            if (($jcN70118 instanceof \java\lang\Exception)) {
-                $e = $jcN70118;
+        } catch (\Throwable $jxN70140) {
+            $jcN70140 = \JR::caught($jxN70140);
+            if (($jcN70140 instanceof \java\lang\Exception)) {
+                $e = $jcN70140;
             return \JR::newString(('Error: ' . \JR::str($e)));
             } else {
-                throw $jxN70118;
+                throw $jxN70140;
             }
         }
     }
@@ -164,13 +164,13 @@ class FileLog extends \java\lang\Object_ {
             self::$fileOut->newLine_0();
             self::$fileOut->flush_0();
             return \JR::newString((\JR::s(self::$ORG_ALLBINARY) . \JR::s($message)));
-        } catch (\Throwable $jxN71295) {
-            $jcN71295 = \JR::caught($jxN71295);
-            if (($jcN71295 instanceof \java\lang\Exception)) {
-                $e = $jcN71295;
+        } catch (\Throwable $jxN71317) {
+            $jcN71317 = \JR::caught($jxN71317);
+            if (($jcN71317 instanceof \java\lang\Exception)) {
+                $e = $jcN71317;
             return \JR::newString(('Error: ' . \JR::str($e)));
             } else {
-                throw $jxN71295;
+                throw $jxN71317;
             }
         }
     }

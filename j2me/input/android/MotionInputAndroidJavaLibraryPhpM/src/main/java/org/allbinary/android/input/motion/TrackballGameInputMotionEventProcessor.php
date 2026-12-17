@@ -45,13 +45,13 @@ class TrackballGameInputMotionEventProcessor extends \org\allbinary\android\inpu
             } else if (($y > 0.0)) {
                 $this->listener->onCompleteMotionGestureInputEvent_1(\org\allbinary\input\motion\trackball\action\DownTrackballInputToGameKeyEventAction::getInstance_0());
             }
-        } catch (\Throwable $jxN68674) {
-            $jcN68674 = \JR::caught($jxN68674);
-            if (($jcN68674 instanceof \java\lang\Exception)) {
-                $e = $jcN68674;
+        } catch (\Throwable $jxN68710) {
+            $jcN68710 = \JR::caught($jxN68710);
+            if (($jcN68710 instanceof \java\lang\Exception)) {
+                $e = $jcN68710;
             $this->logUtil->put_4($this->commonStrings->EXCEPTION, $this, $this->commonStrings->PROCESS, $e);
             } else {
-                throw $jxN68674;
+                throw $jxN68710;
             }
         }
     }

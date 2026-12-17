@@ -46,15 +46,15 @@ class CanvasJPanel extends \javax\swing\JPanel implements \java\awt\event\MouseL
             $this->initMyComponents_0();
             $this->setSize_1($dimension);
             $this->setCanvasSize_2($x, $y);
-        } catch (\Throwable $jxN79475) {
-            $jcN79475 = \JR::caught($jxN79475);
-            if (($jcN79475 instanceof \java\lang\Exception)) {
-                $e = $jcN79475;
+        } catch (\Throwable $jxN80869) {
+            $jcN80869 = \JR::caught($jxN80869);
+            if (($jcN80869 instanceof \java\lang\Exception)) {
+                $e = $jcN80869;
             if (\org\allbinary\log\LOGGING::contains_1(\org\allbinary\log\LOGGING::$GRAPHICSCREATION)) {
                 $this->guiLog->put_4('Constructor Error', $this, 'contructor', $e);
             }
             } else {
-                throw $jxN79475;
+                throw $jxN80869;
             }
         }
         return $this;
@@ -82,15 +82,15 @@ class CanvasJPanel extends \javax\swing\JPanel implements \java\awt\event\MouseL
             $this->workAreaJTreeJPanel->updateTree_0();
             $this->workAreaJTreeJPanel->expand_0();
             $this->workAreaJTreeJPanel->repaint_0();
-        } catch (\Throwable $jxN79863) {
-            $jcN79863 = \JR::caught($jxN79863);
-            if (($jcN79863 instanceof \java\lang\Exception)) {
-                $e = $jcN79863;
+        } catch (\Throwable $jxN81257) {
+            $jcN81257 = \JR::caught($jxN81257);
+            if (($jcN81257 instanceof \java\lang\Exception)) {
+                $e = $jcN81257;
             if (\org\allbinary\log\LOGGING::contains_1(\org\allbinary\log\LOGGING::$GRAPHICSCREATION)) {
                 $this->guiLog->put_4('Constructor Error', $this, 'contructor', $e);
             }
             } else {
-                throw $jxN79863;
+                throw $jxN81257;
             }
         }
         return $this;
@@ -147,12 +147,12 @@ class CanvasJPanel extends \javax\swing\JPanel implements \java\awt\event\MouseL
             }
             $this->grid->grid = \org\allbinary\graphics\PointFactory::getInstance_0()->createXY_2($xSize, $ySize);
             $this->grid->isChanged = true;
-        } catch (\Throwable $jxN81883) {
-            $jcN81883 = \JR::caught($jxN81883);
-            if (($jcN81883 instanceof \java\lang\Exception)) {
-                $e = $jcN81883;
+        } catch (\Throwable $jxN83277) {
+            $jcN83277 = \JR::caught($jxN83277);
+            if (($jcN83277 instanceof \java\lang\Exception)) {
+                $e = $jcN83277;
             } else {
-                throw $jxN81883;
+                throw $jxN83277;
             }
         }
     }
@@ -246,12 +246,12 @@ class CanvasJPanel extends \javax\swing\JPanel implements \java\awt\event\MouseL
             if (($this->getSelectedTool_0() === null)) {
                 throw \JR::t((new \org\allbinary\graphics\j2me\GraphicsException())->jinit_GraphicsException_3('No Tool Selected', $this, 'setSelectedTool'));
             }
-        } catch (\Throwable $jxN85259) {
-            $jcN85259 = \JR::caught($jxN85259);
-            if (($jcN85259 instanceof \java\lang\Exception)) {
-                $e = $jcN85259;
+        } catch (\Throwable $jxN86653) {
+            $jcN86653 = \JR::caught($jxN86653);
+            if (($jcN86653 instanceof \java\lang\Exception)) {
+                $e = $jcN86653;
             } else {
-                throw $jxN85259;
+                throw $jxN86653;
             }
         }
     }
@@ -332,12 +332,12 @@ class CanvasJPanel extends \javax\swing\JPanel implements \java\awt\event\MouseL
                 $graphics->drawString_3(\JN::toString_0(\JR::box('Double', $this->getAngle_0())), \JR::arith('MINUS', $this->getWidth_0(), 75), \JR::arith('MINUS', $this->getHeight_0(), 15));
                 $this->grid->isChanged = false;
             }
-        } catch (\Throwable $jxN87817) {
-            $jcN87817 = \JR::caught($jxN87817);
-            if (($jcN87817 instanceof \java\lang\Exception)) {
-                $e = $jcN87817;
+        } catch (\Throwable $jxN89211) {
+            $jcN89211 = \JR::caught($jxN89211);
+            if (($jcN89211 instanceof \java\lang\Exception)) {
+                $e = $jcN89211;
             } else {
-                throw $jxN87817;
+                throw $jxN89211;
             }
         }
     }
@@ -447,14 +447,14 @@ class CanvasJPanel extends \javax\swing\JPanel implements \java\awt\event\MouseL
                     }
                 }
             }
-        } catch (\Throwable $jxN90960) {
-            $jcN90960 = \JR::caught($jxN90960);
-            if (($jcN90960 instanceof \java\lang\Exception)) {
-                $e = $jcN90960;
+        } catch (\Throwable $jxN92354) {
+            $jcN92354 = \JR::caught($jxN92354);
+            if (($jcN92354 instanceof \java\lang\Exception)) {
+                $e = $jcN92354;
             $commonStrings = \org\allbinary\string\CommonStrings::getInstance_0();
             $this->logUtil->put_4($commonStrings->EXCEPTION, $this, $this->gameInputStrings->KEY_PRESSED, $e);
             } else {
-                throw $jxN90960;
+                throw $jxN92354;
             }
         }
         if ((($this->getSelectedTool_0() !== null) && $this->getSelectedTool_0()->isActive_0())) {

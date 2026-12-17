@@ -33,16 +33,16 @@ class EditValidationStoreFrontView extends \views\admin\storefront\StoreFrontCom
             }
             $this->newStoreFrontInterface = \org\allbinary\business\context\modules\storefront\StoreFrontFactory::getInstance_1($this->newStoreFrontInterface->getName_0());
             return $valid;
-        } catch (\Throwable $jxN71242) {
-            $jcN71242 = \JR::caught($jxN71242);
-            if (($jcN71242 instanceof \java\lang\Exception)) {
-                $e = $jcN71242;
+        } catch (\Throwable $jxN72418) {
+            $jcN72418 = \JR::caught($jxN72418);
+            if (($jcN72418 instanceof \java\lang\Exception)) {
+                $e = $jcN72418;
             if (\JV::contains_1(\org\allbinary\logic\communication\log\config\type\LogConfigTypes::$LOGGING, \org\allbinary\logic\communication\log\config\type\LogConfigTypeFactory::getInstance_0()->VIEWERROR)) {
                 $this->logUtil->put_4('Failed to validate form', $this, $this->commonStrings->IS_VALID, $e);
             }
             return false;
             } else {
-                throw $jxN71242;
+                throw $jxN72418;
             }
         }
     }
@@ -56,16 +56,16 @@ class EditValidationStoreFrontView extends \views\admin\storefront\StoreFrontCom
                 $stringBuffer->append_1((\JR::str($this->newStoreFrontInterface) . ' does not exist.<br>'));
             }
             return 'Unkown Error';
-        } catch (\Throwable $jxN71744) {
-            $jcN71744 = \JR::caught($jxN71744);
-            if (($jcN71744 instanceof \java\lang\Exception)) {
-                $e = $jcN71744;
+        } catch (\Throwable $jxN72920) {
+            $jcN72920 = \JR::caught($jxN72920);
+            if (($jcN72920 instanceof \java\lang\Exception)) {
+                $e = $jcN72920;
             if (\JV::contains_1(\org\allbinary\logic\communication\log\config\type\LogConfigTypes::$LOGGING, \org\allbinary\logic\communication\log\config\type\LogConfigTypeFactory::getInstance_0()->VIEWERROR)) {
                 $this->logUtil->put_4('Failed to generate validation error info', $this, 'validationInfo()', $e);
             }
             return 'Error Validating Form';
             } else {
-                throw $jxN71744;
+                throw $jxN72920;
             }
         }
     }

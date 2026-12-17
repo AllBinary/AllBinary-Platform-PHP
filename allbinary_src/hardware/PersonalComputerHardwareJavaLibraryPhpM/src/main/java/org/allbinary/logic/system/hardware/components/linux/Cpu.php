@@ -38,16 +38,16 @@ class Cpu extends \java\lang\Object_ implements \org\allbinary\logic\system\hard
         $lineNumberReader = null;
         try {
             $this->init_2($lineNumberReader, $filePath);
-        } catch (\Throwable $jxN89123) {
-            $jcN89123 = \JR::caught($jxN89123);
-            if (($jcN89123 instanceof \java\lang\Exception)) {
-                $e = $jcN89123;
+        } catch (\Throwable $jxN89173) {
+            $jcN89173 = \JR::caught($jxN89173);
+            if (($jcN89173 instanceof \java\lang\Exception)) {
+                $e = $jcN89173;
             if (\JV::contains_1(\org\allbinary\logic\communication\log\config\type\LogConfigTypes::$LOGGING, \org\allbinary\logic\communication\log\config\type\LogConfigTypeFactory::getInstance_0()->OS)) {
                 $this->logUtil->put_4((new \org\allbinary\logic\string\StringMaker())->jinit_StringMaker_0()->append_1('Cpu Data: ')->append_1($this->toString_0())->toString_0(), $this, $this->commonStrings->CONSTRUCTOR, $e);
             }
             throw \JR::t($e);
             } else {
-                throw $jxN89123;
+                throw $jxN89173;
             }
         }
     }

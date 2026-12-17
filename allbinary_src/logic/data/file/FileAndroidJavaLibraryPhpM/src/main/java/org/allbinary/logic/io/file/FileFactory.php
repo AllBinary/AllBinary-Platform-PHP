@@ -31,13 +31,13 @@ class FileFactory extends \java\lang\Object_ {
         try {
             $this->context->openFileInput_1($path);
             return true;
-        } catch (\Throwable $jxN68149) {
-            $jcN68149 = \JR::caught($jxN68149);
-            if (($jcN68149 instanceof \java\io\FileNotFoundException)) {
-                $e = $jcN68149;
+        } catch (\Throwable $jxN69569) {
+            $jcN69569 = \JR::caught($jxN69569);
+            if (($jcN69569 instanceof \java\io\FileNotFoundException)) {
+                $e = $jcN69569;
             return false;
             } else {
-                throw $jxN68149;
+                throw $jxN69569;
             }
         }
     }

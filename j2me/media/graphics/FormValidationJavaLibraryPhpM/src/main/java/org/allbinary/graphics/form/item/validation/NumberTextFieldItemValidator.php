@@ -41,13 +41,13 @@ class NumberTextFieldItemValidator extends \org\allbinary\logic\control\validate
         if ((($textLength > 0) && ($textLength < $this->maxChars))) {
             try {
                 \java\lang\Integer::parseInt_1($this->textFieldItem->getString_0());
-            } catch (\Throwable $jxN74017) {
-                $jcN74017 = \JR::caught($jxN74017);
-                if (($jcN74017 instanceof \java\lang\NumberFormatException)) {
-                    $e = $jcN74017;
+            } catch (\Throwable $jxN74082) {
+                $jcN74082 = \JR::caught($jxN74082);
+                if (($jcN74082 instanceof \java\lang\NumberFormatException)) {
+                    $e = $jcN74082;
                 $result = \org\allbinary\logic\java\bool\BooleanFactory::getInstance_0()->FALSE;
                 } else {
-                    throw $jxN74017;
+                    throw $jxN74082;
                 }
             }
         } else {
@@ -77,14 +77,14 @@ class NumberTextFieldItemValidator extends \org\allbinary\logic\control\validate
                     $stringMaker->delete_2(0, $stringMaker->length_0());
                     $list->add_1($stringMaker->append_1($name)->append_1(' is to large')->toString_0());
                 }
-            } catch (\Throwable $jxN74932) {
-                $jcN74932 = \JR::caught($jxN74932);
-                if (($jcN74932 instanceof \java\lang\NumberFormatException)) {
-                    $e = $jcN74932;
+            } catch (\Throwable $jxN74997) {
+                $jcN74997 = \JR::caught($jxN74997);
+                if (($jcN74997 instanceof \java\lang\NumberFormatException)) {
+                    $e = $jcN74997;
                 $stringMaker->delete_2(0, $stringMaker->length_0());
                 $list->add_1($stringMaker->append_1($name)->append_1(' is not a number')->toString_0());
                 } else {
-                    throw $jxN74932;
+                    throw $jxN74997;
                 }
             }
         } else {

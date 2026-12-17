@@ -36,14 +36,14 @@ class InputAutomationModuleOSGIServiceVisitor extends \java\lang\Object_ impleme
                 \org\allbinary\input\automation\InputAutomationJFrame::getInstance_0()->onAdd_1(\org\allbinary\input\automation\configuration\InputAutomationConfigurationUtil::getChangeEvent_1($inputAutomationModuleInterfaceArray[$index]));
             }
             return true;
-        } catch (\Throwable $jxN68714) {
-            $jcN68714 = \JR::caught($jxN68714);
-            if (($jcN68714 instanceof \java\lang\Exception)) {
-                $e = $jcN68714;
+        } catch (\Throwable $jxN68748) {
+            $jcN68748 = \JR::caught($jxN68748);
+            if (($jcN68748 instanceof \java\lang\Exception)) {
+                $e = $jcN68748;
             $this->logUtil->put_4($this->commonStrings->EXCEPTION, $this, 'visit', $e);
             return false;
             } else {
-                throw $jxN68714;
+                throw $jxN68748;
             }
         }
     }

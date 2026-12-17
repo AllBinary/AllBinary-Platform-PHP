@@ -45,15 +45,15 @@ class PaymentEntity extends \org\allbinary\logic\communication\sql\AbSqlBean imp
             if (\JV::contains_1(\org\allbinary\logic\communication\log\config\type\LogConfigTypes::$LOGGING, \org\allbinary\logic\communication\log\config\type\LogConfigTypeFactory::getInstance_0()->SQLLOGGING)) {
                 $this->logUtil->putF_3($this->commonStrings->SUCCESS, $this, 'setDefault');
             }
-        } catch (\Throwable $jxN75784) {
-            $jcN75784 = \JR::caught($jxN75784);
-            if (($jcN75784 instanceof \java\lang\Exception)) {
-                $e = $jcN75784;
+        } catch (\Throwable $jxN75978) {
+            $jcN75978 = \JR::caught($jxN75978);
+            if (($jcN75978 instanceof \java\lang\Exception)) {
+                $e = $jcN75978;
             if (\JV::contains_1(\org\allbinary\logic\communication\log\config\type\LogConfigTypes::$LOGGING, \org\allbinary\logic\communication\log\config\type\LogConfigTypeFactory::getInstance_0()->SQLLOGGING)) {
                 $this->logUtil->put_4($this->commonStrings->FAILURE, $this, 'setDefault', $e);
             }
             } else {
-                throw $jxN75784;
+                throw $jxN75978;
             }
         }
     }
@@ -73,16 +73,16 @@ class PaymentEntity extends \org\allbinary\logic\communication\sql\AbSqlBean imp
                 }
             }
             return $paymentVector;
-        } catch (\Throwable $jxN76674) {
-            $jcN76674 = \JR::caught($jxN76674);
-            if (($jcN76674 instanceof \java\lang\Exception)) {
-                $e = $jcN76674;
+        } catch (\Throwable $jxN76868) {
+            $jcN76868 = \JR::caught($jxN76868);
+            if (($jcN76868 instanceof \java\lang\Exception)) {
+                $e = $jcN76868;
             if (\JV::contains_1(\org\allbinary\logic\communication\log\config\type\LogConfigTypes::$LOGGING, \org\allbinary\logic\communication\log\config\type\LogConfigTypeFactory::getInstance_0()->SQLLOGGING)) {
                 $this->logUtil->put_4($this->commonStrings->FAILURE, $this, $this->commonStrings->GET, $e);
             }
             return null;
             } else {
-                throw $jxN76674;
+                throw $jxN76868;
             }
         }
     }
@@ -102,16 +102,16 @@ class PaymentEntity extends \org\allbinary\logic\communication\sql\AbSqlBean imp
             } else {
                 return null;
             }
-        } catch (\Throwable $jxN77403) {
-            $jcN77403 = \JR::caught($jxN77403);
-            if (($jcN77403 instanceof \java\lang\Exception)) {
-                $e = $jcN77403;
+        } catch (\Throwable $jxN77597) {
+            $jcN77597 = \JR::caught($jxN77597);
+            if (($jcN77597 instanceof \java\lang\Exception)) {
+                $e = $jcN77597;
             if (\JV::contains_1(\org\allbinary\logic\communication\log\config\type\LogConfigTypes::$LOGGING, \org\allbinary\logic\communication\log\config\type\LogConfigTypeFactory::getInstance_0()->SQLLOGGING)) {
                 $this->logUtil->put_4($this->commonStrings->FAILURE, $this, 'getDefault', $e);
             }
             return null;
             } else {
-                throw $jxN77403;
+                throw $jxN77597;
             }
         }
     }
@@ -124,15 +124,15 @@ class PaymentEntity extends \org\allbinary\logic\communication\sql\AbSqlBean imp
             if (\JV::contains_1(\org\allbinary\logic\communication\log\config\type\LogConfigTypes::$LOGGING, \org\allbinary\logic\communication\log\config\type\LogConfigTypeFactory::getInstance_0()->SQLLOGGING)) {
                 $this->logUtil->putF_3($this->commonStrings->SUCCESS, $this, 'remove');
             }
-        } catch (\Throwable $jxN78113) {
-            $jcN78113 = \JR::caught($jxN78113);
-            if (($jcN78113 instanceof \java\lang\Exception)) {
-                $e = $jcN78113;
+        } catch (\Throwable $jxN78307) {
+            $jcN78307 = \JR::caught($jxN78307);
+            if (($jcN78307 instanceof \java\lang\Exception)) {
+                $e = $jcN78307;
             if (\JV::contains_1(\org\allbinary\logic\communication\log\config\type\LogConfigTypes::$LOGGING, \org\allbinary\logic\communication\log\config\type\LogConfigTypeFactory::getInstance_0()->SQLLOGGING)) {
                 $this->logUtil->put_4($this->commonStrings->FAILURE, $this, 'remove', $e);
             }
             } else {
-                throw $jxN78113;
+                throw $jxN78307;
             }
         }
     }
@@ -155,15 +155,15 @@ class PaymentEntity extends \org\allbinary\logic\communication\sql\AbSqlBean imp
             if (\JV::contains_1(\org\allbinary\logic\communication\log\config\type\LogConfigTypes::$LOGGING, \org\allbinary\logic\communication\log\config\type\LogConfigTypeFactory::getInstance_0()->SQLLOGGING)) {
                 $this->logUtil->putF_3($this->commonStrings->SUCCESS, $this, 'add');
             }
-        } catch (\Throwable $jxN78645) {
-            $jcN78645 = \JR::caught($jxN78645);
-            if (($jcN78645 instanceof \java\lang\Exception)) {
-                $e = $jcN78645;
+        } catch (\Throwable $jxN78839) {
+            $jcN78839 = \JR::caught($jxN78839);
+            if (($jcN78839 instanceof \java\lang\Exception)) {
+                $e = $jcN78839;
             if (\JV::contains_1(\org\allbinary\logic\communication\log\config\type\LogConfigTypes::$LOGGING, \org\allbinary\logic\communication\log\config\type\LogConfigTypeFactory::getInstance_0()->SQLLOGGING)) {
                 $this->logUtil->put_4($this->commonStrings->FAILURE, $this, 'add', $e);
             }
             } else {
-                throw $jxN78645;
+                throw $jxN78839;
             }
         }
     }

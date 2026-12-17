@@ -25,16 +25,16 @@ class OrderItemsRequestHelperFactory extends \admin\taghelpers\TagHelperFactory 
     public function getInstance_2($hashMap, $pageContext) {
         try {
             return (new \admin\taghelpers\OrderItemsRequestHelper())->jinit_OrderItemsRequestHelper_2($hashMap, $pageContext);
-        } catch (\Throwable $jxN68477) {
-            $jcN68477 = \JR::caught($jxN68477);
-            if (($jcN68477 instanceof \java\lang\Exception)) {
-                $e = $jcN68477;
+        } catch (\Throwable $jxN68502) {
+            $jcN68502 = \JR::caught($jxN68502);
+            if (($jcN68502 instanceof \java\lang\Exception)) {
+                $e = $jcN68502;
             if (\JV::contains_1(\org\allbinary\logic\communication\log\config\type\LogConfigTypes::$LOGGING, \org\allbinary\logic\communication\log\config\type\LogConfigTypeFactory::getInstance_0()->TAGHELPERFACTORYERROR)) {
                 $this->logUtil->put_4($this->commonStrings->EXCEPTION, $this, $this->commonStrings->GET_INSTANCE, $e);
             }
             return null;
             } else {
-                throw $jxN68477;
+                throw $jxN68502;
             }
         }
     }

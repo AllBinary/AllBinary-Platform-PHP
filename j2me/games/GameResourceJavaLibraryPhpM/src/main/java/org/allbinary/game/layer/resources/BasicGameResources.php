@@ -36,14 +36,14 @@ class BasicGameResources extends \java\lang\Object_ {
             } else {
                 throw \JR::t((new \java\lang\Exception())->jinit_Exception_1((new \org\allbinary\logic\string\StringMaker())->jinit_StringMaker_0()->append_1('Invalid Value: ')->appendint_1($scale)->toString_0()));
             }
-        } catch (\Throwable $jxN68065) {
-            $jcN68065 = \JR::caught($jxN68065);
-            if (($jcN68065 instanceof \java\lang\Exception)) {
-                $e = $jcN68065;
+        } catch (\Throwable $jxN68084) {
+            $jcN68084 = \JR::caught($jxN68084);
+            if (($jcN68084 instanceof \java\lang\Exception)) {
+                $e = $jcN68084;
             $commonStrings = \org\allbinary\string\CommonStrings::getInstance_0();
             $this->logUtil->put_4($commonStrings->EXCEPTION, $this, $commonStrings->INIT, $e);
             } else {
-                throw $jxN68065;
+                throw $jxN68084;
             }
         }
     }

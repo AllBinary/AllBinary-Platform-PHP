@@ -38,14 +38,14 @@ class UpgradeDowngradeTouchButtonsBuilder extends \org\allbinary\input\motion\bu
                 $list->add_1($DOWN);
             }
             return $list;
-        } catch (\Throwable $jxN69356) {
-            $jcN69356 = \JR::caught($jxN69356);
-            if (($jcN69356 instanceof \java\lang\Exception)) {
-                $e = $jcN69356;
+        } catch (\Throwable $jxN69427) {
+            $jcN69427 = \JR::caught($jxN69427);
+            if (($jcN69427 instanceof \java\lang\Exception)) {
+                $e = $jcN69427;
             $this->logUtil->put_4($this->commonStrings->EXCEPTION, $this, $this->commonStrings->CONSTRUCTOR, $e);
             return \org\allbinary\util\BasicArrayListUtil::getInstance_0()->getImmutableInstance_0();
             } else {
-                throw $jxN69356;
+                throw $jxN69427;
             }
         }
     }

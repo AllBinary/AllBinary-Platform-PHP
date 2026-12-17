@@ -146,13 +146,13 @@ class GenericModuleConfigurationJPanel extends \javax\swing\JPanel implements \o
                 $this->screenCaptureJRadioButton->setSelected_1(false);
                 $this->getGenericProfiles_0()->save_0();
             }
-        } catch (\Throwable $jxN77201) {
-            $jcN77201 = \JR::caught($jxN77201);
-            if (($jcN77201 instanceof \java\lang\Exception)) {
-                $e = $jcN77201;
+        } catch (\Throwable $jxN77348) {
+            $jcN77348 = \JR::caught($jxN77348);
+            if (($jcN77348 instanceof \java\lang\Exception)) {
+                $e = $jcN77348;
             $this->logUtil->put_4($this->commonStrings->EXCEPTION, $this, 'savedCaptureJRadioButtonActionPerformed', $e);
             } else {
-                throw $jxN77201;
+                throw $jxN77348;
             }
         }
     }
@@ -165,13 +165,13 @@ class GenericModuleConfigurationJPanel extends \javax\swing\JPanel implements \o
                 $this->savedCaptureJRadioButton->setSelected_1(false);
                 $this->getGenericProfiles_0()->save_0();
             }
-        } catch (\Throwable $jxN77575) {
-            $jcN77575 = \JR::caught($jxN77575);
-            if (($jcN77575 instanceof \java\lang\Exception)) {
-                $e = $jcN77575;
+        } catch (\Throwable $jxN77722) {
+            $jcN77722 = \JR::caught($jxN77722);
+            if (($jcN77722 instanceof \java\lang\Exception)) {
+                $e = $jcN77722;
             $this->logUtil->put_4($this->commonStrings->EXCEPTION, $this, 'screenCaptureJRadioButtonActionPerformed', $e);
             } else {
-                throw $jxN77575;
+                throw $jxN77722;
             }
         }
     }
@@ -183,13 +183,13 @@ class GenericModuleConfigurationJPanel extends \javax\swing\JPanel implements \o
                 $this->getSelectedGenericProfile_0()->remove_1(\org\allbinary\input\automation\module\generic\configuration\profile\GenericProfileDataWorkerType::$MOTION);
             }
             $this->getGenericProfiles_0()->save_0();
-        } catch (\Throwable $jxN77949) {
-            $jcN77949 = \JR::caught($jxN77949);
-            if (($jcN77949 instanceof \java\lang\Exception)) {
-                $e = $jcN77949;
+        } catch (\Throwable $jxN78096) {
+            $jcN78096 = \JR::caught($jxN78096);
+            if (($jcN78096 instanceof \java\lang\Exception)) {
+                $e = $jcN78096;
             $this->logUtil->put_4($this->commonStrings->EXCEPTION, $this, 'captureComparisonJCheckBoxActionPerformed', $e);
             } else {
-                throw $jxN77949;
+                throw $jxN78096;
             }
         }
     }
@@ -201,13 +201,13 @@ class GenericModuleConfigurationJPanel extends \javax\swing\JPanel implements \o
                 $this->getSelectedGenericProfile_0()->remove_1(\org\allbinary\input\automation\module\generic\configuration\profile\GenericProfileDataWorkerType::$COMPARISON);
             }
             $this->getGenericProfiles_0()->save_0();
-        } catch (\Throwable $jxN78263) {
-            $jcN78263 = \JR::caught($jxN78263);
-            if (($jcN78263 instanceof \java\lang\Exception)) {
-                $e = $jcN78263;
+        } catch (\Throwable $jxN78410) {
+            $jcN78410 = \JR::caught($jxN78410);
+            if (($jcN78410 instanceof \java\lang\Exception)) {
+                $e = $jcN78410;
             $this->logUtil->put_4($this->commonStrings->EXCEPTION, $this, 'captureComparisonJCheckBoxActionPerformed', $e);
             } else {
-                throw $jxN78263;
+                throw $jxN78410;
             }
         }
     }
@@ -290,13 +290,13 @@ class GenericModuleConfigurationJPanel extends \javax\swing\JPanel implements \o
         try {
             $profileNameString = $this->genericProfilesJList->getSelectedValue_0();
             $this->updateProfileUI_1($profileNameString);
-        } catch (\Throwable $jxN81192) {
-            $jcN81192 = \JR::caught($jxN81192);
-            if (($jcN81192 instanceof \java\lang\Exception)) {
-                $e = $jcN81192;
+        } catch (\Throwable $jxN81339) {
+            $jcN81339 = \JR::caught($jxN81339);
+            if (($jcN81339 instanceof \java\lang\Exception)) {
+                $e = $jcN81339;
             $this->logUtil->put_4($this->commonStrings->EXCEPTION, $this, 'genericProfilesJListValueChanged', $e);
             } else {
-                throw $jxN81192;
+                throw $jxN81339;
             }
         }
     }
@@ -309,13 +309,13 @@ class GenericModuleConfigurationJPanel extends \javax\swing\JPanel implements \o
                 $this->getGenericProfiles_0()->remove_1($nextSelectedValueString);
             }
             $this->selectFirstElement_0();
-        } catch (\Throwable $jxN81442) {
-            $jcN81442 = \JR::caught($jxN81442);
-            if (($jcN81442 instanceof \java\lang\Exception)) {
-                $e = $jcN81442;
+        } catch (\Throwable $jxN81589) {
+            $jcN81589 = \JR::caught($jxN81589);
+            if (($jcN81589 instanceof \java\lang\Exception)) {
+                $e = $jcN81589;
             $this->logUtil->put_4($this->commonStrings->EXCEPTION, $this, 'deleteProfileJButtonActionPerformed', $e);
             } else {
-                throw $jxN81442;
+                throw $jxN81589;
             }
         }
     }
@@ -327,13 +327,13 @@ class GenericModuleConfigurationJPanel extends \javax\swing\JPanel implements \o
             $this->genericProfilesJList->setSelectedValue_2($newProfileName, true);
             $this->newProfileJDialog->setVisible_1(false);
             $this->updateProfileUI_1($newProfileName);
-        } catch (\Throwable $jxN81853) {
-            $jcN81853 = \JR::caught($jxN81853);
-            if (($jcN81853 instanceof \java\lang\Exception)) {
-                $e = $jcN81853;
+        } catch (\Throwable $jxN82000) {
+            $jcN82000 = \JR::caught($jxN82000);
+            if (($jcN82000 instanceof \java\lang\Exception)) {
+                $e = $jcN82000;
             $this->logUtil->put_4($this->commonStrings->EXCEPTION, $this, 'okNewProfileJButtonActionPerformed', $e);
             } else {
-                throw $jxN81853;
+                throw $jxN82000;
             }
         }
     }

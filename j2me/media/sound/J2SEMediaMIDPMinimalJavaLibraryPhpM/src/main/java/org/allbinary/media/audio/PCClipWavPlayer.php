@@ -31,13 +31,13 @@ class PCClipWavPlayer extends \org\allbinary\media\audio\BasicPlayer implements 
                 $this->logUtil->put_4('Clip was null', $this, $this->commonStrings->CONSTRUCTOR, (new \java\lang\Exception())->jinit_Exception_0());
                 throw \JR::t((new \java\lang\RuntimeException())->jinit_RuntimeException_0());
             }
-        } catch (\Throwable $jxN83029) {
-            $jcN83029 = \JR::caught($jxN83029);
-            if (($jcN83029 instanceof \java\lang\Exception)) {
-                $e = $jcN83029;
+        } catch (\Throwable $jxN83173) {
+            $jcN83173 = \JR::caught($jxN83173);
+            if (($jcN83173 instanceof \java\lang\Exception)) {
+                $e = $jcN83173;
             $this->logUtil->put_4($this->commonStrings->EXCEPTION, $this, $this->commonStrings->CONSTRUCTOR, $e);
             } else {
-                throw $jxN83029;
+                throw $jxN83173;
             }
         }
         $this->audioInputStream = $audioInputStream;
@@ -135,13 +135,13 @@ class PCClipWavPlayer_PCClipWavPlayer_Anon_close_1 extends \org\allbinary\thread
         public function run_0() {
             try {
                 $this->jouter->close2_0();
-            } catch (\Throwable $jxN85584) {
-                $jcN85584 = \JR::caught($jxN85584);
-                if (($jcN85584 instanceof \java\lang\Exception)) {
-                    $e = $jcN85584;
+            } catch (\Throwable $jxN85728) {
+                $jcN85728 = \JR::caught($jxN85728);
+                if (($jcN85728 instanceof \java\lang\Exception)) {
+                    $e = $jcN85728;
                 \org\allbinary\logic\communication\log\PreLogUtil::putOE_4($this->commonStrings->EXCEPTION, $this, $this->commonStrings->PROCESS, $e);
                 } else {
-                    throw $jxN85584;
+                    throw $jxN85728;
                 }
             }
         }
@@ -170,13 +170,13 @@ class PCClipWavPlayer_PCClipWavPlayer_Anon_start_1 extends \org\allbinary\thread
         public function run_0() {
             try {
                 $this->jouter->start2_0();
-            } catch (\Throwable $jxN85858) {
-                $jcN85858 = \JR::caught($jxN85858);
-                if (($jcN85858 instanceof \java\lang\Exception)) {
-                    $e = $jcN85858;
+            } catch (\Throwable $jxN86002) {
+                $jcN86002 = \JR::caught($jxN86002);
+                if (($jcN86002 instanceof \java\lang\Exception)) {
+                    $e = $jcN86002;
                 \org\allbinary\logic\communication\log\PreLogUtil::putOE_4($this->commonStrings->EXCEPTION, $this, $this->commonStrings->PROCESS, $e);
                 } else {
-                    throw $jxN85858;
+                    throw $jxN86002;
                 }
             }
         }
@@ -205,13 +205,13 @@ class PCClipWavPlayer_PCClipWavPlayer_Anon_stop_1 extends \org\allbinary\thread\
         public function run_0() {
             try {
                 $this->jouter->stop2_0();
-            } catch (\Throwable $jxN86132) {
-                $jcN86132 = \JR::caught($jxN86132);
-                if (($jcN86132 instanceof \java\lang\Exception)) {
-                    $e = $jcN86132;
+            } catch (\Throwable $jxN86276) {
+                $jcN86276 = \JR::caught($jxN86276);
+                if (($jcN86276 instanceof \java\lang\Exception)) {
+                    $e = $jcN86276;
                 \org\allbinary\logic\communication\log\PreLogUtil::putOE_4($this->commonStrings->EXCEPTION, $this, $this->commonStrings->PROCESS, $e);
                 } else {
-                    throw $jxN86132;
+                    throw $jxN86276;
                 }
             }
         }

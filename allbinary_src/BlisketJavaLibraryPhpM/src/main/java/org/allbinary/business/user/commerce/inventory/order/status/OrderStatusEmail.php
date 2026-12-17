@@ -53,15 +53,15 @@ class OrderStatusEmail extends \java\lang\Object_ {
             $storeAdminUserEmailEventHandler = \org\allbinary\logic\communication\smtp\event\handler\factory\StoreAdminUserEmailEventHandlerSingletons::getInstance_0()->getInstance_3($userEmailEventNameData, $this->abeClientInformation, $this->storeFrontInterface);
             $storeAdminUserEmailEventHandler->receiveEmailInfo_2($userEmailEventNameData, $storeAdminEmailInfo);
             $adminUserEmailEventHandler->receiveEmailInfo_2($userEmailEventNameData, $adminEmailInfo);
-        } catch (\Throwable $jxN74660) {
-            $jcN74660 = \JR::caught($jxN74660);
-            if (($jcN74660 instanceof \java\lang\Exception)) {
-                $e = $jcN74660;
+        } catch (\Throwable $jxN74829) {
+            $jcN74829 = \JR::caught($jxN74829);
+            if (($jcN74829 instanceof \java\lang\Exception)) {
+                $e = $jcN74829;
             if (\JV::contains_1(\org\allbinary\logic\communication\log\config\type\LogConfigTypes::$LOGGING, \org\allbinary\logic\communication\log\config\type\LogConfigTypeFactory::getInstance_0()->EMAILLOGGINGERROR)) {
                 $this->logUtil->put_4($this->commonStrings->EXCEPTION, $this, 'emailAdmin', $e);
             }
             } else {
-                throw $jxN74660;
+                throw $jxN74829;
             }
         }
     }
@@ -77,16 +77,16 @@ class OrderStatusEmail extends \java\lang\Object_ {
             $userEmailEventNameData = \org\allbinary\logic\communication\smtp\event\UserEmailEventNameData::getInstance_1($this->orderHistory->getStatus_0());
             $userEmailEventHandler = \org\allbinary\logic\communication\smtp\event\handler\factory\UserEmailEventHandlerSingletons::getInstance_0()->getInstance_3($this->abeClientInformation, $userEmailEventNameData, $this->user);
             $userEmailEventHandler->receiveEmailInfo_2($userEmailEventNameData, $emailInfo);
-        } catch (\Throwable $jxN75667) {
-            $jcN75667 = \JR::caught($jxN75667);
-            if (($jcN75667 instanceof \java\lang\Exception)) {
-                $e = $jcN75667;
+        } catch (\Throwable $jxN75836) {
+            $jcN75836 = \JR::caught($jxN75836);
+            if (($jcN75836 instanceof \java\lang\Exception)) {
+                $e = $jcN75836;
             if (\JV::contains_1(\org\allbinary\logic\communication\log\config\type\LogConfigTypes::$LOGGING, \org\allbinary\logic\communication\log\config\type\LogConfigTypeFactory::getInstance_0()->EMAILLOGGINGERROR)) {
                 $this->logUtil->put_4($this->commonStrings->EXCEPTION, $this, 'notifyUser', $e);
             }
             throw \JR::t($e);
             } else {
-                throw $jxN75667;
+                throw $jxN75836;
             }
         }
     }

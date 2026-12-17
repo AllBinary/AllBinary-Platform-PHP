@@ -35,13 +35,13 @@ class LogConfigTypes extends \java\lang\Object_ {
             \org\allbinary\logic\communication\log\PreLogUtil::put_3(('Number Of Log Config Type Names: ' . ($logConfigTypeVector->size_0())), 'LogConfigTypes', 'init()');
             self::$LOGGING->addAllList_1($logConfigTypeVector);
             self::$LOGGING->add_1(\org\allbinary\logic\communication\log\config\type\LogConfigTypeFactory::getInstance_0()->NETBEANS_MODULE);
-        } catch (\Throwable $jxN68330) {
-            $jcN68330 = \JR::caught($jxN68330);
-            if (($jcN68330 instanceof \java\lang\Exception)) {
-                $e = $jcN68330;
+        } catch (\Throwable $jxN69485) {
+            $jcN69485 = \JR::caught($jxN69485);
+            if (($jcN69485 instanceof \java\lang\Exception)) {
+                $e = $jcN69485;
             \org\allbinary\logic\communication\log\PreLogUtil::putSE_4('Unable to initialize LogConfigTypes', 'LogConfigTypes', 'init()', $e);
             } else {
-                throw $jxN68330;
+                throw $jxN69485;
             }
         }
     }

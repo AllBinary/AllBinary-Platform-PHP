@@ -54,14 +54,14 @@ class GameFeatureItemStateListener extends \java\lang\Object_ implements \javax\
                     $gameFeatureUtil->updateMultiple_1($item);
                 }
             }
-        } catch (\Throwable $jxN79909) {
-            $jcN79909 = \JR::caught($jxN79909);
-            if (($jcN79909 instanceof \java\lang\Exception)) {
-                $e = $jcN79909;
+        } catch (\Throwable $jxN80102) {
+            $jcN80102 = \JR::caught($jxN80102);
+            if (($jcN80102 instanceof \java\lang\Exception)) {
+                $e = $jcN80102;
             $commonStrings = \org\allbinary\string\CommonStrings::getInstance_0();
             $this->logUtil->put_4($commonStrings->EXCEPTION, $this, 'itemStateChanged', $e);
             } else {
-                throw $jxN79909;
+                throw $jxN80102;
             }
         }
     }

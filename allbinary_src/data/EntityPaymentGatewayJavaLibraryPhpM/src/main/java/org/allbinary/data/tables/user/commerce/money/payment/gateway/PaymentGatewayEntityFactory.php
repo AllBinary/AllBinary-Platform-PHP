@@ -24,17 +24,17 @@ class PaymentGatewayEntityFactory extends \java\lang\Object_ {
         $logUtil = \org\allbinary\logic\communication\log\LogUtil::getInstance_0();
         try {
             return (new \org\allbinary\data\tables\user\commerce\money\payment\gateway\PaymentGatewayEntity())->jinit_PaymentGatewayEntity_0();
-        } catch (\Throwable $jxN71489) {
-            $jcN71489 = \JR::caught($jxN71489);
-            if (($jcN71489 instanceof \java\lang\Exception)) {
-                $e = $jcN71489;
+        } catch (\Throwable $jxN71540) {
+            $jcN71540 = \JR::caught($jxN71540);
+            if (($jcN71540 instanceof \java\lang\Exception)) {
+                $e = $jcN71540;
             $commonStrings = \org\allbinary\string\CommonStrings::getInstance_0();
             if (\JV::contains_1(\org\allbinary\logic\communication\log\config\type\LogConfigTypes::$LOGGING, \org\allbinary\logic\communication\log\config\type\LogConfigTypeFactory::getInstance_0()->ENTITYFACTORYERROR)) {
                 $logUtil->put_4($commonStrings->EXCEPTION, 'PaymentGatewayEntityFactory', $commonStrings->GET_INSTANCE, $e);
             }
             throw \JR::t($e);
             } else {
-                throw $jxN71489;
+                throw $jxN71540;
             }
         }
     }

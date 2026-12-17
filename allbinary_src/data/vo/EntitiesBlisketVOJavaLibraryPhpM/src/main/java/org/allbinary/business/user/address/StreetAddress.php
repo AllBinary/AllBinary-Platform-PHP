@@ -209,17 +209,17 @@ class StreetAddress extends \java\lang\Object_ {
             $node = $document->createElement_1(\org\allbinary\business\user\address\StreetAddressData::$FORM);
             $node->appendChild_1($this->toXmlNode_1($document));
             return $node;
-        } catch (\Throwable $jxN76873) {
-            $jcN76873 = \JR::caught($jxN76873);
-            if (($jcN76873 instanceof \java\lang\Exception)) {
-                $e = $jcN76873;
+        } catch (\Throwable $jxN78218) {
+            $jcN78218 = \JR::caught($jxN78218);
+            if (($jcN78218 instanceof \java\lang\Exception)) {
+                $e = $jcN78218;
             if (\JV::contains_1(\org\allbinary\logic\communication\log\config\type\LogConfigTypes::$LOGGING, \org\allbinary\logic\communication\log\config\type\LogConfigTypeFactory::getInstance_0()->SQLLOGGINGERROR)) {
                 $commonStrings = \org\allbinary\string\CommonStrings::getInstance_0();
                 $this->logUtil->put_4($commonStrings->EXCEPTION, $this, 'toValidationInfoNode', $e);
             }
             return null;
             } else {
-                throw $jxN76873;
+                throw $jxN78218;
             }
         }
     }

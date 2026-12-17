@@ -46,13 +46,13 @@ class LinesGraphicItem extends \java\lang\Object_ implements \org\allbinary\grap
         try {
             $this->init_0();
             $this->active = true;
-        } catch (\Throwable $jxN77274) {
-            $jcN77274 = \JR::caught($jxN77274);
-            if (($jcN77274 instanceof \java\lang\Exception)) {
-                $e = $jcN77274;
+        } catch (\Throwable $jxN78690) {
+            $jcN78690 = \JR::caught($jxN78690);
+            if (($jcN78690 instanceof \java\lang\Exception)) {
+                $e = $jcN78690;
             $this->logUtil->put_4($this->commonStrings->EXCEPTION, $this, $this->commonStrings->CONSTRUCTOR, $e);
             } else {
-                throw $jxN77274;
+                throw $jxN78690;
             }
         }
         return $this;
@@ -208,13 +208,13 @@ class LinesGraphicItem extends \java\lang\Object_ implements \org\allbinary\grap
                 $graphics->drawLine_4(\JR::i32((\JR::i32($firstPoint->getX_0() * $x)) - (\JR::idiv($x, 4))), \JR::i32((\JR::i32($firstPoint->getY_0() * $y)) - (\JR::idiv($y, 4))), \JR::i32((\JR::i32($secondPoint->getX_0() * $x)) - (\JR::idiv($x, 4))), \JR::i32((\JR::i32($secondPoint->getY_0() * $y)) - (\JR::idiv($y, 4))));
                 $firstPoint = $secondPoint;
             }
-        } catch (\Throwable $jxN81739) {
-            $jcN81739 = \JR::caught($jxN81739);
-            if (($jcN81739 instanceof \java\lang\Exception)) {
-                $e = $jcN81739;
+        } catch (\Throwable $jxN83155) {
+            $jcN83155 = \JR::caught($jxN83155);
+            if (($jcN83155 instanceof \java\lang\Exception)) {
+                $e = $jcN83155;
             $this->logUtil->put_4($this->commonStrings->EXCEPTION, $this, 'mouseMoved', $e);
             } else {
-                throw $jxN81739;
+                throw $jxN83155;
             }
         }
     }
@@ -248,13 +248,13 @@ class LinesGraphicItem extends \java\lang\Object_ implements \org\allbinary\grap
                 $this->removePoint_0();
             }
             $this->currentMousePoint = $mousePoint;
-        } catch (\Throwable $jxN83421) {
-            $jcN83421 = \JR::caught($jxN83421);
-            if (($jcN83421 instanceof \java\lang\Exception)) {
-                $e = $jcN83421;
+        } catch (\Throwable $jxN84837) {
+            $jcN84837 = \JR::caught($jxN84837);
+            if (($jcN84837 instanceof \java\lang\Exception)) {
+                $e = $jcN84837;
             $this->logUtil->put_4($this->commonStrings->EXCEPTION, $this, 'mouseMoved', $e);
             } else {
-                throw $jxN83421;
+                throw $jxN84837;
             }
         }
     }
@@ -273,13 +273,13 @@ class LinesGraphicItem extends \java\lang\Object_ implements \org\allbinary\grap
             $mousePoint = \org\allbinary\graphics\PointFactory::getInstance_0()->createXY_2($mouseEvent->getPoint_0()->x, $mouseEvent->getPoint_0()->y);
             $point = \org\allbinary\graphics\PointFactory::getInstance_0()->createXY_2(\JR::idiv($mousePoint->getX_0(), $x), \JR::idiv($mousePoint->getY_0(), $y));
             $this->currentMousePoint = $point;
-        } catch (\Throwable $jxN84407) {
-            $jcN84407 = \JR::caught($jxN84407);
-            if (($jcN84407 instanceof \java\lang\Exception)) {
-                $e = $jcN84407;
+        } catch (\Throwable $jxN85823) {
+            $jcN85823 = \JR::caught($jxN85823);
+            if (($jcN85823 instanceof \java\lang\Exception)) {
+                $e = $jcN85823;
             $this->logUtil->put_4($this->commonStrings->EXCEPTION, $this, 'mouseMoved', $e);
             } else {
-                throw $jxN84407;
+                throw $jxN85823;
             }
         }
     }
@@ -298,13 +298,13 @@ class LinesGraphicItem extends \java\lang\Object_ implements \org\allbinary\grap
             } else if (($keyCode == $keyEvent->VK_RIGHT)) {
                 $this->translate_2(1, 0);
             }
-        } catch (\Throwable $jxN84823) {
-            $jcN84823 = \JR::caught($jxN84823);
-            if (($jcN84823 instanceof \java\lang\Exception)) {
-                $e = $jcN84823;
+        } catch (\Throwable $jxN86239) {
+            $jcN86239 = \JR::caught($jxN86239);
+            if (($jcN86239 instanceof \java\lang\Exception)) {
+                $e = $jcN86239;
             $this->logUtil->put_4($this->commonStrings->EXCEPTION, $this, $this->gameInputStrings->KEY_PRESSED, $e);
             } else {
-                throw $jxN84823;
+                throw $jxN86239;
             }
         }
     }

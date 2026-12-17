@@ -95,13 +95,13 @@ class GameInputMotionEventProcessorAPI5 extends \org\allbinary\android\input\mot
                     }
                 }
             }
-        } catch (\Throwable $jxN69962) {
-            $jcN69962 = \JR::caught($jxN69962);
-            if (($jcN69962 instanceof \java\lang\Exception)) {
-                $e = $jcN69962;
+        } catch (\Throwable $jxN69999) {
+            $jcN69999 = \JR::caught($jxN69999);
+            if (($jcN69999 instanceof \java\lang\Exception)) {
+                $e = $jcN69999;
             $this->logUtil->put_4($this->commonStrings->EXCEPTION, $this, $this->commonStrings->PROCESS, $e);
             } else {
-                throw $jxN69962;
+                throw $jxN69999;
             }
         }
     }

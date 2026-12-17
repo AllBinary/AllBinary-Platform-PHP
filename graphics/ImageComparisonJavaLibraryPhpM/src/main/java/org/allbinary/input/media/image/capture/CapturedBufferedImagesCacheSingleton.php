@@ -20,13 +20,13 @@ class CapturedBufferedImagesCacheSingleton extends \java\lang\Object_ {
             $logUtil->putF_3($commonStrings->START, $instance, $STATIC_BLOCK);
             self::$cacheInterface = \org\allbinary\logic\util\cache\CacheInterfaceFactory::getInstance_2((\org\allbinary\logic\util\cache\CacheTypeFactory::getInstance_0()->SET), (\org\allbinary\logic\util\cache\CachePolicyFactory::getInstance_0()->ONE_MINUTE_FIVE_MAX));
             $logUtil->putF_3($commonStrings->END, $instance, $STATIC_BLOCK);
-        } catch (\Throwable $jxN68047) {
-            $jcN68047 = \JR::caught($jxN68047);
-            if (($jcN68047 instanceof \java\lang\Exception)) {
-                $e = $jcN68047;
+        } catch (\Throwable $jxN68068) {
+            $jcN68068 = \JR::caught($jxN68068);
+            if (($jcN68068 instanceof \java\lang\Exception)) {
+                $e = $jcN68068;
             $logUtil->put_4($commonStrings->EXCEPTION, $instance, $STATIC_BLOCK, $e);
             } else {
-                throw $jxN68047;
+                throw $jxN68068;
             }
         }
     }

@@ -35,15 +35,15 @@ class AbeClientInformation extends \org\allbinary\logic\system\security\licensin
             }
             $commonStrings = \org\allbinary\string\CommonStrings::getInstance_0();
             \org\allbinary\logic\communication\log\PreLogUtil::put_3((new \org\allbinary\logic\string\StringMaker())->jinit_StringMaker_0()->append_1('Special Name: ')->append_1($this->getSpecialName_0())->toString_0(), $this, $commonStrings->CONSTRUCTOR);
-        } catch (\Throwable $jxN69037) {
-            $jcN69037 = \JR::caught($jxN69037);
-            if (($jcN69037 instanceof \java\lang\Exception)) {
-                $e = $jcN69037;
+        } catch (\Throwable $jxN69065) {
+            $jcN69065 = \JR::caught($jxN69065);
+            if (($jcN69065 instanceof \java\lang\Exception)) {
+                $e = $jcN69065;
             $logUtil = \org\allbinary\logic\communication\log\LogUtil::getInstance_0();
             $commonStrings = \org\allbinary\string\CommonStrings::getInstance_0();
             $logUtil->put_4($commonStrings->EXCEPTION, $this, $commonStrings->CONSTRUCTOR, $e);
             } else {
-                throw $jxN69037;
+                throw $jxN69065;
             }
         }
     }

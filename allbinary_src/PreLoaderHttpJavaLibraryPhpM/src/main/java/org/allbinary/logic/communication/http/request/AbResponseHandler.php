@@ -29,16 +29,16 @@ class AbResponseHandler extends \java\lang\Object_ {
                 $logUtil->put_4('Jsp Tag Exception', 'AbResponseHandler', 'sendJspRedirect()', $e);
             }
             \org\allbinary\logic\communication\http\request\AbResponseHandler::sendRedirect_2($pageContext, \org\allbinary\globals\FREEBLISKET_PATH_GLOBALS::getInstance_0()->ERRORPAGE);
-        } catch (\Throwable $jxN68173) {
-            $jcN68173 = \JR::caught($jxN68173);
-            if (($jcN68173 instanceof \java\lang\Exception)) {
-                $e2 = $jcN68173;
+        } catch (\Throwable $jxN68190) {
+            $jcN68190 = \JR::caught($jxN68190);
+            if (($jcN68190 instanceof \java\lang\Exception)) {
+                $e2 = $jcN68190;
             if (\JV::contains_1(\org\allbinary\logic\communication\log\config\type\LogConfigTypes::$LOGGING, \org\allbinary\logic\communication\log\config\type\LogConfigTypeFactory::getInstance_0()->LICENSINGERROR)) {
                 $logUtil->put_4('Exception in Redirect Handling', 'AbResponseHandler', 'sendJspRedirect', $e);
             }
             throw \JR::t((new \javax\servlet\jsp\JspTagException())->jinit_JspTagException_0());
             } else {
-                throw $jxN68173;
+                throw $jxN68190;
             }
         }
     }
@@ -49,16 +49,16 @@ class AbResponseHandler extends \java\lang\Object_ {
                 $logUtil->put_4('Jsp Tag Exception', 'AbResponseHandler', 'sendJspRedirect()', $e);
             }
             \org\allbinary\logic\communication\http\request\AbResponseHandler::sendRedirect_2($pageContext, \org\allbinary\globals\FREEBLISKET_PATH_GLOBALS::getInstance_0()->ERRORPAGE);
-        } catch (\Throwable $jxN68638) {
-            $jcN68638 = \JR::caught($jxN68638);
-            if (($jcN68638 instanceof \java\lang\Exception)) {
-                $e2 = $jcN68638;
+        } catch (\Throwable $jxN68655) {
+            $jcN68655 = \JR::caught($jxN68655);
+            if (($jcN68655 instanceof \java\lang\Exception)) {
+                $e2 = $jcN68655;
             if (\JV::contains_1(\org\allbinary\logic\communication\log\config\type\LogConfigTypes::$LOGGING, \org\allbinary\logic\communication\log\config\type\LogConfigTypeFactory::getInstance_0()->LICENSINGERROR)) {
                 $logUtil->put_4('Exception in Redirect Handling', 'AbResponseHandler', 'sendJspRedirect', $e);
             }
             throw \JR::t((new \javax\servlet\ServletException())->jinit_ServletException_0());
             } else {
-                throw $jxN68638;
+                throw $jxN68655;
             }
         }
     }
@@ -69,16 +69,16 @@ class AbResponseHandler extends \java\lang\Object_ {
                 $logUtil->put_4('Licensing Exception', 'AbResponseHandler', 'sendJspTagLicensingRedirect()', $e);
             }
             \org\allbinary\logic\communication\http\request\AbResponseHandler::sendRedirect_2($pageContext, \org\allbinary\globals\FREEBLISKET_PATH_GLOBALS::getInstance_0()->LICENSEERRORPAGE);
-        } catch (\Throwable $jxN69103) {
-            $jcN69103 = \JR::caught($jxN69103);
-            if (($jcN69103 instanceof \java\lang\Exception)) {
-                $e2 = $jcN69103;
+        } catch (\Throwable $jxN69120) {
+            $jcN69120 = \JR::caught($jxN69120);
+            if (($jcN69120 instanceof \java\lang\Exception)) {
+                $e2 = $jcN69120;
             if (\JV::contains_1(\org\allbinary\logic\communication\log\config\type\LogConfigTypes::$LOGGING, \org\allbinary\logic\communication\log\config\type\LogConfigTypeFactory::getInstance_0()->LICENSINGERROR)) {
                 $logUtil->put_4('Exception in Redirect Handling', 'AbResponseHandler', 'sendJspTagLicensingRedirect', $e);
             }
             throw \JR::t((new \javax\servlet\jsp\JspTagException())->jinit_JspTagException_0());
             } else {
-                throw $jxN69103;
+                throw $jxN69120;
             }
         }
     }
@@ -89,16 +89,16 @@ class AbResponseHandler extends \java\lang\Object_ {
                 $logUtil->put_4('Licensing Exception', 'AbResponseHandler', 'sendServletLicensingRedirect()', $e);
             }
             \org\allbinary\logic\communication\http\request\AbResponseHandler::sendRedirect_2($pageContext, \org\allbinary\globals\FREEBLISKET_PATH_GLOBALS::getInstance_0()->LICENSEERRORPAGE);
-        } catch (\Throwable $jxN69568) {
-            $jcN69568 = \JR::caught($jxN69568);
-            if (($jcN69568 instanceof \java\lang\Exception)) {
-                $e2 = $jcN69568;
+        } catch (\Throwable $jxN69585) {
+            $jcN69585 = \JR::caught($jxN69585);
+            if (($jcN69585 instanceof \java\lang\Exception)) {
+                $e2 = $jcN69585;
             if (\JV::contains_1(\org\allbinary\logic\communication\log\config\type\LogConfigTypes::$LOGGING, \org\allbinary\logic\communication\log\config\type\LogConfigTypeFactory::getInstance_0()->LICENSINGERROR)) {
                 $logUtil->put_4('Exception in Redirect Handling', 'AbResponseHandler', 'sendServletLicensingRedirect', $e);
             }
             throw \JR::t((new \javax\servlet\ServletException())->jinit_ServletException_0());
             } else {
-                throw $jxN69568;
+                throw $jxN69585;
             }
         }
     }
@@ -111,13 +111,13 @@ class AbResponseHandler extends \java\lang\Object_ {
         } else {
             try {
                 $requestDispatcher->forward_2($request, $response);
-            } catch (\Throwable $jxN70192) {
-                $jcN70192 = \JR::caught($jxN70192);
-                if (($jcN70192 instanceof \java\lang\Exception)) {
-                    $e = $jcN70192;
+            } catch (\Throwable $jxN70209) {
+                $jcN70209 = \JR::caught($jxN70209);
+                if (($jcN70209 instanceof \java\lang\Exception)) {
+                    $e = $jcN70209;
                 $pageContext->getOut_0()->print_1(('Error: ' . \JR::s($page)));
                 } else {
-                    throw $jxN70192;
+                    throw $jxN70209;
                 }
             }
         }

@@ -98,13 +98,13 @@ class MultipleScrollSelectionHorizontalForm extends \org\allbinary\graphics\form
                 }
                 $dx = $this->multipleScrollSelectionHorizontalFormTypeItemIndexPaintable->paint_5($graphics, $index, $item, $dx, $dy);
             }
-        } catch (\Throwable $jxN77210) {
-            $jcN77210 = \JR::caught($jxN77210);
-            if (($jcN77210 instanceof \java\lang\Exception)) {
-                $e = $jcN77210;
+        } catch (\Throwable $jxN77302) {
+            $jcN77302 = \JR::caught($jxN77302);
+            if (($jcN77302 instanceof \java\lang\Exception)) {
+                $e = $jcN77302;
             \org\allbinary\logic\communication\log\PreLogUtil::put_3($this->commonStrings->EXCEPTION, $this, $this->canvasStrings->PAINT);
             } else {
-                throw $jxN77210;
+                throw $jxN77302;
             }
         }
     }

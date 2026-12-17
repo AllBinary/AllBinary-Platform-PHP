@@ -28,14 +28,14 @@ class WeakCrypt extends \java\lang\Object_ {
         $this->initFields_WeakCrypt();
         try {
             $this->abCrypt->init_1(self::$keys[$key]);
-        } catch (\Throwable $jxN67344) {
-            $jcN67344 = \JR::caught($jxN67344);
-            if (($jcN67344 instanceof \java\lang\Exception)) {
-                $e = $jcN67344;
+        } catch (\Throwable $jxN67361) {
+            $jcN67361 = \JR::caught($jxN67361);
+            if (($jcN67361 instanceof \java\lang\Exception)) {
+                $e = $jcN67361;
             $commonStrings = \org\allbinary\string\CommonStrings::getInstance_0();
             \org\allbinary\logic\communication\log\PreLogUtil::putOE_4($commonStrings->EXCEPTION, $this, 'SuperCrypt(key)', $e);
             } else {
-                throw $jxN67344;
+                throw $jxN67361;
             }
         }
         return $this;
@@ -44,14 +44,14 @@ class WeakCrypt extends \java\lang\Object_ {
         try {
             $crypted = $this->abCrypt->encrypt_1($this->tsUtil->getByteArray_1($value));
             return \org\allbinary\logic\system\security\crypt\DatabaseEncoder::encode_1($crypted);
-        } catch (\Throwable $jxN67591) {
-            $jcN67591 = \JR::caught($jxN67591);
-            if (($jcN67591 instanceof \java\lang\Exception)) {
-                $e = $jcN67591;
+        } catch (\Throwable $jxN67608) {
+            $jcN67608 = \JR::caught($jxN67608);
+            if (($jcN67608 instanceof \java\lang\Exception)) {
+                $e = $jcN67608;
             \org\allbinary\logic\communication\log\PreLogUtil::putOE_4('Encrypt Failed', $this, 'encrypt', $e);
             return \org\allbinary\logic\string\StringUtil::getInstance_0()->EMPTY_STRING;
             } else {
-                throw $jxN67591;
+                throw $jxN67608;
             }
         }
     }
@@ -59,14 +59,14 @@ class WeakCrypt extends \java\lang\Object_ {
         try {
             $decrypted = $this->abCrypt->decrypt_1(\org\allbinary\logic\system\security\crypt\DatabaseEncoder::decode_1($value));
             return \JR::newString($decrypted);
-        } catch (\Throwable $jxN67884) {
-            $jcN67884 = \JR::caught($jxN67884);
-            if (($jcN67884 instanceof \java\lang\Exception)) {
-                $e = $jcN67884;
+        } catch (\Throwable $jxN67901) {
+            $jcN67901 = \JR::caught($jxN67901);
+            if (($jcN67901 instanceof \java\lang\Exception)) {
+                $e = $jcN67901;
             \org\allbinary\logic\communication\log\PreLogUtil::putOE_4('decrypt Failed', $this, 'decrypt', $e);
             return \org\allbinary\logic\string\StringUtil::getInstance_0()->EMPTY_STRING;
             } else {
-                throw $jxN67884;
+                throw $jxN67901;
             }
         }
     }

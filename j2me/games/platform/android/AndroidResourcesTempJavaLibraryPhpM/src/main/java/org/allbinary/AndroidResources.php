@@ -20,11 +20,11 @@ class AndroidResources extends \java\lang\Object_ {
     }
 
     public function initFields_AndroidResources() {
-        $this->drawable = (new \org\allbinary\R_drawable())->jinit_R_drawable_0();
-        $this->id = (new \org\allbinary\R_id())->jinit_R_id_0();
-        $this->layout = (new \org\allbinary\R_layout())->jinit_R_layout_0();
-        $this->raw = (new \org\allbinary\R_raw())->jinit_R_raw_0();
-        $this->string = (new \org\allbinary\R_string())->jinit_R_string_0();
+        $this->drawable = (new \org\allbinary\game\testgamedemo\R_drawable())->jinit_R_drawable_0();
+        $this->id = (new \org\allbinary\game\testgamedemo\R_id())->jinit_R_id_0();
+        $this->layout = (new \org\allbinary\game\testgamedemo\R_layout())->jinit_R_layout_0();
+        $this->raw = (new \org\allbinary\game\testgamedemo\R_raw())->jinit_R_raw_0();
+        $this->string = (new \org\allbinary\game\testgamedemo\R_string())->jinit_R_string_0();
         return $this;
     }
 

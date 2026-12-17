@@ -37,13 +37,13 @@ class VirtualKeyboardEventHandler extends \org\allbinary\logic\util\event\handle
         try {
             \java\lang\Thread::sleep_1(120);
             $this->fireEvent_1($this->SHOW_EVENT);
-        } catch (\Throwable $jxN69200) {
-            $jcN69200 = \JR::caught($jxN69200);
-            if (($jcN69200 instanceof \java\lang\Exception)) {
-                $e = $jcN69200;
+        } catch (\Throwable $jxN69228) {
+            $jcN69228 = \JR::caught($jxN69228);
+            if (($jcN69228 instanceof \java\lang\Exception)) {
+                $e = $jcN69228;
             $this->logUtil->put_4($this->commonStrings->EXCEPTION, $this, 'open', $e);
             } else {
-                throw $jxN69200;
+                throw $jxN69228;
             }
         }
     }
@@ -51,13 +51,13 @@ class VirtualKeyboardEventHandler extends \org\allbinary\logic\util\event\handle
         try {
             \java\lang\Thread::sleep_1(120);
             $this->fireEvent_1($this->HIDE_EVENT);
-        } catch (\Throwable $jxN69384) {
-            $jcN69384 = \JR::caught($jxN69384);
-            if (($jcN69384 instanceof \java\lang\Exception)) {
-                $e = $jcN69384;
+        } catch (\Throwable $jxN69412) {
+            $jcN69412 = \JR::caught($jxN69412);
+            if (($jcN69412 instanceof \java\lang\Exception)) {
+                $e = $jcN69412;
             $this->logUtil->put_4($this->commonStrings->EXCEPTION, $this, $this->commonStrings->CLOSE, $e);
             } else {
-                throw $jxN69384;
+                throw $jxN69412;
             }
         }
     }

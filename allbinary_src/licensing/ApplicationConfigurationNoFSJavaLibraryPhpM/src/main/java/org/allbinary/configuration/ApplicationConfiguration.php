@@ -36,14 +36,14 @@ class ApplicationConfiguration extends \java\lang\Object_ {
         $this->initFields_ApplicationConfiguration();
         try {
             $this->read_0();
-        } catch (\Throwable $jxN68724) {
-            $jcN68724 = \JR::caught($jxN68724);
-            if (($jcN68724 instanceof \java\lang\Exception)) {
-                $e = $jcN68724;
+        } catch (\Throwable $jxN68748) {
+            $jcN68748 = \JR::caught($jxN68748);
+            if (($jcN68748 instanceof \java\lang\Exception)) {
+                $e = $jcN68748;
             $commonStrings = \org\allbinary\string\CommonStrings::getInstance_0();
             $this->logUtil->put_4($commonStrings->EXCEPTION, $this, $commonStrings->CONSTRUCTOR, $e);
             } else {
-                throw $jxN68724;
+                throw $jxN68748;
             }
         }
         return $this;

@@ -37,17 +37,17 @@ class PaymentTransactionInterfaceFactory extends \java\lang\Object_ {
                 return $paymentTransactionInterface;
             }
             throw \JR::t((new \java\lang\Exception())->jinit_Exception_1((('Failed to create PaymentTransactionInterface: ' . 'GatewayName is: ') . \JR::s($gatewayName))));
-        } catch (\Throwable $jxN70627) {
-            $jcN70627 = \JR::caught($jxN70627);
-            if (($jcN70627 instanceof \java\lang\Exception)) {
-                $e = $jcN70627;
+        } catch (\Throwable $jxN70769) {
+            $jcN70769 = \JR::caught($jxN70769);
+            if (($jcN70769 instanceof \java\lang\Exception)) {
+                $e = $jcN70769;
             if (\JV::contains_1(\org\allbinary\logic\communication\log\config\type\LogConfigTypes::$LOGGING, \org\allbinary\logic\communication\log\config\type\LogConfigTypeFactory::getInstance_0()->PAYMENTERROR)) {
                 $commonStrings = \org\allbinary\string\CommonStrings::getInstance_0();
                 $this->logUtil->put_4('Failed to generate test data', $this, $commonStrings->GET_INSTANCE, $e);
             }
             throw \JR::t($e);
             } else {
-                throw $jxN70627;
+                throw $jxN70769;
             }
         }
     }

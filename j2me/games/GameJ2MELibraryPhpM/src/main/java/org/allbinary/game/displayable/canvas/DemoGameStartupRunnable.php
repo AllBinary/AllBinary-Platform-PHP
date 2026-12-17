@@ -32,15 +32,15 @@ class DemoGameStartupRunnable extends \org\allbinary\thread\ABRunnable {
             $this->demoCanvas->create_0();
             $this->demoCanvas->start_0();
             $this->setRunning_1(false);
-        } catch (\Throwable $jxN81943) {
-            $jcN81943 = \JR::caught($jxN81943);
-            if (($jcN81943 instanceof \java\lang\Exception)) {
-                $e = $jcN81943;
+        } catch (\Throwable $jxN82165) {
+            $jcN82165 = \JR::caught($jxN82165);
+            if (($jcN82165 instanceof \java\lang\Exception)) {
+                $e = $jcN82165;
             $this->setRunning_1(false);
             $commonStrings = \org\allbinary\string\CommonStrings::getInstance_0();
             $this->logUtil->put_4($commonStrings->EXCEPTION, $this, $commonStrings->RUN, $e);
             } else {
-                throw $jxN81943;
+                throw $jxN82165;
             }
         }
     }

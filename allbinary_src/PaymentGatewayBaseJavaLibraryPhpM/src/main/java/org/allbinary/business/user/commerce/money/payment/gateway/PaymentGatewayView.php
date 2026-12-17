@@ -42,16 +42,16 @@ class PaymentGatewayView extends \java\lang\Object_ implements \org\allbinary\da
             $hashMap->putAll_1($this->toHashMap_0());
             $paymentGatewayNode = \org\allbinary\data\tree\dom\ModDomHelper::createNodeWithValueNodes_3($document, \JV::toString_0(\org\allbinary\business\user\commerce\money\payment\gateway\PaymentGatewayData::$NAME), $hashMap);
             return $paymentGatewayNode;
-        } catch (\Throwable $jxN70868) {
-            $jcN70868 = \JR::caught($jxN70868);
-            if (($jcN70868 instanceof \java\lang\Exception)) {
-                $e = $jcN70868;
+        } catch (\Throwable $jxN72209) {
+            $jcN72209 = \JR::caught($jxN72209);
+            if (($jcN72209 instanceof \java\lang\Exception)) {
+                $e = $jcN72209;
             if (\JV::contains_1(\org\allbinary\logic\communication\log\config\type\LogConfigTypes::$LOGGING, \org\allbinary\logic\communication\log\config\type\LogConfigTypeFactory::getInstance_0()->XSLLOGGINGERROR)) {
                 $this->logUtil->put_4($this->commonStrings->EXCEPTION, $this, 'toXmlNode', $e);
             }
             throw \JR::t($e);
             } else {
-                throw $jxN70868;
+                throw $jxN72209;
             }
         }
     }

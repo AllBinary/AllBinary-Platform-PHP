@@ -262,15 +262,15 @@ class TransformInfo extends \java\lang\Object_ implements \org\allbinary\logic\v
                     }
                 }
                 $this->data = $fileData;
-            } catch (\Throwable $jxN81595) {
-                $jcN81595 = \JR::caught($jxN81595);
-                if (($jcN81595 instanceof \java\lang\Exception)) {
-                    $e = $jcN81595;
+            } catch (\Throwable $jxN82977) {
+                $jcN82977 = \JR::caught($jxN82977);
+                if (($jcN82977 instanceof \java\lang\Exception)) {
+                    $e = $jcN82977;
                 if (\JV::contains_1(\org\allbinary\logic\communication\log\config\type\LogConfigTypes::$LOGGING, \org\allbinary\logic\communication\log\config\type\LogConfigTypeFactory::getInstance_0()->VIEWERROR)) {
                     $this->logUtil->put_4(('Could Not Load Data from: ' . \JR::str($this->getDataFile_0())), $this, 'getData()', $e);
                 }
                 } else {
-                    throw $jxN81595;
+                    throw $jxN82977;
                 }
             }
         }
@@ -293,15 +293,15 @@ class TransformInfo extends \java\lang\Object_ implements \org\allbinary\logic\v
                     }
                 }
             }
-        } catch (\Throwable $jxN82064) {
-            $jcN82064 = \JR::caught($jxN82064);
-            if (($jcN82064 instanceof \java\lang\Exception)) {
-                $e = $jcN82064;
+        } catch (\Throwable $jxN83446) {
+            $jcN83446 = \JR::caught($jxN83446);
+            if (($jcN83446 instanceof \java\lang\Exception)) {
+                $e = $jcN83446;
             if (\JV::contains_1(\org\allbinary\logic\communication\log\config\type\LogConfigTypes::$LOGGING, \org\allbinary\logic\communication\log\config\type\LogConfigTypeFactory::getInstance_0()->VIEWERROR)) {
                 $this->logUtil->put_4(('Could Not Preview Data: ' . \JR::s($this->data)), $this, 'getData()', $e);
             }
             } else {
-                throw $jxN82064;
+                throw $jxN83446;
             }
         }
         return $this->data;

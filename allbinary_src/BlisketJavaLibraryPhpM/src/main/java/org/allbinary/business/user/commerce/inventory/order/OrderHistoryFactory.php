@@ -27,17 +27,17 @@ class OrderHistoryFactory extends \java\lang\Object_ {
         try {
             $orderHistoryEntityInterface = (new \org\allbinary\data\tables\user\commerce\inventory\order\OrderHistoryEntity())->jinit_OrderHistoryEntity_0();
             return $orderHistoryEntityInterface->getOrder_1($id);
-        } catch (\Throwable $jxN73001) {
-            $jcN73001 = \JR::caught($jxN73001);
-            if (($jcN73001 instanceof \java\lang\Exception)) {
-                $e = $jcN73001;
+        } catch (\Throwable $jxN73167) {
+            $jcN73167 = \JR::caught($jxN73167);
+            if (($jcN73167 instanceof \java\lang\Exception)) {
+                $e = $jcN73167;
             $commonStrings = \org\allbinary\string\CommonStrings::getInstance_0();
             if (\JV::contains_1(\org\allbinary\logic\communication\log\config\type\LogConfigTypes::$LOGGING, \org\allbinary\logic\communication\log\config\type\LogConfigTypeFactory::getInstance_0()->FACTORYERROR)) {
                 $logUtil->put_4($commonStrings->EXCEPTION, 'OrderHistoryFactory', $commonStrings->GET_INSTANCE, $e);
             }
             return null;
             } else {
-                throw $jxN73001;
+                throw $jxN73167;
             }
         }
     }

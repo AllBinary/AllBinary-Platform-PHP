@@ -37,15 +37,15 @@ class WorkFlowEntity extends \org\allbinary\logic\communication\sql\AbSqlBean im
             if (\JV::contains_1(\org\allbinary\logic\communication\log\config\type\LogConfigTypes::$LOGGING, \org\allbinary\logic\communication\log\config\type\LogConfigTypeFactory::getInstance_0()->SQLLOGGING)) {
                 $this->logUtil->putF_3($this->commonStrings->SUCCESS, $this, $this->INSERT);
             }
-        } catch (\Throwable $jxN73969) {
-            $jcN73969 = \JR::caught($jxN73969);
-            if (($jcN73969 instanceof \java\lang\Exception)) {
-                $e = $jcN73969;
+        } catch (\Throwable $jxN74048) {
+            $jcN74048 = \JR::caught($jxN74048);
+            if (($jcN74048 instanceof \java\lang\Exception)) {
+                $e = $jcN74048;
             if (\JV::contains_1(\org\allbinary\logic\communication\log\config\type\LogConfigTypes::$LOGGING, \org\allbinary\logic\communication\log\config\type\LogConfigTypeFactory::getInstance_0()->SQLLOGGING)) {
                 $this->logUtil->put_4($this->commonStrings->FAILURE, $this, $this->INSERT, $e);
             }
             } else {
-                throw $jxN73969;
+                throw $jxN74048;
             }
         }
     }
@@ -58,15 +58,15 @@ class WorkFlowEntity extends \org\allbinary\logic\communication\sql\AbSqlBean im
             if (\JV::contains_1(\org\allbinary\logic\communication\log\config\type\LogConfigTypes::$LOGGING, \org\allbinary\logic\communication\log\config\type\LogConfigTypeFactory::getInstance_0()->SQLLOGGING)) {
                 $this->logUtil->putF_3($this->commonStrings->SUCCESS, $this, $this->commonStrings->delete);
             }
-        } catch (\Throwable $jxN74334) {
-            $jcN74334 = \JR::caught($jxN74334);
-            if (($jcN74334 instanceof \java\lang\Exception)) {
-                $e = $jcN74334;
+        } catch (\Throwable $jxN74413) {
+            $jcN74413 = \JR::caught($jxN74413);
+            if (($jcN74413 instanceof \java\lang\Exception)) {
+                $e = $jcN74413;
             if (\JV::contains_1(\org\allbinary\logic\communication\log\config\type\LogConfigTypes::$LOGGING, \org\allbinary\logic\communication\log\config\type\LogConfigTypeFactory::getInstance_0()->SQLLOGGING)) {
                 $this->logUtil->put_4($this->commonStrings->FAILURE, $this, $this->commonStrings->delete, $e);
             }
             } else {
-                throw $jxN74334;
+                throw $jxN74413;
             }
         }
     }
@@ -77,22 +77,22 @@ class WorkFlowEntity extends \org\allbinary\logic\communication\sql\AbSqlBean im
             $keysAndValues->put_2(\org\allbinary\business\context\modules\storefront\StoreFrontData::getInstance_0()->NAME, $storeName);
             $hashMap = parent::getRow_1($keysAndValues);
             return \org\allbinary\logic\control\workflow\DbWorkFlowFactory::getInstance_0()->getInstance_2($this->abeClientInformation, $hashMap);
-        } catch (\Throwable $jxN74913) {
-            $jcN74913 = \JR::caught($jxN74913);
-            if (($jcN74913 instanceof \org\allbinary\logic\system\security\licensing\LicensingException)) {
-                $e = $jcN74913;
+        } catch (\Throwable $jxN74992) {
+            $jcN74992 = \JR::caught($jxN74992);
+            if (($jcN74992 instanceof \org\allbinary\logic\system\security\licensing\LicensingException)) {
+                $e = $jcN74992;
             if (\JV::contains_1(\org\allbinary\logic\communication\log\config\type\LogConfigTypes::$LOGGING, \org\allbinary\logic\communication\log\config\type\LogConfigTypeFactory::getInstance_0()->SQLLOGGING)) {
                 $this->logUtil->put_4($this->commonStrings->FAILURE, $this, $this->METHOD_GET, $e);
             }
             throw \JR::t($e);
-            } else if (($jcN74913 instanceof \java\lang\Exception)) {
-                $e = $jcN74913;
+            } else if (($jcN74992 instanceof \java\lang\Exception)) {
+                $e = $jcN74992;
             if (\JV::contains_1(\org\allbinary\logic\communication\log\config\type\LogConfigTypes::$LOGGING, \org\allbinary\logic\communication\log\config\type\LogConfigTypeFactory::getInstance_0()->SQLLOGGING)) {
                 $this->logUtil->put_4($this->commonStrings->FAILURE, $this, $this->METHOD_GET, $e);
             }
             throw \JR::t($e);
             } else {
-                throw $jxN74913;
+                throw $jxN74992;
             }
         }
     }
@@ -111,16 +111,16 @@ class WorkFlowEntity extends \org\allbinary\logic\communication\sql\AbSqlBean im
                 }
             }
             return $workFlowsVector;
-        } catch (\Throwable $jxN75646) {
-            $jcN75646 = \JR::caught($jxN75646);
-            if (($jcN75646 instanceof \java\lang\Exception)) {
-                $e = $jcN75646;
+        } catch (\Throwable $jxN75725) {
+            $jcN75725 = \JR::caught($jxN75725);
+            if (($jcN75725 instanceof \java\lang\Exception)) {
+                $e = $jcN75725;
             if (\JV::contains_1(\org\allbinary\logic\communication\log\config\type\LogConfigTypes::$LOGGING, \org\allbinary\logic\communication\log\config\type\LogConfigTypeFactory::getInstance_0()->SQLLOGGING)) {
                 $this->logUtil->put_4($this->commonStrings->FAILURE, $this, $this->METHOD_GET, $e);
             }
             return null;
             } else {
-                throw $jxN75646;
+                throw $jxN75725;
             }
         }
     }
@@ -130,15 +130,15 @@ class WorkFlowEntity extends \org\allbinary\logic\communication\sql\AbSqlBean im
             $wherekeysAndValues->put_2(\org\allbinary\logic\control\workflow\WorkFlowData::getInstance_0()->NAME, $updatedValues->get_1(\org\allbinary\logic\control\workflow\WorkFlowData::getInstance_0()->NAME));
             $wherekeysAndValues->put_2(\org\allbinary\business\context\modules\storefront\StoreFrontData::getInstance_0()->NAME, $updatedValues->get_1(\org\allbinary\business\context\modules\storefront\StoreFrontData::getInstance_0()->NAME));
             parent::updateWhere_2($wherekeysAndValues, $updatedValues);
-        } catch (\Throwable $jxN76353) {
-            $jcN76353 = \JR::caught($jxN76353);
-            if (($jcN76353 instanceof \java\lang\Exception)) {
-                $e = $jcN76353;
+        } catch (\Throwable $jxN76432) {
+            $jcN76432 = \JR::caught($jxN76432);
+            if (($jcN76432 instanceof \java\lang\Exception)) {
+                $e = $jcN76432;
             if (\JV::contains_1(\org\allbinary\logic\communication\log\config\type\LogConfigTypes::$LOGGING, \org\allbinary\logic\communication\log\config\type\LogConfigTypeFactory::getInstance_0()->SQLLOGGING)) {
                 $this->logUtil->put_4($this->commonStrings->FAILURE, $this, $this->METHOD_UPDATE, $e);
             }
             } else {
-                throw $jxN76353;
+                throw $jxN76432;
             }
         }
     }

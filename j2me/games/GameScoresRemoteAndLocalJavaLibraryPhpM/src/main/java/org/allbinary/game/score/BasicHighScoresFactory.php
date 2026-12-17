@@ -99,13 +99,13 @@ class BasicHighScoresFactory_BasicHighScoresFactory_Anon_fetchHighScoresPreload_
                 $logUtil->putF_3($this->jouter->commonStrings->END, $this, $this->jouter->FETCH);
                 \org\allbinary\game\score\LastFetchHighScoresFactory::getInstance_0()->highScoresArray = $this->jouter->highScoresArray;
                 $this->highScoresResultsListener->setHighScoresArray_1($this->jouter->highScoresArray);
-            } catch (\Throwable $jxN71417) {
-                $jcN71417 = \JR::caught($jxN71417);
-                if (($jcN71417 instanceof \java\lang\Exception)) {
-                    $e = $jcN71417;
+            } catch (\Throwable $jxN71472) {
+                $jcN71472 = \JR::caught($jxN71472);
+                if (($jcN71472 instanceof \java\lang\Exception)) {
+                    $e = $jcN71472;
                 $logUtil->put_4($this->commonStrings->EXCEPTION, $this, $this->jouter->FETCH, $e);
                 } else {
-                    throw $jxN71417;
+                    throw $jxN71472;
                 }
             }
         }

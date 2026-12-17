@@ -46,13 +46,13 @@ class ViewPositionEventHandler extends \org\allbinary\logic\util\event\handler\B
             try {
                 $layerInterface = $this->list->objectArray[$index];
                 $layerInterface->onChangeEvent_1($eventObject);
-            } catch (\Throwable $jxN69700) {
-                $jcN69700 = \JR::caught($jxN69700);
-                if (($jcN69700 instanceof \java\lang\Exception)) {
-                    $e = $jcN69700;
+            } catch (\Throwable $jxN69751) {
+                $jcN69751 = \JR::caught($jxN69751);
+                if (($jcN69751 instanceof \java\lang\Exception)) {
+                    $e = $jcN69751;
                 $this->logUtil->put_4($this->commonStrings->EXCEPTION, $this, \org\allbinary\logic\util\event\EventStrings::getInstance_0()->FIRE_EVENT, $e);
                 } else {
-                    throw $jxN69700;
+                    throw $jxN69751;
                 }
             }
         }

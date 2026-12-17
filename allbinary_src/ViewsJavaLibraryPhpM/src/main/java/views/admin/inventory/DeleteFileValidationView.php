@@ -39,13 +39,13 @@ class DeleteFileValidationView extends \views\admin\inventory\InventoryItemView 
                 return false;
             }
             return true;
-        } catch (\Throwable $jxN71041) {
-            $jcN71041 = \JR::caught($jxN71041);
-            if (($jcN71041 instanceof \java\lang\Exception)) {
-                $e = $jcN71041;
+        } catch (\Throwable $jxN72225) {
+            $jcN72225 = \JR::caught($jxN72225);
+            if (($jcN72225 instanceof \java\lang\Exception)) {
+                $e = $jcN72225;
             return false;
             } else {
-                throw $jxN71041;
+                throw $jxN72225;
             }
         }
     }
@@ -65,13 +65,13 @@ class DeleteFileValidationView extends \views\admin\inventory\InventoryItemView 
                 $stringBuffer->append_1('Item does not exist.<br />');
             }
             return $stringBuffer->toString_0();
-        } catch (\Throwable $jxN71457) {
-            $jcN71457 = \JR::caught($jxN71457);
-            if (($jcN71457 instanceof \java\lang\Exception)) {
-                $e = $jcN71457;
+        } catch (\Throwable $jxN72641) {
+            $jcN72641 = \JR::caught($jxN72641);
+            if (($jcN72641 instanceof \java\lang\Exception)) {
+                $e = $jcN72641;
             return 'Unkown Validation Error.<br />';
             } else {
-                throw $jxN71457;
+                throw $jxN72641;
             }
         }
     }

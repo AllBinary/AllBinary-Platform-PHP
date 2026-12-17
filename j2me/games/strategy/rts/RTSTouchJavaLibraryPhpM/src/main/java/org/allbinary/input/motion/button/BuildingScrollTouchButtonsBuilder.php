@@ -35,14 +35,14 @@ class BuildingScrollTouchButtonsBuilder extends \org\allbinary\input\motion\butt
             $list->add_1($LEFT);
             $list->add_1($RIGHT);
             return $list;
-        } catch (\Throwable $jxN69184) {
-            $jcN69184 = \JR::caught($jxN69184);
-            if (($jcN69184 instanceof \java\lang\Exception)) {
-                $e = $jcN69184;
+        } catch (\Throwable $jxN69254) {
+            $jcN69254 = \JR::caught($jxN69254);
+            if (($jcN69254 instanceof \java\lang\Exception)) {
+                $e = $jcN69254;
             $this->logUtil->put_4($this->commonStrings->EXCEPTION, $this, $this->commonStrings->CONSTRUCTOR, $e);
             return \org\allbinary\util\BasicArrayListUtil::getInstance_0()->getImmutableInstance_0();
             } else {
-                throw $jxN69184;
+                throw $jxN69254;
             }
         }
     }

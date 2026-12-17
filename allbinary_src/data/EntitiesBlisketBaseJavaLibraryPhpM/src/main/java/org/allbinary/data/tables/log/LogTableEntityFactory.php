@@ -30,17 +30,17 @@ class LogTableEntityFactory extends \java\lang\Object_ {
     public function getLogTableEntityInstance_0() {
         try {
             return (new \org\allbinary\data\tables\log\LogTableEntity())->jinit_LogTableEntity_0();
-        } catch (\Throwable $jxN71099) {
-            $jcN71099 = \JR::caught($jxN71099);
-            if (($jcN71099 instanceof \java\lang\Exception)) {
-                $e = $jcN71099;
+        } catch (\Throwable $jxN71148) {
+            $jcN71148 = \JR::caught($jxN71148);
+            if (($jcN71148 instanceof \java\lang\Exception)) {
+                $e = $jcN71148;
             if (\JV::contains_1(\org\allbinary\logic\communication\log\config\type\LogConfigTypes::$LOGGING, \org\allbinary\logic\communication\log\config\type\LogConfigTypeFactory::getInstance_0()->ENTITYFACTORYERROR)) {
                 $commonStrings = \org\allbinary\string\CommonStrings::getInstance_0();
                 $this->logUtil->put_4($commonStrings->EXCEPTION, $this, $commonStrings->GET_INSTANCE, $e);
             }
             return null;
             } else {
-                throw $jxN71099;
+                throw $jxN71148;
             }
         }
     }

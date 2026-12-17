@@ -44,15 +44,15 @@ class PaymentGatewayEntity extends \org\allbinary\logic\communication\sql\AbSqlB
             if (\JV::contains_1(\org\allbinary\logic\communication\log\config\type\LogConfigTypes::$LOGGING, \org\allbinary\logic\communication\log\config\type\LogConfigTypeFactory::getInstance_0()->SQLLOGGING)) {
                 $this->logUtil->putF_3($this->commonStrings->END, $this, 'add');
             }
-        } catch (\Throwable $jxN76182) {
-            $jcN76182 = \JR::caught($jxN76182);
-            if (($jcN76182 instanceof \java\lang\Exception)) {
-                $e = $jcN76182;
+        } catch (\Throwable $jxN76275) {
+            $jcN76275 = \JR::caught($jxN76275);
+            if (($jcN76275 instanceof \java\lang\Exception)) {
+                $e = $jcN76275;
             if (\JV::contains_1(\org\allbinary\logic\communication\log\config\type\LogConfigTypes::$LOGGING, \org\allbinary\logic\communication\log\config\type\LogConfigTypeFactory::getInstance_0()->SQLLOGGING)) {
                 $this->logUtil->put_4($this->commonStrings->FAILURE, $this, 'add', $e);
             }
             } else {
-                throw $jxN76182;
+                throw $jxN76275;
             }
         }
     }
@@ -62,7 +62,7 @@ class PaymentGatewayEntity extends \org\allbinary\logic\communication\sql\AbSqlB
             $time = \JR::newString(\JN::toString_0(\JR::box('Long', $calendar->getTimeInMillis_0())));
             $paymentGatewayInterface->setLastModified_1($time);
             $whereKeyValuePairs = \org\allbinary\logic\StdUtil::getInstance_0()->createHashMap_0();
-            $whereKeyValuePairs->put_2(\JV::toString_0(\org\allbinary\business\context\modules\storefront\StoreFrontData::getInstance_0()->NAME), $paymentGatewayInterface->getStoreName_0());
+            $whereKeyValuePairs->put_2(\JS::toString_0(\org\allbinary\business\context\modules\storefront\StoreFrontData::getInstance_0()->NAME), $paymentGatewayInterface->getStoreName_0());
             $whereKeyValuePairs->put_2(\JV::toString_0(\org\allbinary\business\user\commerce\money\payment\gateway\PaymentGatewayData::$NAME), $paymentGatewayInterface->getName_0());
             if (($whereKeyValuePairs->get_1(\org\allbinary\business\entry\EntryData::getInstance_0()->TIMECREATED) !== null)) {
                 throw \JR::t((new \java\lang\Exception())->jinit_Exception_1('Don\'t update TimeCreated for update'));
@@ -72,15 +72,15 @@ class PaymentGatewayEntity extends \org\allbinary\logic\communication\sql\AbSqlB
             if (\JV::contains_1(\org\allbinary\logic\communication\log\config\type\LogConfigTypes::$LOGGING, \org\allbinary\logic\communication\log\config\type\LogConfigTypeFactory::getInstance_0()->SQLLOGGING)) {
                 $this->logUtil->putF_3($this->commonStrings->SUCCESS, $this, 'update');
             }
-        } catch (\Throwable $jxN76972) {
-            $jcN76972 = \JR::caught($jxN76972);
-            if (($jcN76972 instanceof \java\lang\Exception)) {
-                $e = $jcN76972;
+        } catch (\Throwable $jxN77065) {
+            $jcN77065 = \JR::caught($jxN77065);
+            if (($jcN77065 instanceof \java\lang\Exception)) {
+                $e = $jcN77065;
             if (\JV::contains_1(\org\allbinary\logic\communication\log\config\type\LogConfigTypes::$LOGGING, \org\allbinary\logic\communication\log\config\type\LogConfigTypeFactory::getInstance_0()->SQLLOGGING)) {
                 $this->logUtil->put_4($this->commonStrings->FAILURE, $this, 'update', $e);
             }
             } else {
-                throw $jxN76972;
+                throw $jxN77065;
             }
         }
     }
@@ -88,7 +88,7 @@ class PaymentGatewayEntity extends \org\allbinary\logic\communication\sql\AbSqlB
         try {
             $paymentGatewayHashMap = \org\allbinary\logic\StdUtil::getInstance_0()->createHashMap_0();
             $whereKeyAndValue = \org\allbinary\logic\StdUtil::getInstance_0()->createHashMap_0();
-            $whereKeyAndValue->put_2(\JV::toString_0(\org\allbinary\business\context\modules\storefront\StoreFrontData::getInstance_0()->NAME), $storeName);
+            $whereKeyAndValue->put_2(\JS::toString_0(\org\allbinary\business\context\modules\storefront\StoreFrontData::getInstance_0()->NAME), $storeName);
             $whereKeyAndValue->put_2(\JV::toString_0(\org\allbinary\business\user\commerce\money\payment\gateway\PaymentGatewayData::$NAME), $paymentType->getName_0());
             $paymentGatewayHashMap = parent::getRow_1($whereKeyAndValue);
             if (($paymentGatewayHashMap !== null)) {
@@ -123,23 +123,23 @@ class PaymentGatewayEntity extends \org\allbinary\logic\communication\sql\AbSqlB
             } else {
                 return (new \org\allbinary\business\user\commerce\money\payment\gateway\PaymentGatewayInterfaceFactory())->jinit_PaymentGatewayInterfaceFactory_0()->getInstance_1($paymentType);
             }
-        } catch (\Throwable $jxN77813) {
-            $jcN77813 = \JR::caught($jxN77813);
-            if (($jcN77813 instanceof \java\lang\Exception)) {
-                $e = $jcN77813;
+        } catch (\Throwable $jxN77906) {
+            $jcN77906 = \JR::caught($jxN77906);
+            if (($jcN77906 instanceof \java\lang\Exception)) {
+                $e = $jcN77906;
             if (\JV::contains_1(\org\allbinary\logic\communication\log\config\type\LogConfigTypes::$LOGGING, \org\allbinary\logic\communication\log\config\type\LogConfigTypeFactory::getInstance_0()->SQLLOGGING)) {
                 $this->logUtil->put_4(('Command Failed for paymentType: ' . \JR::s($paymentType->getName_0())), $this, 'getPaymentGatewayInterface', $e);
             }
             return null;
             } else {
-                throw $jxN77813;
+                throw $jxN77906;
             }
         }
     }
     public function findPaymentTypeVectorByStore_1($storeName) {
         try {
             $paymentGatewayNameVector = (new \org\allbinary\util\BasicArrayListD())->jinit_BasicArrayListD_0();
-            $paymentGatewayNameVector = parent::getColumnWhere_3(\JV::toString_0(\org\allbinary\business\user\commerce\money\payment\gateway\PaymentGatewayData::$NAME), \JV::toString_0(\org\allbinary\business\context\modules\storefront\StoreFrontData::getInstance_0()->NAME), $storeName);
+            $paymentGatewayNameVector = parent::getColumnWhere_3(\JV::toString_0(\org\allbinary\business\user\commerce\money\payment\gateway\PaymentGatewayData::$NAME), \JS::toString_0(\org\allbinary\business\context\modules\storefront\StoreFrontData::getInstance_0()->NAME), $storeName);
             if (($paymentGatewayNameVector !== null)) {
                 $paymentGatewayVector = (new \org\allbinary\util\BasicArrayListD())->jinit_BasicArrayListD_0();
                 $size = $paymentGatewayNameVector->size_0();
@@ -156,37 +156,37 @@ class PaymentGatewayEntity extends \org\allbinary\logic\communication\sql\AbSqlB
             } else {
                 return (new \org\allbinary\util\BasicArrayListD())->jinit_BasicArrayListD_0();
             }
-        } catch (\Throwable $jxN80352) {
-            $jcN80352 = \JR::caught($jxN80352);
-            if (($jcN80352 instanceof \java\lang\Exception)) {
-                $e = $jcN80352;
+        } catch (\Throwable $jxN80445) {
+            $jcN80445 = \JR::caught($jxN80445);
+            if (($jcN80445 instanceof \java\lang\Exception)) {
+                $e = $jcN80445;
             if (\JV::contains_1(\org\allbinary\logic\communication\log\config\type\LogConfigTypes::$LOGGING, \org\allbinary\logic\communication\log\config\type\LogConfigTypeFactory::getInstance_0()->SQLLOGGING)) {
                 $this->logUtil->put_4($this->commonStrings->FAILURE, $this, 'findPaymentTypeVectorByStore', $e);
             }
             return null;
             } else {
-                throw $jxN80352;
+                throw $jxN80445;
             }
         }
     }
     public function remove_2($storeName, $paymentType) {
         try {
             $whereHashMap = \org\allbinary\logic\StdUtil::getInstance_0()->createHashMap_0();
-            $whereHashMap->put_2(\JV::toString_0(\org\allbinary\business\context\modules\storefront\StoreFrontData::getInstance_0()->NAME), $storeName);
+            $whereHashMap->put_2(\JS::toString_0(\org\allbinary\business\context\modules\storefront\StoreFrontData::getInstance_0()->NAME), $storeName);
             $whereHashMap->put_2(\JV::toString_0(\org\allbinary\business\user\commerce\money\payment\gateway\PaymentGatewayData::$NAME), $paymentType->getName_0());
             parent::deleteWhere_1($whereHashMap);
             if (\JV::contains_1(\org\allbinary\logic\communication\log\config\type\LogConfigTypes::$LOGGING, \org\allbinary\logic\communication\log\config\type\LogConfigTypeFactory::getInstance_0()->SQLLOGGING)) {
                 $this->logUtil->putF_3($this->commonStrings->SUCCESS, $this, 'remove');
             }
-        } catch (\Throwable $jxN81199) {
-            $jcN81199 = \JR::caught($jxN81199);
-            if (($jcN81199 instanceof \java\lang\Exception)) {
-                $e = $jcN81199;
+        } catch (\Throwable $jxN81292) {
+            $jcN81292 = \JR::caught($jxN81292);
+            if (($jcN81292 instanceof \java\lang\Exception)) {
+                $e = $jcN81292;
             if (\JV::contains_1(\org\allbinary\logic\communication\log\config\type\LogConfigTypes::$LOGGING, \org\allbinary\logic\communication\log\config\type\LogConfigTypeFactory::getInstance_0()->SQLLOGGING)) {
                 $this->logUtil->put_4($this->commonStrings->FAILURE, $this, 'remove', $e);
             }
             } else {
-                throw $jxN81199;
+                throw $jxN81292;
             }
         }
     }

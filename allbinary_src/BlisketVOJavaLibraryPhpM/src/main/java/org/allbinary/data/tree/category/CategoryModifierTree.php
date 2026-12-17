@@ -46,15 +46,15 @@ class CategoryModifierTree extends \org\allbinary\data\tree\category\CategoryPri
             } else {
                 throw \JR::t((new \java\lang\Exception())->jinit_Exception_1('Will Not Add Null Category'));
             }
-        } catch (\Throwable $jxN69749) {
-            $jcN69749 = \JR::caught($jxN69749);
-            if (($jcN69749 instanceof \java\lang\Exception)) {
-                $e = $jcN69749;
+        } catch (\Throwable $jxN69887) {
+            $jcN69887 = \JR::caught($jxN69887);
+            if (($jcN69887 instanceof \java\lang\Exception)) {
+                $e = $jcN69887;
             if (\JV::contains_1(\org\allbinary\logic\communication\log\config\type\LogConfigTypes::$LOGGING, \org\allbinary\logic\communication\log\config\type\LogConfigTypeFactory::getInstance_0()->SQLLOGGING)) {
                 $this->logUtil->put_4($this->commonStrings->FAILURE, $this, 'insert', $e);
             }
             } else {
-                throw $jxN69749;
+                throw $jxN69887;
             }
         }
     }
@@ -70,15 +70,15 @@ class CategoryModifierTree extends \org\allbinary\data\tree\category\CategoryPri
             } else {
                 throw \JR::t((new \java\lang\Exception())->jinit_Exception_1('Will Not Add Null Category'));
             }
-        } catch (\Throwable $jxN70480) {
-            $jcN70480 = \JR::caught($jxN70480);
-            if (($jcN70480 instanceof \java\lang\Exception)) {
-                $e = $jcN70480;
+        } catch (\Throwable $jxN70618) {
+            $jcN70618 = \JR::caught($jxN70618);
+            if (($jcN70618 instanceof \java\lang\Exception)) {
+                $e = $jcN70618;
             if (\JV::contains_1(\org\allbinary\logic\communication\log\config\type\LogConfigTypes::$LOGGING, \org\allbinary\logic\communication\log\config\type\LogConfigTypeFactory::getInstance_0()->SQLLOGGING)) {
                 $this->logUtil->put_4($this->commonStrings->FAILURE, $this, $this->commonStrings->delete, $e);
             }
             } else {
-                throw $jxN70480;
+                throw $jxN70618;
             }
         }
     }

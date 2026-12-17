@@ -74,13 +74,13 @@ class ImageComparisonWorker extends \org\allbinary\logic\util\event\handler\Basi
             $this->logUtil->putF_3($message, $this, $this->commonStrings->RUN);
             $this->setRunning_1(false);
             $this->logUtil->putF_3($this->commonStrings->END, $this, $this->commonStrings->RUN);
-        } catch (\Throwable $jxN70505) {
-            $jcN70505 = \JR::caught($jxN70505);
-            if (($jcN70505 instanceof \java\lang\Exception)) {
-                $e = $jcN70505;
+        } catch (\Throwable $jxN70551) {
+            $jcN70551 = \JR::caught($jxN70551);
+            if (($jcN70551 instanceof \java\lang\Exception)) {
+                $e = $jcN70551;
             $this->logUtil->put_4($this->commonStrings->EXCEPTION, $this, $this->commonStrings->RUN, $e);
             } else {
-                throw $jxN70505;
+                throw $jxN70551;
             }
         }
     }

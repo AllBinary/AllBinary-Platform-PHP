@@ -35,20 +35,20 @@ class QuoteRequestTag extends \admin\tags\TableTag {
             $method = $helperClass->getMethod_2('email', null);
             $result = $method->invoke_2($anyType, null);
             return $result;
-        } catch (\Throwable $jxN70176) {
-            $jcN70176 = \JR::caught($jxN70176);
-            if (($jcN70176 instanceof \org\allbinary\logic\system\security\licensing\LicensingException)) {
-                $e = $jcN70176;
+        } catch (\Throwable $jxN70232) {
+            $jcN70232 = \JR::caught($jxN70232);
+            if (($jcN70232 instanceof \org\allbinary\logic\system\security\licensing\LicensingException)) {
+                $e = $jcN70232;
             throw \JR::t($e);
-            } else if (($jcN70176 instanceof \java\lang\Exception)) {
-                $e = $jcN70176;
+            } else if (($jcN70232 instanceof \java\lang\Exception)) {
+                $e = $jcN70232;
             $error = 'Failed to send QuoteRequest emails';
             if (\JV::contains_1(\org\allbinary\logic\communication\log\config\type\LogConfigTypes::$LOGGING, \org\allbinary\logic\communication\log\config\type\LogConfigTypeFactory::getInstance_0()->SQLTAGSERROR)) {
                 $this->logUtil->put_4($this->commonStrings->EXCEPTION, $this, 'sendEmail()', $e);
             }
             return $error;
             } else {
-                throw $jxN70176;
+                throw $jxN70232;
             }
         }
     }
@@ -64,18 +64,18 @@ class QuoteRequestTag extends \admin\tags\TableTag {
                 }
             }
             return static::$SKIP_BODY;
-        } catch (\Throwable $jxN70711) {
-            $jcN70711 = \JR::caught($jxN70711);
-            if (($jcN70711 instanceof \org\allbinary\logic\system\security\licensing\LicensingException)) {
-                $e = $jcN70711;
+        } catch (\Throwable $jxN70767) {
+            $jcN70767 = \JR::caught($jxN70767);
+            if (($jcN70767 instanceof \org\allbinary\logic\system\security\licensing\LicensingException)) {
+                $e = $jcN70767;
             \org\allbinary\logic\communication\http\request\AbResponseHandler::sendJspTagLicensingRedirect_2($this->pageContext, $e);
             return static::$SKIP_BODY;
-            } else if (($jcN70711 instanceof \java\lang\Exception)) {
-                $e = $jcN70711;
+            } else if (($jcN70767 instanceof \java\lang\Exception)) {
+                $e = $jcN70767;
             \org\allbinary\logic\communication\http\request\AbResponseHandler::sendJspTagRedirect_2($this->pageContext, $e);
             return static::$SKIP_BODY;
             } else {
-                throw $jxN70711;
+                throw $jxN70767;
             }
         }
     }

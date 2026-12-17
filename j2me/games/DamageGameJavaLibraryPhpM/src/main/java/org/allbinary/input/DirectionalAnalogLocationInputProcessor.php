@@ -43,14 +43,14 @@ class DirectionalAnalogLocationInputProcessor extends \org\allbinary\android\inp
             $this->downGameKeyEvent = \org\allbinary\game\input\event\GameKeyEventFactory::getInstance_0()->getInstanceForInput_2($this, $this->gameKeyFactory->DOWN);
             $this->leftTriggerGameKeyEvent = \org\allbinary\game\input\event\GameKeyEventFactory::getInstance_0()->getInstanceForInput_2($this, $this->gameKeyFactory->KEY_NUM0);
             $this->rightTriggerGameKeyEvent = \org\allbinary\game\input\event\GameKeyEventFactory::getInstance_0()->getInstanceForInput_2($this, $this->gameKeyFactory->KEY_NUM5);
-        } catch (\Throwable $jxN70164) {
-            $jcN70164 = \JR::caught($jxN70164);
-            if (($jcN70164 instanceof \java\lang\Exception)) {
-                $e = $jcN70164;
+        } catch (\Throwable $jxN70206) {
+            $jcN70206 = \JR::caught($jxN70206);
+            if (($jcN70206 instanceof \java\lang\Exception)) {
+                $e = $jcN70206;
             $commonStrings = \org\allbinary\string\CommonStrings::getInstance_0();
             $this->logUtil->put_4($commonStrings->EXCEPTION, $this, $commonStrings->CONSTRUCTOR, $e);
             } else {
-                throw $jxN70164;
+                throw $jxN70206;
             }
         }
         return $this;
@@ -79,14 +79,14 @@ class DirectionalAnalogLocationInputProcessor extends \org\allbinary\android\inp
             if (($rightTrigger > 0)) {
                 $this->inputProcessorArray[$this->rightTriggerGameKeyEvent->getKey_0()]->processAnalog_3($allbinaryLayerManager, $this->rightTriggerGameKeyEvent, $rightTrigger);
             }
-        } catch (\Throwable $jxN70787) {
-            $jcN70787 = \JR::caught($jxN70787);
-            if (($jcN70787 instanceof \java\lang\Exception)) {
-                $e = $jcN70787;
+        } catch (\Throwable $jxN70829) {
+            $jcN70829 = \JR::caught($jxN70829);
+            if (($jcN70829 instanceof \java\lang\Exception)) {
+                $e = $jcN70829;
             $commonStrings = \org\allbinary\string\CommonStrings::getInstance_0();
             $this->logUtil->put_4('Unable to process analog input', $this, $commonStrings->PROCESS, $e);
             } else {
-                throw $jxN70787;
+                throw $jxN70829;
             }
         }
     }

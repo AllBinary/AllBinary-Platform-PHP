@@ -40,16 +40,16 @@ class DeleteValidationUserView extends \views\generic\user\UserView implements \
                 return false;
             }
             return true;
-        } catch (\Throwable $jxN71874) {
-            $jcN71874 = \JR::caught($jxN71874);
-            if (($jcN71874 instanceof \java\lang\Exception)) {
-                $e = $jcN71874;
+        } catch (\Throwable $jxN73060) {
+            $jcN73060 = \JR::caught($jxN73060);
+            if (($jcN73060 instanceof \java\lang\Exception)) {
+                $e = $jcN73060;
             if (\JV::contains_1(\org\allbinary\logic\communication\log\config\type\LogConfigTypes::$LOGGING, \org\allbinary\logic\communication\log\config\type\LogConfigTypeFactory::getInstance_0()->VIEWERROR)) {
                 $this->logUtil->put_4('Failed to validate form', $this, $this->commonStrings->IS_VALID, $e);
             }
             return false;
             } else {
-                throw $jxN71874;
+                throw $jxN73060;
             }
         }
     }
@@ -65,16 +65,16 @@ class DeleteValidationUserView extends \views\generic\user\UserView implements \
                 $stringBuffer->append_1('User Name is not valid.<br />');
             }
             return $stringBuffer->toString_0();
-        } catch (\Throwable $jxN72300) {
-            $jcN72300 = \JR::caught($jxN72300);
-            if (($jcN72300 instanceof \java\lang\Exception)) {
-                $e = $jcN72300;
+        } catch (\Throwable $jxN73486) {
+            $jcN73486 = \JR::caught($jxN73486);
+            if (($jcN73486 instanceof \java\lang\Exception)) {
+                $e = $jcN73486;
             if (\JV::contains_1(\org\allbinary\logic\communication\log\config\type\LogConfigTypes::$LOGGING, \org\allbinary\logic\communication\log\config\type\LogConfigTypeFactory::getInstance_0()->VIEWERROR)) {
                 $this->logUtil->put_4('Failed to generate validation error info', $this, 'validationInfo()', $e);
             }
             return 'Error Validating Form';
             } else {
-                throw $jxN72300;
+                throw $jxN73486;
             }
         }
     }

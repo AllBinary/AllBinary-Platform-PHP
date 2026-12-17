@@ -61,13 +61,13 @@ class HighScoreNamePersistanceSingleton extends \java\lang\Object_ {
             $this->logUtil->putF_3((new \org\allbinary\logic\string\StringMaker())->jinit_StringMaker_0()->append_1('Deleting: ')->appendint_1($deleteId)->toString_0(), $this, $this->commonStrings->delete);
             $recordStore = \javax\microedition\rms\RecordStore::openRecordStore_2($this->getRecordId_1($abeClientInformation), true);
             $recordStore->deleteRecord_1($deleteId);
-        } catch (\Throwable $jxN73246) {
-            $jcN73246 = \JR::caught($jxN73246);
-            if (($jcN73246 instanceof \java\lang\Exception)) {
-                $e = $jcN73246;
+        } catch (\Throwable $jxN73305) {
+            $jcN73305 = \JR::caught($jxN73305);
+            if (($jcN73305 instanceof \java\lang\Exception)) {
+                $e = $jcN73305;
             throw \JR::t($e);
             } else {
-                throw $jxN73246;
+                throw $jxN73305;
             }
         } finally {
             if (($recordStore !== null)) {
@@ -102,14 +102,14 @@ class HighScoreNamePersistanceSingleton extends \java\lang\Object_ {
                     $this->nameBasicArrayList->add_1($smallIntegerSingletonFactory->getAt_1($id));
                 }
             }
-        } catch (\Throwable $jxN73795) {
-            $jcN73795 = \JR::caught($jxN73795);
-            if (($jcN73795 instanceof \java\lang\Exception)) {
-                $e = $jcN73795;
+        } catch (\Throwable $jxN73854) {
+            $jcN73854 = \JR::caught($jxN73854);
+            if (($jcN73854 instanceof \java\lang\Exception)) {
+                $e = $jcN73854;
             $this->save_3($abeClientInformation, $gameInfo, $this->name);
             $this->logUtil->putF_3((new \org\allbinary\logic\string\StringMaker())->jinit_StringMaker_0()->append_1($this->commonStrings->EXCEPTION_LABEL)->append_1(\org\allbinary\logic\java\exception\ExceptionUtil::getInstance_0()->getStackTrace_1($e))->toString_0(), $this, $this->commonStrings->LOAD);
             } else {
-                throw $jxN73795;
+                throw $jxN73854;
             }
         } finally {
             try {
@@ -117,13 +117,13 @@ class HighScoreNamePersistanceSingleton extends \java\lang\Object_ {
                     \org\allbinary\logic\communication\log\PreLogUtil::put_3('Closing RecordStore', $this, $this->commonStrings->LOAD);
                     $recordStore->closeRecordStore_0();
                 }
-            } catch (\Throwable $jxN73803) {
-                $jcN73803 = \JR::caught($jxN73803);
-                if (($jcN73803 instanceof \javax\microedition\rms\RecordStoreException)) {
-                    $e = $jcN73803;
+            } catch (\Throwable $jxN73862) {
+                $jcN73862 = \JR::caught($jxN73862);
+                if (($jcN73862 instanceof \javax\microedition\rms\RecordStoreException)) {
+                    $e = $jcN73862;
                 $this->logUtil->put_4($this->commonStrings->EXCEPTION, $this, $this->commonStrings->LOAD, $e);
                 } else {
-                    throw $jxN73803;
+                    throw $jxN73862;
                 }
             }
         }
@@ -140,13 +140,13 @@ class HighScoreNamePersistanceSingleton extends \java\lang\Object_ {
             $savedGameBytes = $byteArrayOutputStream->toByteArray_0();
             $recordStore->addRecord_3($savedGameBytes, 0, \count($savedGameBytes));
             $this->name = $name;
-        } catch (\Throwable $jxN75205) {
-            $jcN75205 = \JR::caught($jxN75205);
-            if (($jcN75205 instanceof \java\lang\Exception)) {
-                $e = $jcN75205;
+        } catch (\Throwable $jxN75264) {
+            $jcN75264 = \JR::caught($jxN75264);
+            if (($jcN75264 instanceof \java\lang\Exception)) {
+                $e = $jcN75264;
             $this->logUtil->put_4($this->commonStrings->EXCEPTION, $this, $this->commonStrings->SAVE, $e);
             } else {
-                throw $jxN75205;
+                throw $jxN75264;
             }
         } finally {
             try {
@@ -154,13 +154,13 @@ class HighScoreNamePersistanceSingleton extends \java\lang\Object_ {
                     \org\allbinary\logic\communication\log\PreLogUtil::put_3('Closing RecordStore', $this, $this->commonStrings->SAVE);
                     $recordStore->closeRecordStore_0();
                 }
-            } catch (\Throwable $jxN75213) {
-                $jcN75213 = \JR::caught($jxN75213);
-                if (($jcN75213 instanceof \javax\microedition\rms\RecordStoreException)) {
-                    $e = $jcN75213;
+            } catch (\Throwable $jxN75272) {
+                $jcN75272 = \JR::caught($jxN75272);
+                if (($jcN75272 instanceof \javax\microedition\rms\RecordStoreException)) {
+                    $e = $jcN75272;
                 $this->logUtil->put_4($this->commonStrings->EXCEPTION, $this, $this->commonStrings->SAVE, $e);
                 } else {
-                    throw $jxN75213;
+                    throw $jxN75272;
                 }
             }
         }

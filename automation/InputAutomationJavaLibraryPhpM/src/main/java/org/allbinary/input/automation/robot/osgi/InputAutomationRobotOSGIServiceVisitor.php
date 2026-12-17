@@ -38,14 +38,14 @@ class InputAutomationRobotOSGIServiceVisitor extends \java\lang\Object_ implemen
                 \org\allbinary\input\automation\robot\InputRobotFactory::getInstance_0()->add_1($inputRobotInterfaceArray[$index]);
             }
             return true;
-        } catch (\Throwable $jxN68789) {
-            $jcN68789 = \JR::caught($jxN68789);
-            if (($jcN68789 instanceof \java\lang\Exception)) {
-                $e = $jcN68789;
+        } catch (\Throwable $jxN68820) {
+            $jcN68820 = \JR::caught($jxN68820);
+            if (($jcN68820 instanceof \java\lang\Exception)) {
+                $e = $jcN68820;
             $this->logUtil->put_4($this->commonStrings->EXCEPTION, $this, 'visit', $e);
             return false;
             } else {
-                throw $jxN68789;
+                throw $jxN68820;
             }
         }
     }

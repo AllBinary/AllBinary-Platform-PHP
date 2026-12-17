@@ -38,15 +38,15 @@ class StreetAddressesEntity extends \org\allbinary\logic\communication\sql\AbSql
             if (\JV::contains_1(\org\allbinary\logic\communication\log\config\type\LogConfigTypes::$LOGGING, \org\allbinary\logic\communication\log\config\type\LogConfigTypeFactory::getInstance_0()->SQLLOGGING)) {
                 $this->logUtil->putF_3($this->commonStrings->SUCCESS, $this, 'remove');
             }
-        } catch (\Throwable $jxN74326) {
-            $jcN74326 = \JR::caught($jxN74326);
-            if (($jcN74326 instanceof \java\lang\Exception)) {
-                $e = $jcN74326;
+        } catch (\Throwable $jxN74507) {
+            $jcN74507 = \JR::caught($jxN74507);
+            if (($jcN74507 instanceof \java\lang\Exception)) {
+                $e = $jcN74507;
             if (\JV::contains_1(\org\allbinary\logic\communication\log\config\type\LogConfigTypes::$LOGGING, \org\allbinary\logic\communication\log\config\type\LogConfigTypeFactory::getInstance_0()->SQLLOGGING)) {
                 $this->logUtil->put_4($this->commonStrings->FAILURE, $this, 'remove', $e);
             }
             } else {
-                throw $jxN74326;
+                throw $jxN74507;
             }
         }
     }
@@ -73,15 +73,15 @@ class StreetAddressesEntity extends \org\allbinary\logic\communication\sql\AbSql
             if (\JV::contains_1(\org\allbinary\logic\communication\log\config\type\LogConfigTypes::$LOGGING, \org\allbinary\logic\communication\log\config\type\LogConfigTypeFactory::getInstance_0()->SQLLOGGING)) {
                 $this->logUtil->putF_3($this->commonStrings->SUCCESS, $this, 'add');
             }
-        } catch (\Throwable $jxN74940) {
-            $jcN74940 = \JR::caught($jxN74940);
-            if (($jcN74940 instanceof \java\lang\Exception)) {
-                $e = $jcN74940;
+        } catch (\Throwable $jxN75121) {
+            $jcN75121 = \JR::caught($jxN75121);
+            if (($jcN75121 instanceof \java\lang\Exception)) {
+                $e = $jcN75121;
             if (\JV::contains_1(\org\allbinary\logic\communication\log\config\type\LogConfigTypes::$LOGGING, \org\allbinary\logic\communication\log\config\type\LogConfigTypeFactory::getInstance_0()->SQLLOGGING)) {
                 $this->logUtil->put_4($this->commonStrings->FAILURE, $this, 'add', $e);
             }
             } else {
-                throw $jxN74940;
+                throw $jxN75121;
             }
         }
     }
@@ -96,15 +96,15 @@ class StreetAddressesEntity extends \org\allbinary\logic\communication\sql\AbSql
             if (\JV::contains_1(\org\allbinary\logic\communication\log\config\type\LogConfigTypes::$LOGGING, \org\allbinary\logic\communication\log\config\type\LogConfigTypeFactory::getInstance_0()->SQLLOGGING)) {
                 $this->logUtil->putF_3($this->commonStrings->SUCCESS, $this, 'update');
             }
-        } catch (\Throwable $jxN75873) {
-            $jcN75873 = \JR::caught($jxN75873);
-            if (($jcN75873 instanceof \java\lang\Exception)) {
-                $e = $jcN75873;
+        } catch (\Throwable $jxN76054) {
+            $jcN76054 = \JR::caught($jxN76054);
+            if (($jcN76054 instanceof \java\lang\Exception)) {
+                $e = $jcN76054;
             if (\JV::contains_1(\org\allbinary\logic\communication\log\config\type\LogConfigTypes::$LOGGING, \org\allbinary\logic\communication\log\config\type\LogConfigTypeFactory::getInstance_0()->SQLLOGGING)) {
                 $this->logUtil->put_4($this->commonStrings->FAILURE, $this, 'add', $e);
             }
             } else {
-                throw $jxN75873;
+                throw $jxN76054;
             }
         }
     }
@@ -127,16 +127,16 @@ class StreetAddressesEntity extends \org\allbinary\logic\communication\sql\AbSql
                 }
             }
             return $streetAddressVector;
-        } catch (\Throwable $jxN76557) {
-            $jcN76557 = \JR::caught($jxN76557);
-            if (($jcN76557 instanceof \java\lang\Exception)) {
-                $e = $jcN76557;
+        } catch (\Throwable $jxN76738) {
+            $jcN76738 = \JR::caught($jxN76738);
+            if (($jcN76738 instanceof \java\lang\Exception)) {
+                $e = $jcN76738;
             if (\JV::contains_1(\org\allbinary\logic\communication\log\config\type\LogConfigTypes::$LOGGING, \org\allbinary\logic\communication\log\config\type\LogConfigTypeFactory::getInstance_0()->SQLLOGGING)) {
                 $this->logUtil->put_4($this->commonStrings->FAILURE, $this, $this->commonStrings->GET, $e);
             }
             return null;
             } else {
-                throw $jxN76557;
+                throw $jxN76738;
             }
         }
     }
@@ -151,16 +151,16 @@ class StreetAddressesEntity extends \org\allbinary\logic\communication\sql\AbSql
             } else {
                 return null;
             }
-        } catch (\Throwable $jxN77273) {
-            $jcN77273 = \JR::caught($jxN77273);
-            if (($jcN77273 instanceof \java\lang\Exception)) {
-                $e = $jcN77273;
+        } catch (\Throwable $jxN77454) {
+            $jcN77454 = \JR::caught($jxN77454);
+            if (($jcN77454 instanceof \java\lang\Exception)) {
+                $e = $jcN77454;
             if (\JV::contains_1(\org\allbinary\logic\communication\log\config\type\LogConfigTypes::$LOGGING, \org\allbinary\logic\communication\log\config\type\LogConfigTypeFactory::getInstance_0()->SQLLOGGING)) {
                 $this->logUtil->put_4($this->commonStrings->FAILURE, $this, $this->commonStrings->GET, $e);
             }
             return null;
             } else {
-                throw $jxN77273;
+                throw $jxN77454;
             }
         }
     }
@@ -183,16 +183,16 @@ class StreetAddressesEntity extends \org\allbinary\logic\communication\sql\AbSql
                 }
                 return null;
             }
-        } catch (\Throwable $jxN77787) {
-            $jcN77787 = \JR::caught($jxN77787);
-            if (($jcN77787 instanceof \java\lang\Exception)) {
-                $e = $jcN77787;
+        } catch (\Throwable $jxN77968) {
+            $jcN77968 = \JR::caught($jxN77968);
+            if (($jcN77968 instanceof \java\lang\Exception)) {
+                $e = $jcN77968;
             if (\JV::contains_1(\org\allbinary\logic\communication\log\config\type\LogConfigTypes::$LOGGING, \org\allbinary\logic\communication\log\config\type\LogConfigTypeFactory::getInstance_0()->SQLLOGGING)) {
                 $this->logUtil->put_4($this->commonStrings->FAILURE, $this, 'getDefault', $e);
             }
             return null;
             } else {
-                throw $jxN77787;
+                throw $jxN77968;
             }
         }
     }
@@ -213,15 +213,15 @@ class StreetAddressesEntity extends \org\allbinary\logic\communication\sql\AbSql
             if (\JV::contains_1(\org\allbinary\logic\communication\log\config\type\LogConfigTypes::$LOGGING, \org\allbinary\logic\communication\log\config\type\LogConfigTypeFactory::getInstance_0()->SQLLOGGING)) {
                 $this->logUtil->putF_3($this->commonStrings->SUCCESS, $this, 'setDefault');
             }
-        } catch (\Throwable $jxN78551) {
-            $jcN78551 = \JR::caught($jxN78551);
-            if (($jcN78551 instanceof \java\lang\Exception)) {
-                $e = $jcN78551;
+        } catch (\Throwable $jxN78732) {
+            $jcN78732 = \JR::caught($jxN78732);
+            if (($jcN78732 instanceof \java\lang\Exception)) {
+                $e = $jcN78732;
             if (\JV::contains_1(\org\allbinary\logic\communication\log\config\type\LogConfigTypes::$LOGGING, \org\allbinary\logic\communication\log\config\type\LogConfigTypeFactory::getInstance_0()->SQLLOGGING)) {
                 $this->logUtil->put_4($this->commonStrings->FAILURE, $this, 'setShippingAddress', $e);
             }
             } else {
-                throw $jxN78551;
+                throw $jxN78732;
             }
         }
     }

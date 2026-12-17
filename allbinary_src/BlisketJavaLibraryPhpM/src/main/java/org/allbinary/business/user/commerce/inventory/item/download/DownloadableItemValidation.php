@@ -72,16 +72,16 @@ class DownloadableItemValidation extends \org\allbinary\logic\control\validate\V
                 }
             }
             return true;
-        } catch (\Throwable $jxN69767) {
-            $jcN69767 = \JR::caught($jxN69767);
-            if (($jcN69767 instanceof \java\lang\Exception)) {
-                $e = $jcN69767;
+        } catch (\Throwable $jxN70931) {
+            $jcN70931 = \JR::caught($jxN70931);
+            if (($jcN70931 instanceof \java\lang\Exception)) {
+                $e = $jcN70931;
             if (\JV::contains_1(\org\allbinary\logic\communication\log\config\type\LogConfigTypes::$LOGGING, \org\allbinary\logic\communication\log\config\type\LogConfigTypeFactory::getInstance_0()->SQLTAGSERROR)) {
                 $this->logUtil->put_4('Failed to validate form', $this, $this->commonStrings->IS_VALID, $e);
             }
             return false;
             } else {
-                throw $jxN69767;
+                throw $jxN70931;
             }
         }
     }
@@ -152,16 +152,16 @@ class DownloadableItemValidation extends \org\allbinary\logic\control\validate\V
                 }
             }
             return $stringBuffer->toString_0();
-        } catch (\Throwable $jxN71683) {
-            $jcN71683 = \JR::caught($jxN71683);
-            if (($jcN71683 instanceof \java\lang\Exception)) {
-                $e = $jcN71683;
+        } catch (\Throwable $jxN72847) {
+            $jcN72847 = \JR::caught($jxN72847);
+            if (($jcN72847 instanceof \java\lang\Exception)) {
+                $e = $jcN72847;
             if (\JV::contains_1(\org\allbinary\logic\communication\log\config\type\LogConfigTypes::$LOGGING, \org\allbinary\logic\communication\log\config\type\LogConfigTypeFactory::getInstance_0()->SQLTAGSERROR)) {
                 $this->logUtil->put_4('Failed to generate validation error info', $this, 'validationInfo()', $e);
             }
             return 'Error Validating Form';
             } else {
-                throw $jxN71683;
+                throw $jxN72847;
             }
         }
     }

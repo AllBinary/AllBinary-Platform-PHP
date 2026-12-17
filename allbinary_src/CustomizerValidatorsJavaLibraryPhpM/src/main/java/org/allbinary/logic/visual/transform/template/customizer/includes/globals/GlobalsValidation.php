@@ -34,16 +34,16 @@ class GlobalsValidation extends \org\allbinary\logic\control\validate\Validation
         try {
             $valid = true;
             return $valid;
-        } catch (\Throwable $jxN70673) {
-            $jcN70673 = \JR::caught($jxN70673);
-            if (($jcN70673 instanceof \java\lang\Exception)) {
-                $e = $jcN70673;
+        } catch (\Throwable $jxN71839) {
+            $jcN71839 = \JR::caught($jxN71839);
+            if (($jcN71839 instanceof \java\lang\Exception)) {
+                $e = $jcN71839;
             if (\JV::contains_1(\org\allbinary\logic\communication\log\config\type\LogConfigTypes::$LOGGING, \org\allbinary\logic\communication\log\config\type\LogConfigTypeFactory::getInstance_0()->SQLTAGSERROR)) {
                 $this->logUtil->put_4('Failed to validate form', $this, $this->commonStrings->IS_VALID, $e);
             }
             return false;
             } else {
-                throw $jxN70673;
+                throw $jxN71839;
             }
         }
     }
@@ -51,16 +51,16 @@ class GlobalsValidation extends \org\allbinary\logic\control\validate\Validation
         try {
             $stringBuffer = (new \org\allbinary\logic\string\StringMaker())->jinit_StringMaker_0();
             return $stringBuffer->toString_0();
-        } catch (\Throwable $jxN70951) {
-            $jcN70951 = \JR::caught($jxN70951);
-            if (($jcN70951 instanceof \java\lang\Exception)) {
-                $e = $jcN70951;
+        } catch (\Throwable $jxN72117) {
+            $jcN72117 = \JR::caught($jxN72117);
+            if (($jcN72117 instanceof \java\lang\Exception)) {
+                $e = $jcN72117;
             if (\JV::contains_1(\org\allbinary\logic\communication\log\config\type\LogConfigTypes::$LOGGING, \org\allbinary\logic\communication\log\config\type\LogConfigTypeFactory::getInstance_0()->SQLTAGSERROR)) {
                 $this->logUtil->put_4('Failed to generate validation error info', $this, 'validationInfo()', $e);
             }
             return 'Error Validating Form';
             } else {
-                throw $jxN70951;
+                throw $jxN72117;
             }
         }
     }

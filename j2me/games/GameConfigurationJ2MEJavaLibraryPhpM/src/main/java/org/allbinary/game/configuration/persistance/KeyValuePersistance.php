@@ -58,13 +58,13 @@ class KeyValuePersistance extends \org\allbinary\game\configuration\persistance\
                     $this->idList->add_1($smallIntegerSingletonFactory->getAt_1($id));
                 }
             }
-        } catch (\Throwable $jxN71860) {
-            $jcN71860 = \JR::caught($jxN71860);
-            if (($jcN71860 instanceof \java\lang\Exception)) {
-                $e = $jcN71860;
+        } catch (\Throwable $jxN71959) {
+            $jcN71959 = \JR::caught($jxN71959);
+            if (($jcN71959 instanceof \java\lang\Exception)) {
+                $e = $jcN71959;
             throw \JR::t($e);
             } else {
-                throw $jxN71860;
+                throw $jxN71959;
             }
         } finally {
             if (($recordStore !== null)) {
@@ -96,13 +96,13 @@ class KeyValuePersistance extends \org\allbinary\game\configuration\persistance\
             $tsUtil = \org\allbinary\TsUtil::getInstance_0();
             $savedGameBytes = $tsUtil->getByteArray_1($byteArrayOutputStream->toString_0());
             $recordStore->addRecord_3($savedGameBytes, 0, \count($savedGameBytes));
-        } catch (\Throwable $jxN73306) {
-            $jcN73306 = \JR::caught($jxN73306);
-            if (($jcN73306 instanceof \java\lang\Exception)) {
-                $e = $jcN73306;
+        } catch (\Throwable $jxN73405) {
+            $jcN73405 = \JR::caught($jxN73405);
+            if (($jcN73405 instanceof \java\lang\Exception)) {
+                $e = $jcN73405;
             throw \JR::t($e);
             } else {
-                throw $jxN73306;
+                throw $jxN73405;
             }
         } finally {
             if (($recordStore !== null)) {

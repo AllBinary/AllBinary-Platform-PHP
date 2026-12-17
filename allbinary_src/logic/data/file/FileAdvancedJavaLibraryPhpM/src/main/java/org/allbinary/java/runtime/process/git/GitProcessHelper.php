@@ -63,13 +63,13 @@ class GitProcessHelper extends \java\lang\Object_ {
             $process = (new \org\allbinary\java\runtime\process\git\ProcessBuilder())->jinit_ProcessBuilder_7($this->trackedStrings->GIT_COMMAND, $this->trackedStrings->CHANGE_DIRECTORY_OPTION, $parentFile->getPath_0(), $this->trackedStrings->LIST_FILES_COMMAND, $this->trackedStrings->ERROR_UNMATCH_OPTION, $this->trackedStrings->PATHSPEC_SEPARATOR, $nativeFile->getName_0())->redirectErrorStream_1(true)->start_0();
             $process->getInputStream_0()->readAllBytes_0();
             return ($process->waitFor_0() == 0);
-        } catch (\Throwable $jxN78890) {
-            $jcN78890 = \JR::caught($jxN78890);
-            if (($jcN78890 instanceof \java\lang\Exception)) {
-                $e = $jcN78890;
+        } catch (\Throwable $jxN78959) {
+            $jcN78959 = \JR::caught($jxN78959);
+            if (($jcN78959 instanceof \java\lang\Exception)) {
+                $e = $jcN78959;
             return false;
             } else {
-                throw $jxN78890;
+                throw $jxN78959;
             }
         }
     }

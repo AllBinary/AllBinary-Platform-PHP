@@ -31,13 +31,13 @@ class AbCrypt extends \java\lang\Object_ implements \org\allbinary\init\crypt\jc
         try {
             try {
                 \java\security\Security::addProvider_1((new \org\bouncycastle\jce\provider\BouncyCastleProvider())->jinit_BouncyCastleProvider_0());
-            } catch (\Throwable $jxN67522) {
-                $jcN67522 = \JR::caught($jxN67522);
-                if (($jcN67522 instanceof \java\lang\Exception)) {
-                    $e = $jcN67522;
+            } catch (\Throwable $jxN67541) {
+                $jcN67541 = \JR::caught($jxN67541);
+                if (($jcN67541 instanceof \java\lang\Exception)) {
+                    $e = $jcN67541;
                 \org\allbinary\logic\communication\log\PreLogUtil::putOE_4($commonStrings->EXCEPTION, $this, $commonStrings->INIT, $e);
                 } else {
-                    throw $jxN67522;
+                    throw $jxN67541;
                 }
             }
             $key = $this->tsUtil->getByteArray_1($keyAsString);
@@ -46,41 +46,41 @@ class AbCrypt extends \java\lang\Object_ implements \org\allbinary\init\crypt\jc
             $secretKey = $keyFactory->generateSecret_1($keySpec);
             $cipher = \javax\crypto\Cipher::getInstance_1($this->algorithm);
             $this->secretComposite = (new \org\allbinary\logic\system\security\crypt\jcehelper\SecretComposite())->jinit_SecretComposite_3($secretKey, $cipher, $key);
-        } catch (\Throwable $jxN67514) {
-            $jcN67514 = \JR::caught($jxN67514);
-            if (($jcN67514 instanceof \java\lang\Exception)) {
-                $e = $jcN67514;
+        } catch (\Throwable $jxN67533) {
+            $jcN67533 = \JR::caught($jxN67533);
+            if (($jcN67533 instanceof \java\lang\Exception)) {
+                $e = $jcN67533;
             \org\allbinary\logic\communication\log\PreLogUtil::putOE_4('init Failed', $this, $commonStrings->INIT, $e);
             } else {
-                throw $jxN67514;
+                throw $jxN67533;
             }
         }
     }
     public function encrypt_1($array) {
         try {
             return $this->secretComposite->encrypt_1($array);
-        } catch (\Throwable $jxN68207) {
-            $jcN68207 = \JR::caught($jxN68207);
-            if (($jcN68207 instanceof \java\lang\Exception)) {
-                $e = $jcN68207;
+        } catch (\Throwable $jxN68226) {
+            $jcN68226 = \JR::caught($jxN68226);
+            if (($jcN68226 instanceof \java\lang\Exception)) {
+                $e = $jcN68226;
             \org\allbinary\logic\communication\log\PreLogUtil::putOE_4('Encrypt Failed', $this, 'encrypt', $e);
             return \org\allbinary\logic\NullUtil::getInstance_0()->NULL_BYTE_ARRAY;
             } else {
-                throw $jxN68207;
+                throw $jxN68226;
             }
         }
     }
     public function decrypt_1($array) {
         try {
             return $this->secretComposite->decrypt_1($array);
-        } catch (\Throwable $jxN68432) {
-            $jcN68432 = \JR::caught($jxN68432);
-            if (($jcN68432 instanceof \java\lang\Exception)) {
-                $e = $jcN68432;
+        } catch (\Throwable $jxN68451) {
+            $jcN68451 = \JR::caught($jxN68451);
+            if (($jcN68451 instanceof \java\lang\Exception)) {
+                $e = $jcN68451;
             \org\allbinary\logic\communication\log\PreLogUtil::putOE_4('decrypt Failed', $this, 'decrypt', $e);
             return \org\allbinary\logic\NullUtil::getInstance_0()->NULL_BYTE_ARRAY;
             } else {
-                throw $jxN68432;
+                throw $jxN68451;
             }
         }
     }

@@ -75,13 +75,13 @@ class ReleaseControlledMotionGestureListener extends \java\lang\Object_ implemen
             $this->isMouseGestureOccurring = false;
             $this->signed->onMotionGestureCompleted_1($this->motionGestureCollection);
             $this->motionGestureCollection->clear_0();
-        } catch (\Throwable $jxN70002) {
-            $jcN70002 = \JR::caught($jxN70002);
-            if (($jcN70002 instanceof \java\lang\Exception)) {
-                $e = $jcN70002;
+        } catch (\Throwable $jxN70033) {
+            $jcN70033 = \JR::caught($jxN70033);
+            if (($jcN70033 instanceof \java\lang\Exception)) {
+                $e = $jcN70033;
             $this->logUtil->put_4((new \org\allbinary\logic\string\StringMaker())->jinit_StringMaker_0()->append_1($this->commonStrings->EXCEPTION_LABEL)->append_1(\org\allbinary\logic\string\StringUtil::getInstance_0()->toString_1($ev->getMotionGesture_0()))->toString_0(), $this, 'release', $e);
             } else {
-                throw $jxN70002;
+                throw $jxN70033;
             }
         }
     }

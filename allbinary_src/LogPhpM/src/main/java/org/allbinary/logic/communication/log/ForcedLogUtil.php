@@ -24,13 +24,13 @@ class ForcedLogUtil extends \java\lang\Object_ {
     public static function log_2($message, $anyType) {
         try {
             throw \JR::t((new \java\lang\Exception())->jinit_Exception_1($message));
-        } catch (\Throwable $jxN66468) {
-            $jcN66468 = \JR::caught($jxN66468);
-            if (($jcN66468 instanceof \java\lang\Exception)) {
-                $e = $jcN66468;
+        } catch (\Throwable $jxN66477) {
+            $jcN66477 = \JR::caught($jxN66477);
+            if (($jcN66477 instanceof \java\lang\Exception)) {
+                $e = $jcN66477;
             \org\allbinary\logic\communication\log\PreLogUtil::putOE_4(\org\allbinary\string\CommonStrings::getInstance_0()->EXCEPTION, $anyType, 'log', $e);
             } else {
-                throw $jxN66468;
+                throw $jxN66477;
             }
         }
     }

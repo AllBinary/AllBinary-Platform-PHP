@@ -33,13 +33,13 @@ class DomHelper extends \java\lang\Object_ {
             $builder = $factory->newDocumentBuilder_0();
             $document = $builder->newDocument_0();
             return $document;
-        } catch (\Throwable $jxN68922) {
-            $jcN68922 = \JR::caught($jxN68922);
-            if (($jcN68922 instanceof \java\lang\Exception)) {
-                $e = $jcN68922;
+        } catch (\Throwable $jxN70252) {
+            $jcN70252 = \JR::caught($jxN70252);
+            if (($jcN70252 instanceof \java\lang\Exception)) {
+                $e = $jcN70252;
             return null;
             } else {
-                throw $jxN68922;
+                throw $jxN70252;
             }
         }
     }
@@ -49,13 +49,13 @@ class DomHelper extends \java\lang\Object_ {
             $builder = $factory->newDocumentBuilder_0();
             $document = $builder->parse_1($xmlFile);
             return $document;
-        } catch (\Throwable $jxN69143) {
-            $jcN69143 = \JR::caught($jxN69143);
-            if (($jcN69143 instanceof \java\lang\Exception)) {
-                $e = $jcN69143;
+        } catch (\Throwable $jxN70473) {
+            $jcN70473 = \JR::caught($jxN70473);
+            if (($jcN70473 instanceof \java\lang\Exception)) {
+                $e = $jcN70473;
             throw \JR::t($e);
             } else {
-                throw $jxN69143;
+                throw $jxN70473;
             }
         }
     }
@@ -68,13 +68,13 @@ class DomHelper extends \java\lang\Object_ {
             $copyTransformer = $copyTransformerFactory->newTransformer_0();
             $copyTransformer->transform_2($domSource, $streamResult);
             return $byteArrayOutputStream->toString_0();
-        } catch (\Throwable $jxN69411) {
-            $jcN69411 = \JR::caught($jxN69411);
-            if (($jcN69411 instanceof \java\lang\Exception)) {
-                $e = $jcN69411;
+        } catch (\Throwable $jxN70741) {
+            $jcN70741 = \JR::caught($jxN70741);
+            if (($jcN70741 instanceof \java\lang\Exception)) {
+                $e = $jcN70741;
             throw \JR::t($e);
             } else {
-                throw $jxN69411;
+                throw $jxN70741;
             }
         }
     }
@@ -86,13 +86,13 @@ class DomHelper extends \java\lang\Object_ {
             $file->createNewFile_0();
             $streamResult = (new \javax\xml\transform\stream\StreamResult())->jinit_StreamResult_1($file);
             $copyTransformer->transform_2($domSource, $streamResult);
-        } catch (\Throwable $jxN69811) {
-            $jcN69811 = \JR::caught($jxN69811);
-            if (($jcN69811 instanceof \java\lang\Exception)) {
-                $e = $jcN69811;
+        } catch (\Throwable $jxN71141) {
+            $jcN71141 = \JR::caught($jxN71141);
+            if (($jcN71141 instanceof \java\lang\Exception)) {
+                $e = $jcN71141;
             throw \JR::t($e);
             } else {
-                throw $jxN69811;
+                throw $jxN71141;
             }
         }
     }

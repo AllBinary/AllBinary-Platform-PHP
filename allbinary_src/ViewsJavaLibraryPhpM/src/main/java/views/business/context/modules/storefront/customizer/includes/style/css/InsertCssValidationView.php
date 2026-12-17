@@ -35,16 +35,16 @@ class InsertCssValidationView extends \views\business\context\modules\storefront
                 \views\business\context\modules\storefront\customizer\CustomizerUtil::getInstance_0()->insert_2($this->getTransformInfoInterface_0(), $this->styleValidationInterface);
             }
             return $isValid;
-        } catch (\Throwable $jxN70447) {
-            $jcN70447 = \JR::caught($jxN70447);
-            if (($jcN70447 instanceof \java\lang\Exception)) {
-                $e = $jcN70447;
+        } catch (\Throwable $jxN71623) {
+            $jcN71623 = \JR::caught($jxN71623);
+            if (($jcN71623 instanceof \java\lang\Exception)) {
+                $e = $jcN71623;
             if (\JV::contains_1(\org\allbinary\logic\communication\log\config\type\LogConfigTypes::$LOGGING, \org\allbinary\logic\communication\log\config\type\LogConfigTypeFactory::getInstance_0()->VIEWERROR)) {
                 $this->logUtil->put_4('Failed to validate', $this, $this->commonStrings->IS_VALID, $e);
             }
             return false;
             } else {
-                throw $jxN70447;
+                throw $jxN71623;
             }
         }
     }
@@ -52,16 +52,16 @@ class InsertCssValidationView extends \views\business\context\modules\storefront
         try {
             $stringBuffer = (new \org\allbinary\logic\string\StringMaker())->jinit_StringMaker_0();
             return $stringBuffer->toString_0();
-        } catch (\Throwable $jxN70944) {
-            $jcN70944 = \JR::caught($jxN70944);
-            if (($jcN70944 instanceof \java\lang\Exception)) {
-                $e = $jcN70944;
+        } catch (\Throwable $jxN72120) {
+            $jcN72120 = \JR::caught($jxN72120);
+            if (($jcN72120 instanceof \java\lang\Exception)) {
+                $e = $jcN72120;
             if (\JV::contains_1(\org\allbinary\logic\communication\log\config\type\LogConfigTypes::$LOGGING, \org\allbinary\logic\communication\log\config\type\LogConfigTypeFactory::getInstance_0()->VIEWERROR)) {
                 $this->logUtil->put_4('Failed to generate validation error info', $this, 'validationInfo()', $e);
             }
             return 'Error Getting Validation Info';
             } else {
-                throw $jxN70944;
+                throw $jxN72120;
             }
         }
     }
@@ -74,16 +74,16 @@ class InsertCssValidationView extends \views\business\context\modules\storefront
     public function view_0() {
         try {
             return \views\business\context\modules\storefront\customizer\StoreCustomizerComponentUtil::getInstance_0()->generate_2($this->abeClientInformation, $this->getTransformInfoInterface_0());
-        } catch (\Throwable $jxN71291) {
-            $jcN71291 = \JR::caught($jxN71291);
-            if (($jcN71291 instanceof \java\lang\Exception)) {
-                $e = $jcN71291;
+        } catch (\Throwable $jxN72467) {
+            $jcN72467 = \JR::caught($jxN72467);
+            if (($jcN72467 instanceof \java\lang\Exception)) {
+                $e = $jcN72467;
             if (\JV::contains_1(\org\allbinary\logic\communication\log\config\type\LogConfigTypes::$LOGGING, \org\allbinary\logic\communication\log\config\type\LogConfigTypeFactory::getInstance_0()->TAGHELPERERROR)) {
                 $this->logUtil->put_4($this->commonStrings->EXCEPTION, $this, 'view()', $e);
             }
             throw \JR::t($e);
             } else {
-                throw $jxN71291;
+                throw $jxN72467;
             }
         }
     }

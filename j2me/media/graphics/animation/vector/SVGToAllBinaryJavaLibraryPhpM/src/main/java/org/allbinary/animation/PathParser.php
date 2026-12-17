@@ -29,24 +29,24 @@ class PathParser extends \java\lang\Object_ {
             $c = \JS::charAt_1($d, $i);
             if (((((($c == 32) || ($c == 44)) || ($c == 9)) || ($c == 10)) || ($c == 13))) {
                 if (($sb->length_0() > 0)) {
-                    \JA::add_1($tokens, $sb->toString_0());
+                    $tokens->add_1($sb->toString_0());
                     $sb->setLength_1(0);
                 }
             } else if ((((((((((($c == 77) || ($c == 109)) || ($c == 76)) || ($c == 108)) || ($c == 86)) || ($c == 118)) || ($c == 67)) || ($c == 99)) || ($c == 90)) || ($c == 122))) {
                 if (($sb->length_0() > 0)) {
-                    \JA::add_1($tokens, $sb->toString_0());
+                    $tokens->add_1($sb->toString_0());
                     $sb->setLength_1(0);
                 }
-                \JA::add_1($tokens, \java\lang\String_::valueOf_1($c));
+                $tokens->add_1(\java\lang\String_::valueOf_1($c));
             } else {
                 $sb->append_1($c);
             }
         }
         if (($sb->length_0() > 0)) {
-            \JA::add_1($tokens, $sb->toString_0());
+            $tokens->add_1($sb->toString_0());
         }
-        $res = \JR::newArray(\JA::size_0($tokens), null);
-        \JA::toArrayType_1($tokens, $res);
+        $res = \JR::newArray($tokens->size_0(), null);
+        $tokens->toArrayType_1($res);
         return $res;
     }
     public static function parsePath_4($d, $outX, $outY, $maxPoints) {

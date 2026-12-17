@@ -28,16 +28,16 @@ class EditTitleBodyValidationView extends \views\business\context\modules\storef
             $this->titleBody = (new \org\allbinary\logic\visual\transform\template\customizer\bodies\title\TitleBodyValidation())->jinit_TitleBodyValidation_1($document);
             $isValid = $this->titleBody->isValid_0();
             return $isValid;
-        } catch (\Throwable $jxN70550) {
-            $jcN70550 = \JR::caught($jxN70550);
-            if (($jcN70550 instanceof \java\lang\Exception)) {
-                $e = $jcN70550;
+        } catch (\Throwable $jxN71729) {
+            $jcN71729 = \JR::caught($jxN71729);
+            if (($jcN71729 instanceof \java\lang\Exception)) {
+                $e = $jcN71729;
             if (\JV::contains_1(\org\allbinary\logic\communication\log\config\type\LogConfigTypes::$LOGGING, \org\allbinary\logic\communication\log\config\type\LogConfigTypeFactory::getInstance_0()->VIEWERROR)) {
                 $this->logUtil->put_4('Failed to validate', $this, $this->commonStrings->IS_VALID, $e);
             }
             return false;
             } else {
-                throw $jxN70550;
+                throw $jxN71729;
             }
         }
     }
@@ -46,16 +46,16 @@ class EditTitleBodyValidationView extends \views\business\context\modules\storef
             $stringBuffer = (new \org\allbinary\logic\string\StringMaker())->jinit_StringMaker_0();
             $stringBuffer->append_1($this->titleBody->validationInfo_0());
             return $stringBuffer->toString_0();
-        } catch (\Throwable $jxN70931) {
-            $jcN70931 = \JR::caught($jxN70931);
-            if (($jcN70931 instanceof \java\lang\Exception)) {
-                $e = $jcN70931;
+        } catch (\Throwable $jxN72110) {
+            $jcN72110 = \JR::caught($jxN72110);
+            if (($jcN72110 instanceof \java\lang\Exception)) {
+                $e = $jcN72110;
             if (\JV::contains_1(\org\allbinary\logic\communication\log\config\type\LogConfigTypes::$LOGGING, \org\allbinary\logic\communication\log\config\type\LogConfigTypeFactory::getInstance_0()->VIEWERROR)) {
                 $this->logUtil->put_4('Failed to generate validation error info', $this, 'validationInfo()', $e);
             }
             return 'Error Getting Validation Info';
             } else {
-                throw $jxN70931;
+                throw $jxN72110;
             }
         }
     }

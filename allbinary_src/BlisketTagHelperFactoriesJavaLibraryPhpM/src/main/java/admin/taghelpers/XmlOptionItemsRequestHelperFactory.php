@@ -25,16 +25,16 @@ class XmlOptionItemsRequestHelperFactory extends \admin\taghelpers\TagHelperFact
     public function getInstance_2($hashMap, $pageContext) {
         try {
             return (new \admin\taghelpers\XmlOptionItemsRequestHelper())->jinit_XmlOptionItemsRequestHelper_2($hashMap, $pageContext);
-        } catch (\Throwable $jxN68733) {
-            $jcN68733 = \JR::caught($jxN68733);
-            if (($jcN68733 instanceof \java\lang\Exception)) {
-                $e = $jcN68733;
+        } catch (\Throwable $jxN68760) {
+            $jcN68760 = \JR::caught($jxN68760);
+            if (($jcN68760 instanceof \java\lang\Exception)) {
+                $e = $jcN68760;
             if (\JV::contains_1(\org\allbinary\logic\communication\log\config\type\LogConfigTypes::$LOGGING, \org\allbinary\logic\communication\log\config\type\LogConfigTypeFactory::getInstance_0()->TAGHELPERFACTORYERROR)) {
                 $this->logUtil->put_4($this->commonStrings->EXCEPTION, $this, $this->commonStrings->GET_INSTANCE, $e);
             }
             return null;
             } else {
-                throw $jxN68733;
+                throw $jxN68760;
             }
         }
     }

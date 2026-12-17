@@ -32,16 +32,16 @@ class UniqueIdGenerator extends \java\lang\Object_ implements \org\allbinary\dat
             $vector->add_1($this->name);
             $vector->add_1(\JS::toString_0(\java\lang\Long::valueOf_1($value)));
             $this->idGeneratorEntity->insert_1($vector);
-        } catch (\Throwable $jxN73232) {
-            $jcN73232 = \JR::caught($jxN73232);
-            if (($jcN73232 instanceof \java\lang\Exception)) {
-                $e = $jcN73232;
+        } catch (\Throwable $jxN73301) {
+            $jcN73301 = \JR::caught($jxN73301);
+            if (($jcN73301 instanceof \java\lang\Exception)) {
+                $e = $jcN73301;
             if (\JV::contains_1(\org\allbinary\logic\communication\log\config\type\LogConfigTypes::$LOGGING, \org\allbinary\logic\communication\log\config\type\LogConfigTypeFactory::getInstance_0()->IDLOGGING)) {
                 $commonStrings = \org\allbinary\string\CommonStrings::getInstance_0();
                 $this->logUtil->put_4($commonStrings->EXCEPTION, $this, 'initialize', $e);
             }
             } else {
-                throw $jxN73232;
+                throw $jxN73301;
             }
         }
     }
@@ -54,17 +54,17 @@ class UniqueIdGenerator extends \java\lang\Object_ implements \org\allbinary\dat
             $newValue = \java\lang\Long::valueOf_1(\JR::ladd(\JN::longValue_0($idLong), 1));
             $this->idGeneratorEntity->update_2($this->name, $newValue);
             return \JN::toString_0($idLong);
-        } catch (\Throwable $jxN73756) {
-            $jcN73756 = \JR::caught($jxN73756);
-            if (($jcN73756 instanceof \java\lang\Exception)) {
-                $e = $jcN73756;
+        } catch (\Throwable $jxN73825) {
+            $jcN73825 = \JR::caught($jxN73825);
+            if (($jcN73825 instanceof \java\lang\Exception)) {
+                $e = $jcN73825;
             if (\JV::contains_1(\org\allbinary\logic\communication\log\config\type\LogConfigTypes::$LOGGING, \org\allbinary\logic\communication\log\config\type\LogConfigTypeFactory::getInstance_0()->IDLOGGING)) {
                 $commonStrings = \org\allbinary\string\CommonStrings::getInstance_0();
                 $this->logUtil->put_4($commonStrings->EXCEPTION, $this, 'getNext', $e);
             }
             return 'Error';
             } else {
-                throw $jxN73756;
+                throw $jxN73825;
             }
         }
     }

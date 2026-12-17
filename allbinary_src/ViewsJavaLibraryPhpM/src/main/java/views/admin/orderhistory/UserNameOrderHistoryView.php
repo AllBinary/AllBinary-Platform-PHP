@@ -45,16 +45,16 @@ class UserNameOrderHistoryView extends \views\business\context\modules\storefron
         try {
             $this->addDomNodeInterfaces_0();
             return parent::view_0();
-        } catch (\Throwable $jxN76727) {
-            $jcN76727 = \JR::caught($jxN76727);
-            if (($jcN76727 instanceof \java\lang\Exception)) {
-                $e = $jcN76727;
+        } catch (\Throwable $jxN77949) {
+            $jcN77949 = \JR::caught($jxN77949);
+            if (($jcN77949 instanceof \java\lang\Exception)) {
+                $e = $jcN77949;
             if (\JV::contains_1(\org\allbinary\logic\communication\log\config\type\LogConfigTypes::$LOGGING, \org\allbinary\logic\communication\log\config\type\LogConfigTypeFactory::getInstance_0()->TAGHELPERERROR)) {
                 $this->logUtil->put_4($this->commonStrings->EXCEPTION, $this, 'view()', $e);
             }
             throw \JR::t($e);
             } else {
-                throw $jxN76727;
+                throw $jxN77949;
             }
         }
     }
@@ -81,16 +81,16 @@ class UserNameOrderHistoryView extends \views\business\context\modules\storefron
             $node->appendChild_1(\org\allbinary\data\tree\dom\ModDomHelper::createNameValueNodes_3($document, \org\allbinary\business\user\commerce\inventory\order\OrderHistoryData::$SHIPPEDNAME, \org\allbinary\business\user\commerce\inventory\order\OrderHistoryData::$SHIPPED));
             $node->appendChild_1(\org\allbinary\data\tree\dom\ModDomHelper::createNameValueNodes_3($document, \org\allbinary\globals\GLOBALS2::$VIEWNAME, \org\allbinary\globals\GLOBALS2::$VIEW));
             return $node;
-        } catch (\Throwable $jxN76975) {
-            $jcN76975 = \JR::caught($jxN76975);
-            if (($jcN76975 instanceof \java\lang\Exception)) {
-                $e = $jcN76975;
+        } catch (\Throwable $jxN78197) {
+            $jcN78197 = \JR::caught($jxN78197);
+            if (($jcN78197 instanceof \java\lang\Exception)) {
+                $e = $jcN78197;
             if (\JV::contains_1(\org\allbinary\logic\communication\log\config\type\LogConfigTypes::$LOGGING, \org\allbinary\logic\communication\log\config\type\LogConfigTypeFactory::getInstance_0()->XSLLOGGINGERROR)) {
                 $this->logUtil->put_4($this->commonStrings->FAILURE, $this, 'toXmlNode', $e);
             }
             return null;
             } else {
-                throw $jxN76975;
+                throw $jxN78197;
             }
         }
     }

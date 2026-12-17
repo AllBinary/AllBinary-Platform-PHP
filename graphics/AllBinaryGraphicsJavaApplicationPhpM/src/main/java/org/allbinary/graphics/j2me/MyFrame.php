@@ -264,26 +264,26 @@ class MyFrame extends \javax\swing\JFrame implements \org\allbinary\gui\dialog\F
     public function explodeAllJMenuItemMousePressed_1($evt) {
         try {
             \org\allbinary\graphics\j2me\workarea\canvas\event\MyCanvasEventService::fire_1((new \org\allbinary\graphics\j2me\workarea\canvas\event\MyCanvasEvent())->jinit_MyCanvasEvent_1((new \org\allbinary\graphics\j2me\workarea\canvas\event\MyCanvasEventSource())->jinit_MyCanvasEventSource_2(\org\allbinary\graphics\j2me\workarea\canvas\event\MyCanvasEventService::$EXPLODE, null)));
-        } catch (\Throwable $jxN88291) {
-            $jcN88291 = \JR::caught($jxN88291);
-            if (($jcN88291 instanceof \java\lang\Exception)) {
-                $e = $jcN88291;
+        } catch (\Throwable $jxN88625) {
+            $jcN88625 = \JR::caught($jxN88625);
+            if (($jcN88625 instanceof \java\lang\Exception)) {
+                $e = $jcN88625;
             $this->logUtil->put_4($this->commonStrings->EXCEPTION, $this, 'explodeAllJMenuItemMousePressed', $e);
             } else {
-                throw $jxN88291;
+                throw $jxN88625;
             }
         }
     }
     public function autoExplodeJMenuItemMousePressed_1($evt) {
         try {
             \org\allbinary\graphics\j2me\workarea\canvas\event\MyCanvasEventService::fire_1((new \org\allbinary\graphics\j2me\workarea\canvas\event\MyCanvasEvent())->jinit_MyCanvasEvent_1((new \org\allbinary\graphics\j2me\workarea\canvas\event\MyCanvasEventSource())->jinit_MyCanvasEventSource_2(\org\allbinary\graphics\j2me\workarea\canvas\event\MyCanvasEventService::$AUTOEXPLODE, null)));
-        } catch (\Throwable $jxN88545) {
-            $jcN88545 = \JR::caught($jxN88545);
-            if (($jcN88545 instanceof \java\lang\Exception)) {
-                $e = $jcN88545;
+        } catch (\Throwable $jxN88879) {
+            $jcN88879 = \JR::caught($jxN88879);
+            if (($jcN88879 instanceof \java\lang\Exception)) {
+                $e = $jcN88879;
             $this->logUtil->put_4($this->commonStrings->EXCEPTION, $this, 'autoExplodeJMenuItemMousePressed', $e);
             } else {
-                throw $jxN88545;
+                throw $jxN88879;
             }
         }
     }
@@ -336,13 +336,13 @@ class MyFrame extends \javax\swing\JFrame implements \org\allbinary\gui\dialog\F
     public function centerJMenuItemActionPerformed_1($evt) {
         try {
             \org\allbinary\graphics\j2me\workarea\canvas\event\MyCanvasEventService::fire_1((new \org\allbinary\graphics\j2me\workarea\canvas\event\MyCanvasEvent())->jinit_MyCanvasEvent_1((new \org\allbinary\graphics\j2me\workarea\canvas\event\MyCanvasEventSource())->jinit_MyCanvasEventSource_2(\org\allbinary\graphics\j2me\workarea\canvas\event\MyCanvasEventService::$CENTER, null)));
-        } catch (\Throwable $jxN90129) {
-            $jcN90129 = \JR::caught($jxN90129);
-            if (($jcN90129 instanceof \java\lang\Exception)) {
-                $e = $jcN90129;
+        } catch (\Throwable $jxN90463) {
+            $jcN90463 = \JR::caught($jxN90463);
+            if (($jcN90463 instanceof \java\lang\Exception)) {
+                $e = $jcN90463;
             $this->logUtil->put_4($this->commonStrings->EXCEPTION, $this, 'centerJMenuItemActionPerformed', $e);
             } else {
-                throw $jxN90129;
+                throw $jxN90463;
             }
         }
     }
@@ -355,13 +355,13 @@ class MyFrame extends \javax\swing\JFrame implements \org\allbinary\gui\dialog\F
     public function jMenuItem1ActionPerformed_1($evt) {
         try {
             $this->getSelectedWorkArea_0()->autoMirror_0();
-        } catch (\Throwable $jxN90507) {
-            $jcN90507 = \JR::caught($jxN90507);
-            if (($jcN90507 instanceof \java\lang\Exception)) {
-                $e = $jcN90507;
+        } catch (\Throwable $jxN90841) {
+            $jcN90841 = \JR::caught($jxN90841);
+            if (($jcN90841 instanceof \java\lang\Exception)) {
+                $e = $jcN90841;
             $this->logUtil->put_4($this->commonStrings->EXCEPTION, $this, 'centerJMenuItemActionPerformed', $e);
             } else {
-                throw $jxN90507;
+                throw $jxN90841;
             }
         }
     }
@@ -376,13 +376,13 @@ class MyFrame extends \javax\swing\JFrame implements \org\allbinary\gui\dialog\F
                 $this->add_1($workAreaJPanel);
             }
             $this->fileJDialog->setVisible_1(false);
-        } catch (\Throwable $jxN90686) {
-            $jcN90686 = \JR::caught($jxN90686);
-            if (($jcN90686 instanceof \java\lang\Exception)) {
-                $e = $jcN90686;
+        } catch (\Throwable $jxN91020) {
+            $jcN91020 = \JR::caught($jxN91020);
+            if (($jcN91020 instanceof \java\lang\Exception)) {
+                $e = $jcN91020;
             $this->logUtil->put_4($this->commonStrings->EXCEPTION, $this, 'onFiles', $e);
             } else {
-                throw $jxN90686;
+                throw $jxN91020;
             }
         }
     }
@@ -391,15 +391,15 @@ class MyFrame extends \javax\swing\JFrame implements \org\allbinary\gui\dialog\F
             $newName = ('graphic' . (self::$numberOfWorkAreas));
             $dim = $this->getSize_0();
             $newDialog = (new \org\allbinary\graphics\j2me\dialog\NewWorkAreaJDialog())->jinit_NewWorkAreaJDialog_4($this, false, $dim, $newName);
-        } catch (\Throwable $jxN91239) {
-            $jcN91239 = \JR::caught($jxN91239);
-            if (($jcN91239 instanceof \java\lang\Exception)) {
-                $e = $jcN91239;
+        } catch (\Throwable $jxN91573) {
+            $jcN91573 = \JR::caught($jxN91573);
+            if (($jcN91573 instanceof \java\lang\Exception)) {
+                $e = $jcN91573;
             if (\org\allbinary\log\LOGGING::contains_1(\org\allbinary\log\LOGGING::$MENUEVENT)) {
                 $this->guiLog->put_4($this->commonStrings->EXCEPTION, $this, 'newJMenuItemActionPerformed', $e);
             }
             } else {
-                throw $jxN91239;
+                throw $jxN91573;
             }
         }
     }
@@ -407,15 +407,15 @@ class MyFrame extends \javax\swing\JFrame implements \org\allbinary\gui\dialog\F
         try {
             $this->logUtil->putF_3('Starting', $this, 'openImageJMenuItemActionPerformed');
             $this->fileJDialog->setVisible_1(true);
-        } catch (\Throwable $jxN91568) {
-            $jcN91568 = \JR::caught($jxN91568);
-            if (($jcN91568 instanceof \java\lang\Exception)) {
-                $e = $jcN91568;
+        } catch (\Throwable $jxN91902) {
+            $jcN91902 = \JR::caught($jxN91902);
+            if (($jcN91902 instanceof \java\lang\Exception)) {
+                $e = $jcN91902;
             if (\org\allbinary\log\LOGGING::contains_1(\org\allbinary\log\LOGGING::$MENUEVENT)) {
                 $this->guiLog->put_4($this->commonStrings->EXCEPTION, $this, 'open', $e);
             }
             } else {
-                throw $jxN91568;
+                throw $jxN91902;
             }
         }
     }
@@ -426,15 +426,15 @@ class MyFrame extends \javax\swing\JFrame implements \org\allbinary\gui\dialog\F
             $document = $workAreaJPanel->toDocument_0();
             $this->logUtil->putF_3(('Export: ' . \JR::s(\org\allbinary\dom\DomHelper::getInstance_0()->toString_1($document))), $this, 'exportJMenuItem1ActionPerformed');
             $this->xslHelper->export_3($file, ((\JR::s(self::$TEMPLATE_EXPORT_PATH) . '/') . \JR::s($this->JAVA_TEMPLATE)), $document);
-        } catch (\Throwable $jxN91809) {
-            $jcN91809 = \JR::caught($jxN91809);
-            if (($jcN91809 instanceof \java\lang\Exception)) {
-                $e = $jcN91809;
+        } catch (\Throwable $jxN92143) {
+            $jcN92143 = \JR::caught($jxN92143);
+            if (($jcN92143 instanceof \java\lang\Exception)) {
+                $e = $jcN92143;
             if (\org\allbinary\log\LOGGING::contains_1(\org\allbinary\log\LOGGING::$MENUEVENT)) {
                 $this->guiLog->put_4($this->commonStrings->EXCEPTION, $this, 'export', $e);
             }
             } else {
-                throw $jxN91809;
+                throw $jxN92143;
             }
         }
     }
@@ -442,15 +442,15 @@ class MyFrame extends \javax\swing\JFrame implements \org\allbinary\gui\dialog\F
         try {
             $workAreaJPanel = $this->jTabbedPane->getSelectedComponent_0();
             \org\allbinary\dom\DomHelper::getInstance_0()->save_2((new \java\io\File())->jinit_File_1((((\JR::s(self::$SAVE_PATH) . '/') . \JR::s($workAreaJPanel->getName_0())) . \JR::s($this->SAVEEXTENSION))), $workAreaJPanel->toDocument_0());
-        } catch (\Throwable $jxN92343) {
-            $jcN92343 = \JR::caught($jxN92343);
-            if (($jcN92343 instanceof \java\lang\Exception)) {
-                $e = $jcN92343;
+        } catch (\Throwable $jxN92677) {
+            $jcN92677 = \JR::caught($jxN92677);
+            if (($jcN92677 instanceof \java\lang\Exception)) {
+                $e = $jcN92677;
             if (\org\allbinary\log\LOGGING::contains_1(\org\allbinary\log\LOGGING::$MENUEVENT)) {
                 $this->guiLog->put_4($this->commonStrings->EXCEPTION, $this, $this->commonStrings->SAVE, $e);
             }
             } else {
-                throw $jxN92343;
+                throw $jxN92677;
             }
         }
     }
@@ -485,15 +485,15 @@ class MyFrame extends \javax\swing\JFrame implements \org\allbinary\gui\dialog\F
             $animationThread = (new \java\lang\Thread())->jinit_Thread_1($newCanvasInterface);
             $animationThread->start_0();
             $this->updateSelectedWorkArea_0();
-        } catch (\Throwable $jxN93388) {
-            $jcN93388 = \JR::caught($jxN93388);
-            if (($jcN93388 instanceof \java\lang\Exception)) {
-                $e = $jcN93388;
+        } catch (\Throwable $jxN93722) {
+            $jcN93722 = \JR::caught($jxN93722);
+            if (($jcN93722 instanceof \java\lang\Exception)) {
+                $e = $jcN93722;
             if (\org\allbinary\log\LOGGING::contains_1(\org\allbinary\log\LOGGING::$GRAPHICSCREATION)) {
                 $this->guiLog->put_4($this->commonStrings->EXCEPTION, $this, 'addNewCanvas', $e);
             }
             } else {
-                throw $jxN93388;
+                throw $jxN93722;
             }
         }
     }
@@ -509,14 +509,14 @@ class MyFrame extends \javax\swing\JFrame implements \org\allbinary\gui\dialog\F
             \org\allbinary\math\AngleFactory::getInstance_0();
             \org\allbinary\logic\math\SmallIntegerSingletonFactory::getInstance_0()->init_0();
             (new \org\allbinary\graphics\j2me\MyFrame())->jinit_MyFrame_0()->show_0();
-        } catch (\Throwable $jxN94045) {
-            $jcN94045 = \JR::caught($jxN94045);
-            if (($jcN94045 instanceof \java\lang\Exception)) {
-                $e = $jcN94045;
+        } catch (\Throwable $jxN94379) {
+            $jcN94379 = \JR::caught($jxN94379);
+            if (($jcN94379 instanceof \java\lang\Exception)) {
+                $e = $jcN94379;
             $logUtil = \org\allbinary\logic\communication\log\LogUtil::getInstance_0();
             $logUtil->put_4(\org\allbinary\string\CommonStrings::getInstance_0()->EXCEPTION, null, 'main', $e);
             } else {
-                throw $jxN94045;
+                throw $jxN94379;
             }
         }
     }

@@ -44,17 +44,17 @@ class TransformInfoPropertiesDocument extends \java\lang\Object_ {
                 $transformInfoPropertiesHashMap->put_2($transformInfoProperties->getName_0(), $transformInfoProperties);
             }
             return $transformInfoPropertiesHashMap;
-        } catch (\Throwable $jxN71327) {
-            $jcN71327 = \JR::caught($jxN71327);
-            if (($jcN71327 instanceof \java\lang\Exception)) {
-                $e = $jcN71327;
+        } catch (\Throwable $jxN72674) {
+            $jcN72674 = \JR::caught($jxN72674);
+            if (($jcN72674 instanceof \java\lang\Exception)) {
+                $e = $jcN72674;
             if (\JV::contains_1(\org\allbinary\logic\communication\log\config\type\LogConfigTypes::$LOGGING, \org\allbinary\logic\communication\log\config\type\LogConfigTypeFactory::getInstance_0()->VIEWERROR)) {
                 $commonStrings = \org\allbinary\string\CommonStrings::getInstance_0();
                 $this->logUtil->put_4($commonStrings->EXCEPTION, $this, 'toTransformInfoPropertiesHashMap()', $e);
             }
             return null;
             } else {
-                throw $jxN71327;
+                throw $jxN72674;
             }
         }
     }
