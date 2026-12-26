@@ -67,6 +67,10 @@ class BasicPopupMenuPaintable extends \org\allbinary\graphics\paint\Paintable im
             }
         }
         $this->offset = \JR::i32((\JR::shr($this->heightOffset, 1)) + ((\org\allbinary\graphics\threed\SWTJOGLProcessor::getInstance_0()->isJOGL_0() ? 4 : 0)));
+        if ((!\org\allbinary\animation\text\TextAnimation::isFontTextureOffset_0())) {
+            $this->BORDER = \JR::shr($this->rectangle->getWidth_0(), 1);
+            $this->offset = \JR::shr((\JR::i32($this->rectangle->getHeight_0() - (\JR::i32($font->getHeight_0() * \JS::length_0($this->label))))), 1);
+        }
         $this->myFontProcessor = \org\allbinary\graphics\font\MyFontProcessor::getInstance_0();
     }
     public function init_1($rectangle) {

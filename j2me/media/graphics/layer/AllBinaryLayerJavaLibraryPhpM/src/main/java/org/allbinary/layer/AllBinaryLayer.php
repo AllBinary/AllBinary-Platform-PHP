@@ -73,6 +73,8 @@ class AllBinaryLayer extends \org\allbinary\layer\Layer implements \org\allbinar
     }
     public function paintThreed_1($graphics) {
     }
+    public function release_0() {
+    }
     public function getX2_0() {
         return \JR::i32($this->getXP_0() + $this->getWidth_0());
     }

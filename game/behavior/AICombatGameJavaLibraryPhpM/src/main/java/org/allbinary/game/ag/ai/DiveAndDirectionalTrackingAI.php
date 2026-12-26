@@ -217,6 +217,7 @@ class DiveAndDirectionalTrackingAI extends \org\allbinary\game\ai\BasicAI implem
         if ((\JR::same($this->getOwnerLayerInterface_0(), $destroyedEvent->getLayerInterface_0()))) {
             \org\allbinary\game\tracking\TrackingEventHandler::getInstance_0()->removeListener_1($this);
             \org\allbinary\game\combat\destroy\event\DestroyedEventHandler::getInstance_0()->removeListener_1($this);
+            $this->list->clear_0();
         }
     }
     public function setLastDirection_1($lastDirection) {

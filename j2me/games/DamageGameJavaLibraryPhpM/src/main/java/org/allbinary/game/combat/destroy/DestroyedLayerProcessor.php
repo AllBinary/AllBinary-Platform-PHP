@@ -43,6 +43,7 @@ class DestroyedLayerProcessor extends \org\allbinary\layer\BasicLayerProcessor {
                 $allBinaryLayerManager->remove_1($layerInterface);
                 $destroyedEvent = $destroyEventCircularStaticPool->getInstanceForLayer_1($layerInterface);
                 $destroyedEventHandler->fireEvent_1($destroyedEvent);
+                $layerInterface->release_0();
             } else {
                 $commonStrings = \org\allbinary\string\CommonStrings::getInstance_0();
             }

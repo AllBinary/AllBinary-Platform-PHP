@@ -59,15 +59,15 @@ class PlayerGameNotificationHud extends \org\allbinary\game\ag\layer\hud\basic\n
             $this->width = $font->stringWidth_1($this->string);
             $this->processor->process_0();
             $this->processor = \org\allbinary\canvas\Processor::getInstance_0();
-        } catch (\Throwable $jxN74036) {
-            $jcN74036 = \JR::caught($jxN74036);
-            if (($jcN74036 instanceof \java\lang\Exception)) {
-                $e = $jcN74036;
+        } catch (\Throwable $jxN74098) {
+            $jcN74098 = \JR::caught($jxN74098);
+            if (($jcN74098 instanceof \java\lang\Exception)) {
+                $e = $jcN74098;
             $logUtil = \org\allbinary\logic\communication\log\LogUtil::getInstance_0();
             $commonStrings = \org\allbinary\string\CommonStrings::getInstance_0();
             $logUtil->put_4($commonStrings->EXCEPTION, $this, $commonStrings->UPDATE, $e);
             } else {
-                throw $jxN74036;
+                throw $jxN74098;
             }
         }
     }
@@ -109,6 +109,7 @@ class PlayerGameNotificationHud extends \org\allbinary\game\ag\layer\hud\basic\n
     public function setAndRemove_0() {
         $this->string = $this->gameNotification->stringList->removeAt_1(0);
         $this->processor = $this->setAndRemoveProcessor;
+        $this->myFontProcessor = $this->updateMyFontProcessor;
     }
     public function setAndRemoveProcess_0() {
         $this->setX_1(\JR::shr((\JR::i32($this->displayInfo->getLastWidth_0() - $this->width)), 1));
@@ -126,6 +127,7 @@ class PlayerGameNotificationHud extends \org\allbinary\game\ag\layer\hud\basic\n
         $index = $this->circularIndexUtil->getIndex_0();
         $this->string = $this->permanentGameNotification->stringList->objectArray[$index];
         $this->processor = $this->nextUnremoveableProcessor;
+        $this->myFontProcessor = $this->updateMyFontProcessor;
     }
     public function setNextUnremoveableProcess_0() {
         $index = $this->circularIndexUtil->getIndex_0();

@@ -11,6 +11,7 @@ class TextAnimation extends \org\allbinary\animation\IndexedAnimation implements
     public $offsetY = 0;
     public $textChangeListener = null;
     public static $jci_TextAnimation = false;
+    public static $fontTextureOffset = true;
 
     public static function jclinit() {
         if (self::$jci_TextAnimation) {
@@ -29,6 +30,12 @@ class TextAnimation extends \org\allbinary\animation\IndexedAnimation implements
         $this->textChangeListener = \org\allbinary\animation\text\TextChangeListener::getInstance_0();
         return $this;
     }
+    public static function isFontTextureOffset_0() {
+        return self::$fontTextureOffset;
+    }
+    public static function setFontTextureOffset_1($fontTextureOffset) {
+        self::$fontTextureOffset = $fontTextureOffset;
+    }
     public function jinit_TextAnimation_2($text, $animationBehavior) {
         $this->jinit_IndexedAnimation_1($animationBehavior);
         $this->initFields_TextAnimation();
@@ -39,7 +46,7 @@ class TextAnimation extends \org\allbinary\animation\IndexedAnimation implements
         $font = $graphics->getFont_0();
         $this->fontHeight = $font->getHeight_0();
         $adjustedFontHeight = \JR::d2i((-((((float) ($this->fontHeight)) * 2.00))));
-        $this->offsetY = (\org\allbinary\graphics\threed\SWTJOGLProcessor::getInstance_0()->isJOGL_0() ? $adjustedFontHeight : 0);
+        $this->offsetY = ((self::$fontTextureOffset && \org\allbinary\graphics\threed\SWTJOGLProcessor::getInstance_0()->isJOGL_0()) ? $adjustedFontHeight : 0);
         $this->textChangeListener->onMeasure_0();
         $this->textChangeListener = \org\allbinary\animation\text\TextChangeListener::getInstance_0();
         $this->myFontProcessor = \org\allbinary\graphics\font\MyFontProcessor::getInstance_0();

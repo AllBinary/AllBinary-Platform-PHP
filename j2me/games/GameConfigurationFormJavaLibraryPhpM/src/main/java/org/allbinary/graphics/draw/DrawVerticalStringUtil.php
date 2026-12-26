@@ -39,7 +39,9 @@ class DrawVerticalStringUtil extends \java\lang\Object_ {
         $font = $graphics->getFont_0();
         $this->charHeight = $font->getHeight_0();
         $this->offsetY = 0;
-        if (\org\allbinary\J2MEUtil::isHTML_0()) {
+        $isExact = (!\org\allbinary\animation\text\TextAnimation::isFontTextureOffset_0());
+        if ($isExact) {
+        } else if (\org\allbinary\J2MEUtil::isHTML_0()) {
             $this->charHeight = \JR::i32($this->charHeight + 1);
         } else if ($openGLFeatureUtil->isAnyThreed_0()) {
             $this->charHeight = \JR::i32($this->charHeight + 2);
@@ -54,7 +56,9 @@ class DrawVerticalStringUtil extends \java\lang\Object_ {
         $index = \JR::i32($size - 1);
         for (; ($index >= 0); $index = \JR::i32($index - 1)) {
             $aChar = \JS::charAt_1($string, $index);
-            if ($openGLFeatureUtil->isAnyThreed_0()) {
+            if ($isExact) {
+                $offsetXArray[$index] = \JR::i32(-(\JR::shr($font->charWidth_1($aChar), 1)));
+            } else if ($openGLFeatureUtil->isAnyThreed_0()) {
                 $offsetXArray[$index] = \JR::idiv($font->charWidth_1($aChar), 2);
             }
         }
@@ -73,13 +77,13 @@ class DrawVerticalStringUtil extends \java\lang\Object_ {
         $width = (\JR::shr($graphics->getFont_0()->substringWidth_3($string, $offset, $length), 1));
         try {
             $graphics->drawSubstring_6($string, $offset, $length, \JR::i32($x - $width), $y, $this->anchor);
-        } catch (\Throwable $jxN70091) {
-            $jcN70091 = \JR::caught($jxN70091);
-            if (($jcN70091 instanceof \java\lang\Exception)) {
-                $e = $jcN70091;
+        } catch (\Throwable $jxN71691) {
+            $jcN71691 = \JR::caught($jxN71691);
+            if (($jcN71691 instanceof \java\lang\Exception)) {
+                $e = $jcN71691;
             \org\allbinary\logic\communication\log\PreLogUtil::put_3((new \org\allbinary\logic\string\StringMaker())->jinit_StringMaker_0()->append_1('Exception: stringLength: ')->appendint_1(\JS::length_0($string))->append_1(' offset: ')->appendint_1($offset)->append_1(' currentLength: ')->appendint_1($length)->toString_0(), $this, 'drawCenterString');
             } else {
-                throw $jxN70091;
+                throw $jxN71691;
             }
         }
     }
